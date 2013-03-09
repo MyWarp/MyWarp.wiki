@@ -18,7 +18,16 @@ As you might have guessed, `enabled` controls if the system is enabled. `maxTota
 
 But what about the limits defined under user? These limits only apply for users with the corresponding `mywarp.limit.user` permission. You can define as many additional limit-set as you want here and assign them via permissions. Please note that the limits are prioritized via alphabetical order. So if a user has permissions for two limit-sets, `mywarp.limit.awesome` and `mywarp.limit.boring`, the limits defined for awesome apply.
 
-## Some Examples
+## Bypass Creation Limits
+If you want users to bypass limits, you just need to give them the corresponding permission:
+|permission|description|
+|----|----|
+|mywarp.limit.total.unlimited|Users can disobey the total limit defined for them (only useful in combination with one of the others)
+|mywarp.limit.private.unlimited|Users can disobey the private limit defined for them. Other limits still apply.
+|mywarp.limit.public.unlimited|Users can disobey the public limit defined for them. Other limits still apply.
+|mywarp.limit.unlimited|Users can disobey all limits and, therefore, create as much warps as they want.
+
+## Examples
 All users can create 10 warps. It's up on their own if these warps are private or public:
 
     default:
