@@ -20,6 +20,7 @@ But what about the limits defined under user? These limits only apply for users 
 
 ## Bypass Creation Limits
 If you want users to bypass limits, you just need to give them the corresponding permission:
+
 |permission|description|
 |----|----|
 |mywarp.limit.total.unlimited|Users can disobey the total limit defined for them (only useful in combination with one of the others)
