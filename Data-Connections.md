@@ -37,10 +37,10 @@ As in SQLite, MyWarp only needs one table that contains all warps with there spe
     CREATE TABLE `warpTable` (`id` INTEGER PRIMARY KEY NOT NULL AUTO_INCREMENT, `name` varchar(32) NOT NULL DEFAULT 'warp', `creator` varchar(32) NOT NULL DEFAULT 'Player', `world` varchar(32) NOT NULL DEFAULT '0', `x` DOUBLE NOT NULL DEFAULT '0', `y` smallint NOT NULL DEFAULT '0', `z` DOUBLE NOT NULL DEFAULT '0', `yaw` smallint NOT NULL DEFAULT '0', `pitch` smallint NOT NULL DEFAULT '0', `publicAll` boolean NOT NULL DEFAULT '1', `permissions` text NOT NULL, `groupPermissions` text NOT NULL, `welcomeMessage` varchar(100) NOT NULL DEFAULT '', `visits` int DEFAULT '0');
 
 ## Migrating
-If you want to change from SQlite to MySQL or vice-versa and do wish to keep your warps, MyWarp can do the migration for you. Just configure the new database as described above and use the following command:
+If you want to change from SQlite to MySQL or vice-versa and wish to keep existing warps, MyWarp can do the migration for you. Just configure the new database as described above and use the following command:
 
 |Command|Permissions|
 |----|----|
 |/warp import <sqlite/mysql>|mywarp.admin.import
 
-The command will connect to the given database using the informations provided in the configuration-file and try to import all warps into the new database. Already existing warps will be skipped.
+The command will connect to the given database (which should be the old one) using the informations provided in the configuration-file and try to import all warps into the new database. Already existing warps will be skipped.
