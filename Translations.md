@@ -11,7 +11,7 @@ To use another language-file you need to change the locale in MyWarps configurat
 So if you want to use the German language-file (`de_DE.txt`) you would set `locale` to `de_DE` and than reload the plugin via `/warp reload`
 
 ## Creating your own language file
-The simplest way to create a new language file is to copy one of the default ones, rename it to your language and edit it. To allow all possible characters Minecraft allows, language files are encoded in **UTF-8**. When editing the file, **you must not use a different encoding** of things will get messy. If you are on windows, you might want to use [Notepad++](http://notepad-plus-plus.org/) to edit the file.
+The simplest way to create a new language file is to copy one of the default ones, rename it to your language and edit it. To allow all possible characters Minecraft allows, language files are encoded in **UTF-8**. When editing the file, **you must not use a different encoding** of things will get messy. If you are using Windows, you might want to use [Notepad++](http://notepad-plus-plus.org/) to edit the file.
 
 Every entry consists of a key and a message. Lines starting with '#' are ignored, so they can be used for comments:
 
