@@ -1,0 +1,79 @@
+This list contains all Permissions that are used by MyWarp, including the command-related permissions. See the ["Command Reference"](https://github.com/TheE/MyWarp/wiki/Command-Reference) for a more detailed list of per-command permissions.
+
+By default, users will have absolutely no permissions, you need to assign them via a permissions plugin of your choice. OPs have all permissions, except those that would not made sense (OP hast the permission to create an unlimited number of warps, so he does not need permissions for a certain limit).
+
+## Command Permissions
+* **[Basic Command Permissions:](https://github.com/TheE/MyWarp/wiki/Command-Reference)**
+
+`mywarp.warp.basic.warp`  
+`mywarp.warp.basic.createpublic`  
+`mywarp.warp.basic.createprivate`  
+`mywarp.warp.basic.delete`  
+`mywarp.warp.basic.update`  
+`mywarp.warp.basic.welcome`  
+`mywarp.warp.basic.compass`  
+`mywarp.warp.basic.list`  
+`mywarp.warp.basic.list`  
+`mywarp.warp.basic.search`  
+`mywarp.warp.basic.help`  
+
+`mywarp.basic.*` - all of the above.
+
+* **[Social Command Permissions:](https://github.com/TheE/MyWarp/wiki/Command-Reference)**
+
+`mywarp.warp.soc.give`  
+`mywarp.warp.soc.invite`  
+`mywarp.warp.soc.invite.group`  
+`mywarp.warp.soc.uninvite`  
+`mywarp.warp.soc.uninvite.group`  
+`mywarp.warp.soc.public`  
+`mywarp.warp.soc.private`  
+
+`mywarp.warp.soc.*` - all of the above.
+
+* **[Admin Command Permissions:](https://github.com/TheE/MyWarp/wiki/Command-Reference)**
+
+`mywarp.admin.warpto`  
+`mywarp.admin.reload`  
+`mywarp.admin.import`  
+
+`mywarp.admin.*` - all of the above.
+
+## Admin Permissions
+`mywarp.admin.accessall`  
+`mywarp.admin.modifyall`  
+
+`mywarp.admin.*` - all of the above.
+
+## Creation Limit Permissions
+[`mywarp.limit.total.unlimited`](https://github.com/TheE/MyWarp/wiki/Creation-Limits)  
+[`mywarp.limit.private.unlimited`](https://github.com/TheE/MyWarp/wiki/Creation-Limits)  
+[`mywarp.limit.public.unlimited`](https://github.com/TheE/MyWarp/wiki/Creation-Limits)  
+[`mywarp.limit.LIMITNAME`](https://github.com/TheE/MyWarp/wiki/Creation-Limits)  
+
+[`mywarp.limit.unlimited`](https://github.com/TheE/MyWarp/wiki/Creation-Limits) - effectively unlimited permissions.
+
+## Warmup/Cooldown Permissions
+[`mywarp.cooldown.disobey`](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldowns)  
+[`mywarp.cooldown.[COOLDOWN]`](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldown)  
+[`mywarp.warmup.disobey`](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldown)  
+[`mywarp.warmup.disobey.dmgabort`](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldown)  
+[`mywarp.warmup.disobey.moveabort`](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldown)  
+[`mywarp.warmup.[WARMUP]`](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldown)  
+
+## World Access Permissions
+[`mywarp.warp.world.[WORLDNAME]`](https://github.com/TheE/MyWarp/wiki/World-Access)  
+[`mywarp.warp.world.currentworld`](https://github.com/TheE/MyWarp/wiki/World-Access)  
+
+[`mywarp.warp.world.*`](https://github.com/TheE/MyWarp/wiki/World-Access) - all of the above.
+
+## Warp Sign Permissions`  
+[`mywarp.warp.sign.create`](https://github.com/TheE/MyWarp/wiki/Warp-Signs)  
+[`mywarp.warp.sign.create.all`](https://github.com/TheE/MyWarp/wiki/Warp-Signs)  
+[`mywarp.warp.sign.warp`](https://github.com/TheE/MyWarp/wiki/Warp-Signs)  
+
+[`mywarp.warp.sign.*`](https://github.com/TheE/MyWarp/wiki/Warp-Signs) - all of the above.
+
+## Additional Permission Containers
+`mywarp.warp.*` - all permissions prefixed with `mywarp.warp`  
+`mywarp.*` - all MyWarp permissions
