@@ -19,7 +19,7 @@ To understand what the configuration values do, you will need to have a brief un
 
 ![Location Safety (Horizontally)](http://dev.bukkit.org/media/images/52/951/mywarp_location-safety_hor.png)
 
-If a location is safe, everything is fine. If not, the plugin starts to loop through the surrounding blocks to find a safe location inside the given margins. At first, the plugin will loop through blocks that surround the location horizontally (coloured red in the graphic). If no safe location can be found, it will loop through the blocks that are directly next to those that were searched before (coloured yellow in the graphic). This continues as long as a safe location is found or the `searchRadius` is reached. In the graphic, the `searchRadius` would be 2.
+If a location (coloured green in the graphic above) is safe, everything is fine. If not, the plugin starts to loop through the surrounding blocks to find a safe location inside the given margins. At first, the plugin will loop through blocks that surround the location horizontally (coloured red in the graphic). If no safe location can be found, it will loop through the blocks that are directly next to those that were searched before (coloured yellow in the graphic). This continues as long as a safe location is found or the `searchRadius` is reached. In the graphic, the `searchRadius` would be 2.
 
 ![Location Safety (Vertically) ](http://dev.bukkit.org/media/images/52/952/mywarp_location-safety_ver.png)
 
