@@ -8,7 +8,7 @@ You can allow warping to warps in one special world, warping inside but not acro
 
 |permission|description|
 |----|----|
-|mywarp.warp.world.WORLDNAME|Allows players to use warps in the given world. The worldname is **case sensitive**.
+|mywarp.warp.world.[WORLDNAME]|Allows players to use warps in the given world. The worldname is **case sensitive**.
 |mywarp.warp.world.currentworld|Allows players to use warps inside their current world, but not warps in other worlds.
 |mywarp.warp.world.*|Allows players to warp to all worlds.
 
