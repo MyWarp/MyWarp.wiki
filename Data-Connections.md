@@ -25,7 +25,13 @@ If you want to use MySQL you need to enable it in the `mysql` section in config-
       username: 'root'
       password: 'password'
 
-Obviously, `enabled` needs to be set to true. Under `host` you enter the host, the MySQL-Server is running on, under `port` the port used by the server. `database` is the database that should contain the actual table, `table` is the name of the table that will contain all warps (. `username` and `password` are the name and password of the MySQL-User who is used to access the database.
+* `enabled` controls if you want to use MySQL,
+* `host` the host the MySQL-Server is running on,
+* `port` the port that is used by the server,
+* `database` the database that should contain the table,
+* `table` the name of the table that is used to store the warps. MyWarp will create it if it does not exist,
+* `username` the MySQL user that is used to access the server,
+* ``password` the password of the user entered above.
 
 **Attention:** Even if it says `root` in the default configuration, you should always use a user that only has as many rights as needed!
 
