@@ -14,9 +14,14 @@ MyWarp has a default limit that applies for all users. Additionally you can defi
          maxPublic: 4
          maxPrivate: 4
 
-As you might have guessed, `enabled` controls if the system is enabled. `maxTotal` stands for the maximum number of warps a player can make in total, regardless if they are private or public. `maxPublic` stands for the maximum number of public warps, `maxPrivate` for the maximum number of private warps a player can make. By default, all players can make 15 warps, while 5 can be public and 10 can be private.
+* `enabled` controls if the system is enabled,
+* `maxTotal` stands for the maximum number of warps a player can create in total (counts both, private and public)
+* `maxPublic` stands for the maximum number of public warps a player can create,
+* `maxPrivate` stands for the maximum number of private warps a player can create.
 
-But what about the limits defined under user? These limits only apply for users with the corresponding `mywarp.limit.user` permission. You can define as many additional limit-set as you want here and assign them via permissions. Please note that the limits are prioritized via alphabetical order. So if a user has permissions for two limit-sets, `mywarp.limit.awesome` and `mywarp.limit.boring`, the limits defined for awesome apply.
+You will have recognized that there are two limit-sets: one called `default` and one called `user`. The limits defined under `default` are the default ones that apply for all users. The limits under `user` are an example of a limit-set that is set via permissions - limits defined here only apply for users with the corresponding `mywarp.limit.[LIMIT]` (in this case: `mywarp.limit.user`) permission. You can define as much additional limit-set here as you need and than assign them via permissions.
+
+Note that the limits are prioritized via alphabetical order. So if a user has permissions for two limit-sets, `mywarp.limit.awesome` and `mywarp.limit.boring`, the limits defined for awesome apply.
 
 ## Bypass Creation Limits
 If you want users to bypass limits, you just need to give them the corresponding permission:
