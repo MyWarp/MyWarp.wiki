@@ -3,6 +3,8 @@ If you want to use MyWarp on your server, you will need to have some basic knowl
 ## A Global Warp Network
 The first thing that might surprise you is that all warps, regardless if they are private or public, are part of a global network. Since warps are identified by their name this means that every warp's name needs to be absolutely **unique**.
 
+Apart from that, MyWarp allows any possible name you can imagine. Names are case-sensitive (so you can have a warp called _farm_ and a warp called _Farm_), may contain special characters (as long as supported by Minecraft itself) and can contain spaces.
+
 ## Who May Access A Warp
 MyWarp knows two types of warps that determine directly how the warp can be used: public and private. 
 * A **public warp** is effectively a warp that everyone on the server can use. This might be what you know from simple warp plugins such as Essentials or CommandBook. 
