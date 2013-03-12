@@ -2,6 +2,11 @@ This list contains all Permissions that are used by MyWarp, including the comman
 
 By default, users will have absolutely no permissions, you need to assign them via a permissions plugin of your choice. OPs have all permissions, except those that would not made sense (OP hast the permission to create an unlimited number of warps, so he does not need permissions for a certain limit).
 
+## A Note To Group Support
+Group support for the (un)invitation is done via permissions. The only problem is that bukkit's permission API does not provide any way of getting the group of a player, so MyWarp needs to hook into the permission plugin directly for that.
+
+Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods/bpermissions/), [PermissionsEx](http://dev.bukkit.org/server-mods/permissionsex/) and [Group Manager](http://wiki.ess3.net/wiki/Group_Manager) plus almost any other permissions plugin existing via [Vault](http://dev.bukkit.org/server-mods/vault/). If you use an unsupported plugin and do not want to use Vault, MyWarp has some sort of backup-system. Just assign every permissions-group the `mywarp.group.[GROUPNAME]` node. Group (un)invitation will than use the name provided here to determine if a player is in a group or not.
+
 ## Command Permissions
 * **[Basic Command Permissions:](https://github.com/TheE/MyWarp/wiki/Command-Reference)**
 
