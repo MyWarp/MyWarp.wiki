@@ -31,7 +31,7 @@ If you want to use MySQL you need to enable it in the `mysql` section in config-
 * `database` the database that should contain the table,
 * `table` the name of the table that is used to store the warps. MyWarp will create it if it does not exist,
 * `username` the MySQL user that is used to access the server,
-* ``password` the password of the user entered above.
+* `password` the password of the user entered above.
 
 **Attention:** Even if it says `root` in the default configuration, you should always use a user that only has as many rights as needed!
 
