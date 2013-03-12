@@ -21,7 +21,7 @@ Every entry consists of a key and a message. Lines starting with '#' are ignored
 The message (in the example above: _No such warp '%warp%'. Did you mean '§f%suggestion%§c'?_) is the part you want to change.
 
 ## Variables
-Several messages contain variables that are replaced dynamically whenever the message is used. If you look t the example above, you will see _%warp%_ and _%suggestion%_. Both are replaced, _%warp%_ is replaced with the name of the not existing warp, _%suggestion%_ with the warp suggested by the plugin. So if a user wants to warp to the non existing warp _arm_, and MyWarp thinks he might mean _farm_, the message send to the user will look like this (ignoring color-variables): _"No such warp 'arm'. Did you mean 'farm'?"_
+Several messages contain variables that are replaced dynamically whenever the message is used. If you look at the example above, you will see _%warp%_ and _%suggestion%_. Both are replaced, _%warp%_ is replaced with the name of the not existing warp, _%suggestion%_ with the warp suggested by the plugin. So if a user wants to warp to the non existing warp _arm_, and MyWarp thinks he might mean _farm_, the message send to the user will look like this (ignoring color-variables): _"No such warp 'arm'. Did you mean 'farm'?"_
 
 Apart from these context depending variables there are two global variables you might want to use: new-line and colour-codes:
 
