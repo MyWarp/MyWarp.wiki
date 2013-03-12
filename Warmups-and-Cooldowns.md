@@ -16,9 +16,17 @@ You can find every setting for warmups/cooldowns in the config-file in the `time
         default: 15
         user: 30
 
-To enable the system, set `enabled` to `true`. If you enable `coolDownNotify`, users will get an information when they have cooled down, enabling `warmUpNotify` will inform users that they are now warming up when using /warp. `abortOnMove` allows you to abort any warmups when the user moves while warming up, `abortOnDamage`  will abort any running warmup when the user takes damage from any source.
+* `enabled` controls if the system is enabled,
+* `coolDownNotify` if enabled user will receive a message when they have cooled down and can warp again,
+* `warmUpNotify` if enabled user will receive a message that informs them that they are now warming up when upon using _/warp_,
+* `abortOnMove` if enabled users must not move while warming up or there warmup will be cancelled,
+* `abortOnDamage` if enabled users must not take damage from any source while warming up or there warmup will be cancelled,
+* `cooldowns` all defined cooldowns (see below),
+* `warmups` all defined warmups (see below).
 
-The way cooldowns and warmups are assigned is very similar to the way used to assign creation limits. The values defined under `default` apply for all users, those defined under `user` apply only for those who have the corresponding `mywarp.cooldown.user` and respectively `mywarp.warmup.user` permission. You can define as much individual limits here as you need. If a user happes to have two sets, they are prioritized via alphabetical order, so if a user has both, `mywarp.cooldown.awesome` and `mywarp.cooldown.boring` permissions, the cooldown defined for awesome applies.
+The way cooldowns and warmups are assigned is very similar to the way used to assign [creation limits](https://github.com/TheE/MyWarp/wiki/Creation-Limits). The values defined under `default` apply for all users, those defined under other terms such as `user` apply only for those who have the corresponding `mywarp.cooldown.[COOLDOWN-NAME]`  (here: `mywarp.cooldown.user`) and respectively `mywarp.warmup.[WARMUP-NAME]` (here: `mywarp.warmup.user`) permission. You can define as much individual limits here as you need.
+
+If a user happens to have two sets, they are prioritized via alphabetical order. So if a user has both, `mywarp.cooldown.awesome` and `mywarp.cooldown.boring` permissions, the cooldown defined for awesome applies.
 
 ## Bypass Warmup/Cooldowns
 Users can easily bypass warmups and/or cooldowns, if they have the corresponding permission:
