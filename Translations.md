@@ -1,9 +1,9 @@
 MyWarp allows you to configure every message users will ever see when using the plugin. Using this system allows you to adjust the plugin perfectly to the needs of your server, weather you want to translate everything for non-english speakers or just adjust some messages so they fit the theme of your server (RPG...), everything is possible. Not changeable are error messages that are only visible in the console, mostly due to security concerns.
 
-MyWarp comes with to pre-configured language-files, English (which is the default) and German. You will notice the file sin the plugin directory.
+MyWarp comes with to pre-configured language-files, English (which is the default) and German. You will notice the files in the plugin directory.
 
 ## Configure which file MyWarp uses
-To use another language-file you need to change the locale in MyWarps configuration file, which points to the english one by default:
+To use another language-file you need to change the locale in MyWarps configuration file, which points to the English one by default:
 
     locale:
       locale: en_US
@@ -44,7 +44,7 @@ Apart from these context depending variables there are two global variables you 
 |§d|Colours the following text in **Light Purple**
 |§e|Colours the following text in **Yellow**
 |§f|Colours the following text in **White**
-|§k|**Obfuscates** the following text
+|§k|**Obfuscates** the following text (unreadable)
 |§l|Formates the following text in **Bold**
 |§m|**Strikethrough** the following text
 |§n|**Underlines** the following text
