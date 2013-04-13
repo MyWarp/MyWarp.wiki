@@ -75,7 +75,7 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 ## Warp Sign Permissions`  
 [`mywarp.warp.sign.create`](https://github.com/TheE/MyWarp/wiki/Warp-Signs)  
 [`mywarp.warp.sign.create.all`](https://github.com/TheE/MyWarp/wiki/Warp-Signs)  
-[`mywarp.warp.sign.warp`](https://github.com/TheE/MyWarp/wiki/Warp-Signs)  
+[`mywarp.warp.sign.use`](https://github.com/TheE/MyWarp/wiki/Warp-Signs)  
 
 [`mywarp.warp.sign.*`](https://github.com/TheE/MyWarp/wiki/Warp-Signs) - all of the above.
 
