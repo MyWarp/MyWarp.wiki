@@ -1,6 +1,6 @@
 MyWarp allows you use an economy plugin to charge users for using commands or features that are provided by it. This is done on 'per-action', meaning you can charge a user for a action (like creating or using a warps), but not for using a special warp. The system is very flexible and disabled by default.
 
-MyWarp uses [Vault](http://dev.bukkit.org/server-mods/vault/) for economy support, so you can use all economy plugins that integrate themselves into Vault.
+MyWarp uses [Vault](http://dev.bukkit.org/server-mods/vault/) for economy support, so you can use all economy plugins that integrate themselves into Vault. Note that MyWarp will use per-world bank accounts if supported by the economy plugin.
 
 ## Setup
 
@@ -76,4 +76,4 @@ The way fees are assign to users is very similar to the way used to assign creat
 * `warp-to` used when a arp is accessed via the warp command (`/warp`)
 * `welcome` used when the welcome-message is changed via `/warp welcome`
 
-The number represents the currency used by your economy plugin. While you can use decimal numbers (such as 25.50, 15.99...) you **must not use negative numbers**. If you do not want to charge users for a certain action, just set the corresponding fee to `0`.
+The number represents the currency used by your economy plugin. While you can use decimal numbers (such as 25.50, 15.99...), negative numbers are ignored for obvious reasons. If you do not want to charge users for a certain action, just set the corresponding fee to `0`.
