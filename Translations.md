@@ -23,6 +23,7 @@ The message (in the example above: _No such warp '%warp%'. Did you mean '§f%sug
 ## Variables
 Several messages contain variables that are replaced dynamically whenever the message is used. If you look at the example above, you will see _%warp%_ and _%suggestion%_. Both are replaced, _%warp%_ is replaced with the name of the not existing warp, _%suggestion%_ with the warp suggested by the plugin. So if a user wants to warp to the non existing warp _arm_, and MyWarp thinks he might mean _farm_, the message send to the user will look like this (ignoring color-variables): _"No such warp 'arm'. Did you mean 'farm'?"_
 
+### Formatting Codes
 Apart from these context depending variables there are two global variables you might want to use: new-line and colour-codes:
 
 |variable|description|
@@ -52,6 +53,14 @@ Apart from these context depending variables there are two global variables you 
 |§r|**Resets** all used values (white, non formated text)
 
 For a better understanding of colour and formatting you might want to have a look at the corresponding [articel](http://www.minecraftwiki.net/wiki/Formatting_codes) in the Minecraft-Wiki.
+
+### Welcome Messages
+Welcome messages have a special set of usable variables that can be used in both, the default-message that is defined in the language-file and in-game when changing welcome messages via `/warp welcome`. These values are assigned whenever a user sees a welcome message, so essentially this allows some sort of dynamic:
+
+|----|----|
+|%warp%|The name of the warp.
+|%player%|The name of the player who visits the warp.
+|%visits%|The current number of visits.
 
 ## Keep custom language-files up-to-date
 MyWarp will automatically detect if the language-file you are using is complete (meaning, if it contains all used keys). If not - which could easily happen if new messages were added to the plugin with an update - the missing messages will be added automatically. For languages that are not supported out-of-the-box the English translation will be used.
