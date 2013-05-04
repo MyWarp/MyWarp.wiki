@@ -1,4 +1,4 @@
-If you ran multiple worlds side by side, you may want to stop users from warping from one world to an other. Maybe you even want allow your users warping in and to world 1 and world2, but disallow warping to world3. With MyWarp you can do all that.
+If you ran multiple worlds side by side, you may want to stop users from warping from one world to an other. Maybe you even want allow your users warping in and to world 1 and world2, but disallow warping to world3. MyWarp allows you all that.
 
 ## Setup and Permissions
 To use MyWarps world access feature, you need to enable it in the config-file - just set
