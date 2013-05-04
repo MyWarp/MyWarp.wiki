@@ -45,10 +45,10 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 `mywarp.admin.*` - all of the above.
 
 ## Admin Permissions
-`mywarp.admin.accessall`  
-`mywarp.admin.modifyall`  
+[`mywarp.admin.accessall`](https://github.com/TheE/MyWarp/wiki/How-MyWarp-Works#admin-overrides)  
+]`mywarp.admin.modifyall`](https://github.com/TheE/MyWarp/wiki/How-MyWarp-Works#admin-overrides)  
 
-`mywarp.admin.*` - all of the above.
+[`mywarp.admin.*`](https://github.com/TheE/MyWarp/wiki/How-MyWarp-Works#admin-overrides) - all of the above.
 
 ## Creation Limit Permissions
 [`mywarp.limit.total.unlimited`](https://github.com/TheE/MyWarp/wiki/Creation-Limits)  
