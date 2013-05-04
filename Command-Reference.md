@@ -24,9 +24,9 @@ All commands that use warps take into account if the user have the rights do use
 |----|----|----|
 |/warp give [player] [name]|mywarp.warp.soc.give|Give your warp [name] to [player]
 |/warp invite [player] [name]|mywarp.warp.soc.invite|Invite [player] to [name]
-|/warp invite [g:group] [name]|mywarp.warp.soc.invite.group|Invites all players in permission [group] to [name] - if [group support](https://github.com/TheE/MyWarp/wiki/Permission-Reference) is set correctly
+|/warp invite [g:group] [name]|mywarp.warp.soc.invite.group|Invites all players in permission [group] to [name] - if [group support](Permission-Reference#a-note-to-group-support) is set correctly
 |/warp uninvite [player] [name]|mywarp.warp.soc.uninvite|Uninvites [player] from [name]
-|/warp uninvite [g:group] [name]|mywarp.warp.soc.uninvite.group|Uninvites all players in permission [group] to [name] - if [group support](https://github.com/TheE/MyWarp/wiki/Permission-Reference) is set correctly. Please note that invited players still can use your warp.
+|/warp uninvite [g:group] [name]|mywarp.warp.soc.uninvite.group|Uninvites all players in permission [group] to [name] - if [group support](Permission-Reference#a-note-to-group-support) is set correctly. Please note that invited players still can use your warp.
 |/warp public [name]|mywarp.warp.soc.public|Make [name] a public warp
 |/warp private [name]|mywarp.warp.soc.private|Make [name] a private warp
 
