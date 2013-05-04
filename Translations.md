@@ -57,6 +57,7 @@ For a better understanding of colour and formatting you might want to have a loo
 ### Welcome Messages
 Welcome messages have a special set of usable variables that can be used in both, the default-message that is defined in the language-file and in-game when changing welcome messages via `/warp welcome`. These values are assigned whenever a user sees a welcome message, so essentially this allows some sort of dynamic:
 
+|variable|description|
 |----|----|
 |%warp%|The name of the warp.
 |%player%|The name of the player who visits the warp.
