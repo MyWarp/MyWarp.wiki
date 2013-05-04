@@ -12,7 +12,7 @@ All commands that use warps take into account if the user have the rights do use
 |/warp pcreate/pset [name]|mywarp.warp.basic.createprivate|Create a new private warp called [name] at your current position
 |/warp delete/remove [name]|mywarp.warp.basic.delete|Delete the warp [name]
 |/warp update [name]|mywarp.warp.basic.update|Update [name] to your current position
-|/warp welcome [name]|mywarp.warp.basic.welcome|Change the welcome message of [name]. You will be ask to enter the welcome message afterwards.
+|/warp welcome [name]|mywarp.warp.basic.welcome|Change the welcome message of [name]. You will be ask to enter the welcome message afterwards. The message can be made dynamic using special [variables](Translations#welcome-messages).
 |/warp point [name]|mywarp.warp.basic.compass|Point your compass to [name]
 |/warp list [-p] [-c creator] [-w world] [#]|mywarp.warp.basic.list|List the warps you can visit. Use [-c creator] to list warps of the given creator only and [-w world] to list only warps in the given world. If the warps should be listed by popularity, use [-p].
 |/warp slist [-p] [-c creator] [-w world]|mywarp.warp.basic.list|List the warps you can visit on one page. Use [-c creator] to list warps of the given creator only and [-w world] to list only warps in the given world. If the warps should be listed by popularity, use [-p].
