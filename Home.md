@@ -10,7 +10,7 @@
 * Checkout how you can create [warmups and cooldowns](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldowns) for warp-usage,
 * Using multiple worlds ant want to limit access via warps? Read about the [world access](https://github.com/TheE/MyWarp/wiki/World-Access) feature.
 * Using an economy-plugin and want to charge your users for using warps? Check how MyWarp's [economy-support](https://github.com/TheE/MyWarp/wiki/Economy-Support) works.
-* Using Dynmap? Enable the [built-in support](https://github.com/TheE/MyWarp/wiki/Dynmap-Support) for it
+* Using Dynmap? Enable the [built-in support](https://github.com/TheE/MyWarp/wiki/Dynmap-Support) for it.
 
 ## Advanced Features
 * Need the default [configuration-file](https://github.com/TheE/MyWarp/wiki/The-Configuration-File)?
