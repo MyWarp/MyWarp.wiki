@@ -58,6 +58,10 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 
 [`mywarp.limit.unlimited`](https://github.com/TheE/MyWarp/wiki/Creation-Limits) - effectively unlimited permissions.
 
+## Economy Permissions
+[`mywarp.economy.ECONOMYNAME`](https://github.com/TheE/MyWarp/wiki/Economy-Support)
+[`mywarp.economy.free`](https://github.com/TheE/MyWarp/wiki/Economy-Support)
+
 ## Warmup/Cooldown Permissions
 [`mywarp.cooldown.disobey`](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldowns)  
 [`mywarp.cooldown.[COOLDOWN]`](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldown)  
