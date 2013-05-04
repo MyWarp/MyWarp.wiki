@@ -35,4 +35,4 @@ All commands that use warps take into account if the user have the rights do use
 |----|----|----|
 |/warp player [player] [name]|mywarp.admin.warpto|Warps [player] to [name]
 |/warp reload|mywarp.admin.reload|Reloads the configuration
-|/warp import [-f] [sqlite/mysql]|mywarp.admin.import|Import warps out of [sqlite/mysql] into the current database - see the ["Data Connections"-articel](https://github.com/TheE/MyWarp/wiki/Data-Connections) for more informations. Existing warps are not overwritten unless [-f] is used.
+|/warp import [-f] [sqlite/mysql]|mywarp.admin.import|Import warps out of [sqlite/mysql] into the current database - see the ["Data Connections"-articel](Data-Connections) for more informations. Existing warps are not overwritten unless [-f] is used.
