@@ -47,6 +47,6 @@ If you want to change from SQlite to MySQL or vice-versa and wish to keep existi
 
 |Command|Permissions|
 |----|----|
-|/warp import [sqlite/mysql]|mywarp.admin.import
+|/warp import [-f] [sqlite/mysql]|mywarp.admin.import
 
-The command will connect to the given database (which should be the old one) using the informations provided in the configuration-file and try to import all warps into the new database. Already existing warps will be skipped.
+The command will connect to the given database (which should be the old one) using the informations provided in the configuration-file and try to import all warps into the new database. Already existing warps will be skipped unless [-f] is used.
