@@ -1,10 +1,14 @@
+![MyWarp](http://dev.bukkit.org/media/images/55/821/MyWarp_horLogo.png)
+
+Welcome to the MyWarp-Wiki. It acts as primary documentation for the project and contains all information about the project. 
+
 ## Basics
 * If you are new to MyWarp, you should read this [article](https://github.com/TheE/MyWarp/wiki/How-MyWarp-Works) that explains how warps are managed and what possibilities this creates for you,
 * Check the full [Command reference](https://github.com/TheE/MyWarp/wiki/Command-Reference),
 * Read on how to [setup permissions](https://github.com/TheE/MyWarp/wiki/Permission-Reference).
 
 ## Intermediate
-* Want use warps not just by command but via signs and buttons? Checkout [warp signs](https://github.com/TheE/MyWarp/wiki/Warp-Signs).
+* Want use warps not just by command but via signs and buttons? Checkout [warp signs][Warp-Signs].
 * Read [what features](https://github.com/TheE/MyWarp/wiki/Dynamics) MyWarp offers to make warping more dynamic,
 * Read how to [limit](https://github.com/TheE/MyWarp/wiki/Creation-Limits) how many warps a user can create,
 * Checkout how you can create [warmups and cooldowns](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldowns) for warp-usage,
