@@ -46,7 +46,7 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 
 ## Admin Permissions
 [`mywarp.admin.accessall`](How-MyWarp-Works#admin-overrides)  
-]`mywarp.admin.modifyall`](How-MyWarp-Works#admin-overrides)  
+[`mywarp.admin.modifyall`](How-MyWarp-Works#admin-overrides)  
 
 [`mywarp.admin.*`](How-MyWarp-Works#admin-overrides) - all of the above.
 
