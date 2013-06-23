@@ -20,13 +20,17 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 `mywarp.warp.basic.list`  
 `mywarp.warp.basic.list`  
 `mywarp.warp.basic.search`  
+`mywarp.warp.basic.info`  
 `mywarp.warp.basic.help`  
 
 `mywarp.basic.*` - all of the above.
 
 * **[Social Command Permissions:](Command-Reference#social-commands)**
 
-`mywarp.warp.soc.give`  
+`mywarp.warp.soc.accept` 
+`mywarp.warp.soc.give` 
+`mywarp.warp.soc.give.direct` 
+`mywarp.warp.soc.give.force`  
 `mywarp.warp.soc.invite`  
 `mywarp.warp.soc.invite.group`  
 `mywarp.warp.soc.uninvite`  
