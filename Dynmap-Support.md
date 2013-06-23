@@ -24,3 +24,10 @@ Most settings are divided between `layer` and `marker`, depending on their effec
 * `minZoom` sets from which zoom the markers are visible - `0` means that they are always visible.
 
 If the system is enabled and Dynmap is not used, you will see an error-message in the console and support will be disabled until the next server (re)start or reload.
+
+### Configure the label-text
+MyWarp gives you full control over the text visible on each warp's label. All you need to do is editing the corresponding entry in the active [language-file](Translations):
+
+    dynmap.marker:<b>%warp%</b></br><i>Created by %creator%</i>
+
+The used variables are the same that are usable in [welcome messages](Translations#welcome-messages). Also note that Dynmap allows usage of HTML here - formatting and everything except replacing the values is handled by Dynmap!
