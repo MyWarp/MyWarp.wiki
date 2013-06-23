@@ -59,9 +59,12 @@ Welcome messages have a special set of usable variables that can be used in both
 
 |variable|description|
 |----|----|
-|%warp%|The name of the warp.
+|%creator%|The creator of the warp.
+|%loc%|The location of the warp (e.g. _(20, 64, -512)_).
 |%player%|The name of the player who visits the warp.
 |%visits%|The current number of visits.
+|%warp%|The name of the warp.
+|%world%|The name of the world the warp is located in.
 
 ## Keep custom language-files up-to-date
 MyWarp will automatically detect if the language-file you are using is complete (meaning, if it contains all used keys). If not - which could easily happen if new messages were added to the plugin with an update - the missing messages will be added automatically. For languages that are not supported out-of-the-box the English translation will be used.
