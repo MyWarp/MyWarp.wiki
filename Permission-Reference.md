@@ -27,9 +27,9 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 
 * **[Social Command Permissions:](Command-Reference#social-commands)**
 
-`mywarp.warp.soc.accept` 
-`mywarp.warp.soc.give` 
-`mywarp.warp.soc.give.direct` 
+`mywarp.warp.soc.accept`  
+`mywarp.warp.soc.give`  
+`mywarp.warp.soc.give.direct`  
 `mywarp.warp.soc.give.force`  
 `mywarp.warp.soc.invite`  
 `mywarp.warp.soc.invite.group`  
