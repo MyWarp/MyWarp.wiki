@@ -24,7 +24,7 @@ In addition to all the settings from the different functions of MyWarp which are
       verticalTolerance: 5
     limits:
       enabled: true
-          default:
+      default:
         maxTotal: 15
         maxPublic: 5
         maxPrivate: 10
