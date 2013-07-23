@@ -8,7 +8,7 @@ The system is controlled entirely via permissions:
 |permission|description|
 |----|----|
 |mywarp.warp.sign.create|Allows to create a warp sign to warps a user owns
-|mywarp.warp.sign.create.other|Allows to create a warp sign to every warp a user can access
+|mywarp.warp.sign.create.all|Allows to create a warp sign to every warp a user can access
 |mywarp.warp.sign.use|Allows to use a warp sign
 
 ## Create Warp Signs
