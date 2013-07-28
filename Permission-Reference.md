@@ -17,7 +17,7 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 `mywarp.warp.basic.update`  
 `mywarp.warp.basic.welcome`  
 `mywarp.warp.basic.compass`  
-`mywarp.warp.basic.list`  
+`mywarp.warp.basic.assets`  
 `mywarp.warp.basic.list`  
 `mywarp.warp.basic.search`  
 `mywarp.warp.basic.info`  
