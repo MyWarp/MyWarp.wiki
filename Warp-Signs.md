@@ -2,8 +2,13 @@ Physical interactions with the world is what Minecraft is all about. That is why
 
 Unlike other plugins, MyWarp detects warp signs automatically upon the interaction in the world. They are never saved to a database, which makes the whole process much smoother, does not waste performance for the database and avoids several problems, like tracking removal of warp signs.
 
+## Setup
+You enable or disable warp signs completely in the configiguration file. They are enabled by default:
+    warpSigns:
+      enabled: true
+
 ## Permissions
-The system is controlled entirely via permissions:
+The system itself is controlled entirely via permissions:
 
 |permission|description|
 |----|----|
