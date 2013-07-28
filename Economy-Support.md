@@ -73,7 +73,7 @@ The way fees are assign to users is very similar to the way used to assign creat
 * `warp-player` used when a player is warped to a warp (`/warp player`)
 * `warp-sign-create` used when a warp sign is created
 * `warp-sign-use` used when a warp is accessed via a warp sign
-* `warp-to` used when a arp is accessed via the warp command (`/warp`)
+* `warp-to` used when a warp is accessed via the warp command (`/warp`)
 * `welcome` used when the welcome-message is changed via `/warp welcome`
 
 The number represents the currency used by your economy plugin. While you can use decimal numbers (such as 25.50, 15.99...), negative numbers are ignored for obvious reasons. If you do not want to charge users for a certain action, just set the corresponding fee to `0`.
