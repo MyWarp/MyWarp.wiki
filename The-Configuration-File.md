@@ -16,12 +16,23 @@ In addition to all the settings from the different functions of MyWarp which are
       warpEffect: true
     dynamics:
       suggestWarps: true
+    mysql:
+      enabled: false
+      host: 'localhost'
+      port: 3306
+      database: 'minecraft'
+      table: 'warpTable'
+      username: 'root'
+      password: 'password'
     locale:
       locale: en_US
     warpSafety:
       enabled: true
       searchRadius: 5
       verticalTolerance: 5
+      teleportHorses: true
+    warpSigns:
+      enabled: true
     limits:
       enabled: true
       default:
@@ -49,14 +60,16 @@ In addition to all the settings from the different functions of MyWarp which are
       informAfterTransaction: true
       fees:
         default:
+          assets: 0
+          accept: 0
           create: 25
           create-private: 25
           delete: 25
           give: 25
           help: 0
+          info: 0
           invite: 25
           list: 0
-          listall: 0
           point: 25
           private: 25
           public: 25
@@ -69,14 +82,16 @@ In addition to all the settings from the different functions of MyWarp which are
           warp-to: 25
           welcome: 25
         user:
+          assets: 0
+          accept: 25
           create: 50
           create-private: 50
           delete: 50
           give: 25
           help: 0
+          info: 0
           invite: 25
           list: 0
-          listall: 0
           point: 25
           private: 25
           public: 25
@@ -88,14 +103,6 @@ In addition to all the settings from the different functions of MyWarp which are
           warp-sign-use: 25
           warp-to: 50
           welcome: 25
-    mysql:
-      enabled: false
-      host: 'localhost'
-      port: 3306
-      database: 'minecraft'
-      table: 'warpTable'
-      username: 'root'
-      password: 'password'
     dynmap:
       enabled: false
       layer:
