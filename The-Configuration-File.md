@@ -33,6 +33,9 @@ In addition to all the settings from the different functions of MyWarp which are
       teleportHorses: true
     warpSigns:
       enabled: true
+      identifiers:
+      - MyWarp
+      - Warp
     limits:
       enabled: true
       default:
