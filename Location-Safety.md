@@ -13,6 +13,7 @@ Even if the system is fully optional it is enabled by default:
 * `searchRadius` the horizontal radius around a location in blocks in which a safe location should be searched (see below for a more detailed explanation),
 * `verticalTolerance` the vertical radius around a location in blocks in which a safe location should be searched (see below for a more detailed explanation).
 * `teleportHorses` whether horses used by the teleported player should be teleported too
+* `teleportLeashed` whether entities leashed by the teleported player should be teleported too
 
 **Attention:** Do not set the `searchRadius` and the `verticalTolerance` to high - as intensive usage might lag or (for really big numbers) even crash the server. The default values are normally fine.
 
