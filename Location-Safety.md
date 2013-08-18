@@ -8,6 +8,7 @@ Even if the system is fully optional it is enabled by default:
       searchRadius: 5
       verticalTolerance: 5
       teleportHorses: true
+      teleportLeashed: false
 
 * `enabled` controls if the system is enabled - if not, warp safety is not checked at all,
 * `searchRadius` the horizontal radius around a location in blocks in which a safe location should be searched (see below for a more detailed explanation),
