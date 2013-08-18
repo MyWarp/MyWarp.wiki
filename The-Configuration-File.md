@@ -31,6 +31,7 @@ In addition to all the settings from the different functions of MyWarp which are
       searchRadius: 5
       verticalTolerance: 5
       teleportHorses: true
+      teleportLeashed: false
     warpSigns:
       enabled: true
       identifiers:
