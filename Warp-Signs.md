@@ -12,7 +12,7 @@ You enable or disable warp signs completely in the configiguration file. They ar
       - Warp
 
 * `enabled` controls if warp signs are enabled
-* `identifiers` here you can set the identifiers that are used to identify a warp sign. This means, if a a sign has one of those words in the second line enclosed in brackets (e.g. `[MyWarp]`), MyWarp threats the sign as warp sign. Identifiers are case-insensitive.
+* `identifiers` here you can set the identifiers that are used to identify a warp sign. If a sign has one of those words in the second line enclosed in brackets (e.g. `[MyWarp]`), MyWarp threats the sign as warp sign. Identifiers are case-insensitive.
 
 ## Permissions
 The system itself is controlled entirely via permissions:
