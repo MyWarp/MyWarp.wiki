@@ -60,16 +60,16 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 [`mywarp.limit.private.unlimited`](Creation-Limits#bypass-creation-limits)  
 [`mywarp.limit.public.unlimited`](Creation-Limits#bypass-creation-limits)  
 
-[`mywarp.limit.unlimited`](Creation-Limits) - effectively unlimited permissions.
+[`mywarp.limit.unlimited`](Creation-Limits) - all of the above.
 
 ## Economy Permissions
-[`mywarp.economy.ECONOMYNAME`](Economy-Support#setup)  
+[`mywarp.economy.[ECONOMYNAME]`](Economy-Support#setup)  
 [`mywarp.economy.free`](Economy-Support#bypass-fees-completely)  
 
 ## Warmup/Cooldown Permissions
 [`mywarp.cooldown.[COOLDOWN]`](Warmups-and-Cooldown#setup)  
 [`mywarp.cooldown.disobey`](Warmups-and-Cooldowns#bypass-warmupcooldowns)  
-[`mywarp.warmup.[WARMUP]`](Warmups-and-Cooldown#setup) 
+[`mywarp.warmup.[WARMUP]`](Warmups-and-Cooldown#setup)  
 [`mywarp.warmup.disobey`](Warmups-and-Cooldown#bypass-warmupcooldowns)  
 [`mywarp.warmup.disobey.dmgabort`](Warmups-and-Cooldown#bypass-warmupcooldowns)  
 [`mywarp.warmup.disobey.moveabort`](Warmups-and-Cooldown#bypass-warmupcooldowns)  
