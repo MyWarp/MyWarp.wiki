@@ -23,7 +23,7 @@ All commands that use warps take into account if the user have the rights do use
 ## Social Commands
 |command|permission|description|
 |----|----|----|
-|/warp accept|Accepts a warp that has been given by another player|mywarp.warp.soc.accept
+|/warp accept|mywarp.warp.soc.accept|Accepts a warp that has been given by another player
 |/warp give [-df] [player] [name]|mywarp.warp.soc.give mywarp.warp.soc.give.direct mywarp.warp.soc.give.force|Give your warp [name] to [player]. Use [-d] to give the warp directly and [-f] to ignore warp limits, if enabled (also usable if you want to give a warp to offline users).
 |/warp invite [player] [name]|mywarp.warp.soc.invite|Invite [player] to [name]
 |/warp invite [g:group] [name]|mywarp.warp.soc.invite.group|Invites all players in permission [group] to [name] - if [group support](Permission-Reference#a-note-to-group-support) is set correctly
