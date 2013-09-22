@@ -33,6 +33,8 @@ If you want users to bypass limits, you just need to give them the corresponding
 |mywarp.limit.public.unlimited|Users can disobey the public limit defined for them. Other limits still apply.
 |mywarp.limit.unlimited|Users can disobey all limits and, therefore, create as much warps as they want.
 
+**Attention:** Limits can also be bypassed when using the [give-command](Command-Reference#social-commands) with its [f] flag. If you set up limits, make sure that regular players do NOT have the corresponding `mywarp.warp.soc.give.force` permission that is included in the `mywarp.warp.soc.*` permission-set!
+
 ## Examples
 All users can create 10 warps. It's up on their own if these warps are private or public:
 
