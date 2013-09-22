@@ -14,7 +14,7 @@ All commands that use warps take into account if the user have the rights do use
 |/warp update [name]|mywarp.warp.basic.update|Update [name] to your current position
 |/warp welcome [name]|mywarp.warp.basic.welcome|Change the welcome message of [name]. You will be ask to enter the welcome message afterwards. The message can be made dynamic using special [variables](Translations#welcome-messages).
 |/warp point [name]|mywarp.warp.basic.compass|Point your compass to [name]
-|/warp assets/pstats/pinfo/limits [player]|mywarp.warp.basic.assets|Lists all warps created by [player] by typo, together with the corresponding limits 
+|/warp assets/pstats/pinfo/limits [player]|mywarp.warp.basic.assets|Lists all warps created by [player] by type, together with the corresponding limits 
 |/warp list [-p] [-c creator] [-w world] [#]|mywarp.warp.basic.list|List the warps you can visit. Use [-c creator] to list warps of the given creator only and [-w world] to list only warps in the given world. If the warps should be listed by popularity, use [-p].
 |/warp search [-p] [name]|mywarp.warp.basic.search|Searches for a warp you have access to using the provided [name]. Use [-p] to sort the results by popularity rather than alphabetically.
 |/warp info/stats [name]|Gives all available informations about [name]|mywarp.warp.basic.info
