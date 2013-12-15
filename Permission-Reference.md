@@ -55,7 +55,7 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 [`mywarp.admin.*`](How-MyWarp-Works#admin-overrides) - all of the above.
 
 ## Creation Limit Permissions
-[`mywarp.limit.LIMITNAME`](Creation-Limits#limits)  
+[`mywarp.limit.[LIMITNAME]`](Creation-Limits#limits)  
 [`mywarp.limit.total.unlimited`](Creation-Limits#bypass-creation-limits)  
 [`mywarp.limit.private.unlimited`](Creation-Limits#bypass-creation-limits)  
 [`mywarp.limit.public.unlimited`](Creation-Limits#bypass-creation-limits)  
