@@ -36,16 +36,16 @@ To set a custom limit, users must have the corresponding `mywarp.limit.[LIMIT-NA
 **Attention:** If a user happens to have two contradicting limits, the limits are prioritized via alphabetical order using their names. So if a user has permissions for two limit-sets `awesome` and `boring`, the limits defined for awesome apply.
 
 ### World-Specific Setup
-If you need per-world limits, you will need to configure several custom limits and set them as described above. The logic behind the system is similar to thew one used by plugins such as Multiverse-Inventories, so you may find things familiar.
+If you need per-world limits, you will need to configure several custom limits and set them as described above. The logic behind the system is similar to the one used by plugins such as Multiverse-Inventories, so you may find things familiar.
 
 As said above, all limits are global unless configured otherwise. If you want a limit to be affective for certain worlds only, you need to specify all affected worlds in the `affectedWorlds` list. The limit will then only take warps on worlds specified here into account.
 
 **Attention:** World names are case sensitive.
 
-In most situations, you may want to have one limit effective for one world, and another effective on two other worlds. To archive this, you would need to create one custom limit that is effective on the first world only and another custom limit that is effective one the two later worlds only. Than you would need to give users permissions for **both**, as both apply just on different worlds.
+In most situations, you may want to have one limit effective for one world, and another effective for two other worlds. To archive this, you would need to create one custom limit that is effective on the first world only and another custom limit that is effective one the two later worlds only. Than you would need to give users permissions for **both**, as both apply just on different worlds.
 
-It is possible, all through not encouraged, to have limits that overlap each other, meaning a user is affected by two limits one a specific world. When being on this world, the limits are  prioritized via alphabetical order using their names as described above. When being on another world where only one of the two overlapping limits is affective, it also counts the warps created on the former world. 
-Warps to not belong to one limit, but are counted for all limits, that apply for the creator on this world.
+It is possible, all through not encouraged, to have limits that overlap each other, meaning a user is affected by two limits in a specific world. When being in this world, the limits are prioritized via alphabetical order using their names as described above. When being in another world where only one of the two overlapping limits is affective, it also counts the warps created on the former world. 
+Warps do not belong to one limit, but are counted for all limits that apply for the creator on this world.
 
 A note about the default limit: It is, and will always be, global and therefore acts as a fallback. In proper multi-world setups, you want to make sure that no user can fall back on the default limit, but uses the custom, per-world limits instead.
 
