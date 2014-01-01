@@ -1,6 +1,6 @@
 This list contains all Permissions that are used by MyWarp, including the command-related permissions. See the ["Command Reference"](Command-Reference) for a more detailed list of per-command permissions.
 
-By default, users will have absolutely no permissions, you need to assign them via a permissions plugin of your choice. OPs have all permissions, except those that would not made sense (OP hast the permission to create an unlimited number of warps, so he does not need permissions for a certain limit).
+By default, users will have absolutely no permissions, you need to assign them via a permissions plugin of your choice. OPs have all permissions, except those that would not made sense (OPs have the permission to create an unlimited number of warps, so they do not need permissions for a certain limit).
 
 ## A Note To Group Support
 Group support for the (un)invitation is done via permissions. The only problem is that bukkit's permission API does not provide any way of getting the group of a player, so MyWarp needs to hook into the permission plugin directly for that.
