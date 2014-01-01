@@ -24,12 +24,12 @@ In addition to all the settings from the different functions of MyWarp which are
       table: 'warpTable'
       username: 'root'
       password: 'password'
-    locale:
-      locale: en_US
+    localization:
+      defaultLocale: en_US
+      perPlayer: true
     warpSafety:
       enabled: true
       searchRadius: 5
-      verticalTolerance: 5
       teleportHorses: true
       teleportLeashed: false
     warpSigns:
@@ -39,14 +39,17 @@ In addition to all the settings from the different functions of MyWarp which are
       - Warp
     limits:
       enabled: true
-      default:
-        maxTotal: 15
-        maxPublic: 5
-        maxPrivate: 10
-      user:
-        maxTotal: 8
-        maxPublic: 4
-        maxPrivate: 4
+      configured-limits:
+        default:
+          totalLimit: 15
+          publicLimit: 5
+          privateLimit: 10
+        user:
+          totalLimit: 8
+          publicLimit: 4
+          privateLimit: 4
+          affectedWorlds:
+          - test-world
     timers:
       enabled: false
       coolDownNotify: false
