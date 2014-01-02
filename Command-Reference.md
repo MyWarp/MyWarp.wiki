@@ -1,10 +1,11 @@
 This list contains all commands used by MyWarp together with their permissions, divided by their function: basic management, social functions and, of course, admin related tasks. Even if it says /warp here, remember that MyWarp has three build in aliases that you can you use together with these commands: `warp`, `mywarp`, and `mw`.
 
-All commands have an ingame help that explains usage and syntax. It can be called by using the command followed by a _?_. So if you want to see the help-page of _/warp create_ you would type in: `/warp create ?`.
+All commands have an ingame help that explains usage and syntax. It can be called by using the command followed by a `-?`. So if you want to see the help-page of _/warp create_ you would type in: `/warp create -?`.
 
-All commands that use warps take into account if the user have the rights do use and/or modify this warp as described in the "General Usage" article.
+All commands that use warps take into account if the user have the rights do use and/or modify this warp as described in the "[General Usage](How-MyWarp-Works)" article.
 
 ## Basic Commands
+
 |command|permission|description|
 |---|---|---|
 |/warp [name]|mywarp.warp.basic.warp|Warps to [name]
