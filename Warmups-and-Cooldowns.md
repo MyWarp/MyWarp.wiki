@@ -38,7 +38,7 @@ Users can easily bypass warmups and/or cooldowns, if they have the corresponding
 |mywarp.warmup.disobey.dmgabort|User's warmup is not aborted when he takes damage during warmup
 |mywarp.warmup.disobey.moveabort|User's warmup is not aborted when he moves during warmup
 
-Please note that by default ops have all these permissions and are not affected by any cooldown or warmup.
+**Note:** By default OPs have all these permissions and are not affected by any cooldown or warmup.
 
 ## Examples
 All users have to wait 15 seconds before they are teleported to their warp. Afterwards they cannot use /warp for one minute:
