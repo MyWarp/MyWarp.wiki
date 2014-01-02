@@ -1,10 +1,11 @@
-This list contains all commands used by MyWarp together with their permissions, divided by their function: basic management, social functions and, of course, admin related tasks. Arguments enclosed by relational operators (e.g. `<name>`) are required, while arguments enclosed by brackets (e.g. `[player]`) are optional. Normally an argument consist of one world, if multiple words are needed, the argument must be enclosed in double-quotes (e.g. `"This warp-name contains spaces."`).
+This list contains all commands used by MyWarp together with their permissions, divided by their function: basic management, social functions and, of course, admin related tasks. Arguments enclosed by relational operators (e.g. `<name>`) are required, while arguments enclosed by brackets (e.g. `[player]`) are optional. Normally an argument consist of one word - if multiple words are needed, the argument must be enclosed in double-quotes (e.g. `"This warp-name contains spaces."`).   
+Some commands also use flags, a minus followed by a certain character, in order to provide additional, non required information or to modify the behaviour of the command. Some flags also take arguments. A flag-argument must always be entered right after the flag (e.g. `-w awesome-world`). Flags without arguments can be grouped together (e.g. you can write `-df` instead of `-d -f`), flag with arguments obviously not (e.g. `-w awesomeWorld -c myPlayer -p`).
 
 Even if it says /warp here, remember that MyWarp has three build in aliases that you can you use together with these commands: `warp`, `mywarp`, and `mw`. Additional aliases can easily be created using bukkit's build-in [alias function](http://wiki.bukkit.org/Bukkit.yml#aliases).
 
 All commands have an ingame help that explains usage and syntax. It can be called by using the command followed by a `-?`. So if you want to see the help-page of _/warp create_ you would type in: `/warp create -?`.
 
-All commands that use warps take into account if the user have the rights do use and/or modify this warp as described in the "[General Usage](How-MyWarp-Works)" article.
+**Note:** All commands that use warps take into account if the user have the rights do use and/or modify this warp as described in the "[General Usage](How-MyWarp-Works)" article.
 
 ## Basic Commands
 |command|permission|description|
@@ -30,7 +31,7 @@ All commands that use warps take into account if the user have the rights do use
 |/warp invite &lt;player&gt; &lt;name&gt;|`mywarp.warp.soc.invite`|Invites &lt;player&gt; to &lt;name&gt;.
 |/warp invite &lt;g:group&gt; &lt;name&gt;|`mywarp.warp.soc.invite.group`|Invites all players in permission &lt;group&gt; to &lt;name&gt; ([group support](Permission-Reference#a-note-to-group-support) needs to be set correctly).
 |/warp uninvite &lt;player&gt; &lt;name&gt;|`mywarp.warp.soc.uninvite`|Uninvites &lt;player&gt; from &lt;name&gt;.
-|/warp uninvite &lt;group&gt; &lt;name&gt;|`mywarp.warp.soc.uninvite.group`|Uninvites all players in permission &lt;group&gt; to &lt;name&gt; ([group support](Permission-Reference#a-note-to-group-support) needs to be set correctly).<br/>**Attention:** Directly invited players out of the uninvited group can still use your warp.
+|/warp uninvite &lt;group&gt; &lt;name&gt;|`mywarp.warp.soc.uninvite.group`|Uninvites all players in permission &lt;g:group&gt; to &lt;name&gt; ([group support](Permission-Reference#a-note-to-group-support) needs to be set correctly).<br/>**Attention:** Directly invited players out of the uninvited group can still use your warp.
 |/warp public &lt;name&gt; |`mywarp.warp.soc.public`|Makes &lt;name&gt; public.
 |/warp private &lt;name&gt; |`mywarp.warp.soc.private`|Makes &lt;name&gt; private.
 
