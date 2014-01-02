@@ -24,7 +24,7 @@ You can find every setting for warmups/cooldowns in the config-file in the `time
 * `cooldowns` all defined cooldowns (see below),
 * `warmups` all defined warmups (see below).
 
-The way cooldowns and warmups are assigned is very similar to the way used to assign [creation limits](Creation-Limits#setup). The values defined under `default` apply for all users, those defined under other terms such as `user` apply only for those who have the corresponding `mywarp.cooldown.[COOLDOWN-NAME]`  (here: `mywarp.cooldown.user`) and respectively `mywarp.warmup.[WARMUP-NAME]` (here: `mywarp.warmup.user`) permission. You can define as much individual limits here as you need.
+The way cooldowns and warmups are assigned is very similar to the way used to assign [creation limits](Creation-Limits#setting-limits). The values defined under `default` apply for all users, those defined under other terms such as `user` apply only for those who have the corresponding `mywarp.cooldown.[COOLDOWN-NAME]`  (here: `mywarp.cooldown.user`) and respectively `mywarp.warmup.[WARMUP-NAME]` (here: `mywarp.warmup.user`) permission. You can define as much individual limits here as you need.
 
 If a user happens to have two sets, they are prioritized via alphabetical order. So if a user has both, `mywarp.cooldown.awesome` and `mywarp.cooldown.boring` permissions, the cooldown defined for awesome applies.
 
