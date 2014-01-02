@@ -55,7 +55,7 @@ First, make sure that Vault is correctly installed and that you have a working e
 * `informAfterTransaction` controls, if the user should be informed by MyWarp when he was charged (some economy plugins so this by themselves, some not)
 * `fees` all defined warp fees (see below):
 
-The way fees are assign to users is very similar to the way used to assign creation [limits](Creation-Limits#setup). The values defined under `default` apply for all users, those defined under other terms such as `user` apply only for those who have the corresponding `mywarp.economy.[FEE-NAME]`  (here: `mywarp.economy.user`) permission. You can define as much individual fees here as you need. The individual fees are named after there usage:
+The way fees are assign to users is very similar to the way used to assign creation [limits](Creation-Limits#setting-limits). The values defined under `default` apply for all users, those defined under other terms such as `user` apply only for those who have the corresponding `mywarp.economy.[FEE-NAME]`  (here: `mywarp.economy.user`) permission. You can define as much individual fees here as you need. The individual fees are named after there usage:
 * `create` used when a public warp is created via `/warp create`
 * `create-private` used when a private warp is created via `/warp pcreate`
 * `delete` used when a warp is deleted via `/warp delete`
