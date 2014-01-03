@@ -25,16 +25,16 @@ The huge benefit from Java resource bundles over custom implementations is the p
 The structure comes into affect when a child bundle does not exist or does not contain the value needed. Than the value is taken from the parent bundle. If also does not exist here, it is taken from the parent of the former parent and so one. Only if none of the parents contains the value an exception is thrown.
 
 To understand the three (or, in rare contexts, even four) level structure, it might be worth to look at an example. Given that there a three localization files:
-1. `mywarp_lang.yml`
-2. `mywarp_lang_en.yml`
-3. `mywarp_lang_en_US.yml`
+1. `mywarp_lang.yml`   
+2. `mywarp_lang_en.yml`   
+3. `mywarp_lang_en_US.yml`   
 The first bundle (`mywarp_lang.yml`) is the parent of the second (`my warp_lang_en.yml`), and the second is the parent of the third (`mywarp_lang_en_US.yml`).
 
 However, if there would be fourth bundle, `mywarp_lang_en_GB.yml`, it would also be the child of the second bundle, since both, the third and the fourth, are english and only differ in the country (`US` vs. `GB`) they belong to.
 
 ### Benefit from the Parent-Child Structure
 The described structure comes into effect when a user need a translation that does not exist. Looking at the example above, if a user requests a translation using `en_US` as locale, the mechanisms loads the third bundle and everything is fine.    
-But if a user requests a translation using `en_GB`, the mechanisms searches for the corresponding bundle, `mywarp_lang_en_GB.yml` with does not exist. Then, it looks at the parent of the non existing bundle, the second-level `mywarp_lang_en.yml` witch exists and takes the requester value from there.
+But if a user requests a translation using `en_GB`, the mechanisms searches for the corresponding bundle, `mywarp_lang_en_GB.yml` with does not exist. Then, it looks at the parent of the non existing bundle, the second-level `mywarp_lang_en.yml` witch exists and takes the requester value from there.   
 Same goes for a locale that does not exist at all, e.g. `de_DE`. second and third level do not exist, so the mechanisms uses the existing parent of the second level, the default bundle `mywarp_lang.yml` which would be english too.
 
 This logic does not only apply for missing files, but also for missing keys in a translation. If `mywarp_lang_en_US.yml` lacks a requested key, the mechanisms will fall back to the parent that provides it etc. This can be used to quickly create modifications for certain, country specific aspects. Imagine that `mywarp_lang_en.yml` is written in British english, and you want to create a appropriate localization for Americans. To do so, you would simply create `mywarp_lang_en_US.yml`, which _only_ contains the values, that actually differ from those in the parental bundle.
@@ -76,7 +76,6 @@ You can control the formatting of each message by using the well-known Minecraft
 
 |variable|description|
 |----|----|
-|%n|Makes a new line
 |§0|Colours the following text in **Black**
 |§1|Colours the following text in **Dark Blue**
 |§2|Colours the following text in **Dark Green**
