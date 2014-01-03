@@ -68,7 +68,7 @@ Placeholders for numbers are a bit more difficult, as the final format depends f
 #### Choice Formats
 There are also some messages where the whole grammar of the sentence needs to chance as a result of a number (plural instead of singular). In Java, this is done by using a choice format. A choice format is another special placeholder that takes a number and outputs different words depending on predefined conditions (higher, lower than etc).
 
-It is best described by an example, the message a user sees when using a paginated command such as warp-listing with a page number that is too high:
+It is best described by an example, here the message, a user sees, when trying to access a page of a paginated command (like warp-listing) that does not exist:
 
 	There {0,choice,1#is only one page|1<are only {0, number, integer} pages} in total."
 	
