@@ -5,6 +5,7 @@ After a complete rewrite with version 2.6.4, the feature uses yaml-formatted res
 MyWarp comes with two pre-configured language-files, English and German. You will notice the files in the plugin directory.
 
 ## Configuration
+Translations can be configured in the appropriate section in the configuration file. While you can turn of the dynamic translation per player, localizations are always used.
 
 	localization:
 	  defaultLocale: en_US
