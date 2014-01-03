@@ -13,8 +13,8 @@ All commands have an ingame help that explains usage and syntax. It can be calle
 |/warp &lt;name&gt;| ` mywarp.warp.basic.warp ` |Warps the player to &lt;name&gt;, if he may visit it.
 |/warp create &lt;name&gt;<br/>/warp set &lt;name&gt;| ` mywarp.warp.basic.createpublic ` |Creates a new public warp called &lt;name&gt; in the player's current location.
 | /warp pcreate &lt;name&gt; <br/> /warp pset &lt;name&gt; | ` mywarp.warp.basic.createprivate ` |Creates a new private warp called &lt;name&gt; in the player's current location.
-| /warp delete &lt;name&gt; <br/> /warp remove &lt;name&gt; | ` mywarp.warp.basic.delete ` |Deletes the warp &lt;name&gt;
-|/warp update &lt;name&gt;| ` mywarp.warp.basic.update ` |Updates &lt;name&gt; to the player's current position
+| /warp delete &lt;name&gt; <br/> /warp remove &lt;name&gt; | ` mywarp.warp.basic.delete ` |Deletes the warp &lt;name&gt;.
+|/warp update &lt;name&gt;| ` mywarp.warp.basic.update ` |Updates &lt;name&gt; to the player's current position.
 |/warp welcome &lt;name&gt;| ` mywarp.warp.basic.welcome ` |Changes the welcome message of &lt;name&gt;. The player will be ask to enter the welcome message afterwards. <br/>The message can be made dynamic using special [variables](Translations#welcome-messages).
 |/warp point [name]|`mywarp.warp.basic.compass`|Points the player's compass towards [name]. To reset the compass, the command can be used without specifying a warp.
 |/warp assets [player] <br/> /warp pstats [player] <br/> /warp pinfo [player] <br/> /warp limits [player]| ` mywarp.warp.basic.assets ` <br/> ` mywarp.warp.basic.assets.other ` (for other players)|Lists all warps owned by the [player] together with the corresponding warp-limit.
