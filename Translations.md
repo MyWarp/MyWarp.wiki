@@ -24,7 +24,7 @@ The huge benefit from Java resource bundles over custom implementations is the p
 ### Understand the Parent-Child Structure
 The structure comes into affect when a child bundle does not exist or does not contain the value needed. Than the value is taken from the parent bundle. If also does not exist here, it is taken from the parent of the former parent and so one. Only if none of the parents contains the value an exception is thrown.
 
-To understand the three (or, in rare contexts, even four) level structure, it might be worth to look at an example. Given that there a three localization files:
+To understand the three (or, in rare contexts, even four) level structure, it might be worth to look at an example. Given that there a three localization files:   
 1. `mywarp_lang.yml`   
 2. `mywarp_lang_en.yml`   
 3. `mywarp_lang_en_US.yml`   
