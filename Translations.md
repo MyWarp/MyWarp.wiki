@@ -53,11 +53,13 @@ A full explanation of this behaviour, provided by Java's MessageFormat standard,
 A normal placeholder just stands for a string and is just written as a number, enclosed by braces. An example would be the already mentioned warp-removal message:
 
 	You have deleted ''{0}''.
+
 When using the message, MyWarp will replace the `{0}` with the name of the warp that was just removed.
 
 If a message used multiple placeholders for different Strings, the number in the braces is incremented. In most, if not all, cases, the logic follows the order of usage in the english translation (the first placeholder has the lowest number etc.) A perfect example is the message sender to a player that successfully uses the give command:
 
 	You have given ''{0}'' to {1}.
+
 #### Number placeholders
 Placeholders for numbers are a bit more difficult, as the final format depends from language to language. Therefore, Java needs to know that is works with a number to format it accordingly. This special information is given by using a special placeholder, `{0,number}` or even `{0, number, integer}` for integers only. Once again, the number just represents with value the placeholder stands for, the rest just indicates that Java needs to thread the value accordingly. A perfect example is the message a user sees when starting w warp-warmup:
 
@@ -67,6 +69,7 @@ Placeholders for numbers are a bit more difficult, as the final format depends f
 There are also some messages where the whole grammar of the sentence needs to chance as a result of a number (plural instead of singular). In Java, this is done by using a choice format. A choice format is another special placeholder that takes a number and outputs different words depending on predefined conditions (higher, lower than etc).
 
 It is best described by an example, the message a user sees when using a paginated command such as warp-listing with a page number that is too high:
+
 	There {0,choice,1#is only one page|1<are only {0, number, integer} pages} in total."
 	
 Th first part, `0,choice` tells Java it deals with a choice format. All party after that, each separated by commas, are the conditions. Here, of the given number is 1, `only one page` is outputted, but if the number is greater than 1, `are only DYNAMIC-NUMBER pages` is outputted.
