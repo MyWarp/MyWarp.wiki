@@ -23,7 +23,7 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 `mywarp.warp.basic.info`  
 `mywarp.warp.basic.help`  
 
-`mywarp.basic.*` - all of the above.
+`mywarp.warp.basic.*` - all of the above.
 
 * **[Social Command Permissions:](Command-Reference#social-commands)**
 
