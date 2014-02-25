@@ -12,7 +12,7 @@ Welcome to the MyWarp-Wiki. It acts as primary documentation for the project and
 * Read [what features](https://github.com/TheE/MyWarp/wiki/Dynamics) MyWarp offers to make warping more dynamic,
 * Read how to [limit](https://github.com/TheE/MyWarp/wiki/Creation-Limits) how many warps a user can create,
 * Checkout how you can create [warmups and cooldowns](https://github.com/TheE/MyWarp/wiki/Warmups-and-Cooldowns) for warp-usage,
-* Using multiple worlds ant want to limit access via warps? Read about the [world access](https://github.com/TheE/MyWarp/wiki/World-Access) feature.
+* Using multiple worlds and want to limit access via warps? Read about the [world access](https://github.com/TheE/MyWarp/wiki/World-Access) feature.
 * Using an economy-plugin and want to charge your users for using warps? Check how MyWarp's [economy-support](https://github.com/TheE/MyWarp/wiki/Economy-Support) works.
 * Using Dynmap? Enable the [built-in support](https://github.com/TheE/MyWarp/wiki/Dynmap-Support) for it.
 
