@@ -7,9 +7,11 @@ MyWarp comes with two pre-configured language-files, English and German. You wil
 ## Configuration
 Translations can be configured in the appropriate section in the configuration file. While you can turn of the dynamic translation per player, localizations are always used.
 
-	localization:
-	  defaultLocale: en_US
-	  perPlayer: true
+```YAML
+localization:
+  defaultLocale: en_US
+  perPlayer: true
+```
 
 * `defaultLocale` The locale that is used as a default, e.g. for the console or in Dynmap.
 * `perPlayer` Whether each player will receive the matching translation for their locale set in the client (see below). If disabled, everybody will see the locale set under `defaultLocale`.
