@@ -5,19 +5,21 @@ While limits are globally enabled by default, the can be easily disabled, if the
 ## Setup
 MyWarp has a default limit that applies for all users. Additionally you can define more limits for certain users or groups and set them via permissions. In the config-file you will find a section labeled `limits`:
 
-	limits:
-	  enabled: true
-	  configured-limits:
-		default:
-		  totalLimit: 15
-		  publicLimit: 5
-		  privateLimit: 10
-		user:
-		  totalLimit: 8
-		  publicLimit: 4
-		  privateLimit: 4
-		  affectedWorlds:
-		  - test-world
+```YAML
+limits:
+  enabled: true
+  configured-limits:
+    default:
+      totalLimit: 15
+      publicLimit: 5
+      privateLimit: 10
+    user:
+      totalLimit: 8
+      publicLimit: 4
+      privateLimit: 4
+      affectedWorlds:
+      - test-world
+```
 
 * `enabled` controls if the system is enabled,
 * `configured-limits` contains all limits that are configured and usable via permissions.
@@ -70,24 +72,30 @@ Once again, world names are case sensitive.
 ## Examples
 All users can create 10 warps. It is up on their own if these warps are private or public:
 
-	default:
-	  totalLimit: 10
-	  publicLimit: 10
-	  privateLimit: 10
+```YAML
+default:
+  totalLimit: 10
+  publicLimit: 10
+  privateLimit: 10
+```
 
 Users with the `mywarp.limit.example` permission can create up to 10 warps, but only 2 of these can be public. However, 10 private warps are possible:
 
-	example:
-	  totalLimit: 10
-	  publicLimit: 2
-	  privateLimit: 10
+```YAML
+example:
+  totalLimit: 10
+  publicLimit: 2
+  privateLimit: 10
+```
 
 Users with the `mywarp.limit.per-world-example` permission can create 10 warps in total in worlds called main-world and nether. However, only 8 of these warps can be public and 2 can be private:
 
-	per-world-example:
-	  totalLimit: 10
-	  publicLimit: 8
-	  privateLimit: 2
-	  affectedWorlds:
-	  - main-world
-	  - nether
+```YAML
+per-world-example:
+  totalLimit: 10
+  publicLimit: 8
+  privateLimit: 2
+  affectedWorlds:
+  - main-world
+  - nether
+```
