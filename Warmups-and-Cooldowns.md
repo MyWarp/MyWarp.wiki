@@ -3,18 +3,20 @@ If you want to limit how often you users use warps, you may want to use cooldown
 ## Setup
 You can find every setting for warmups/cooldowns in the config-file in the `timers` section. They are disabled by default:
 
-    timers:
-      enabled: false
-      coolDownNotify: false
-      warmUpNotify: true
-      abortOnMove: false
-      abortOnDamage: false
-      cooldowns:
-        default: 15
-        user: 30
-      warmups:
-        default: 15
-        user: 30
+```YAML
+timers:
+  enabled: false
+  coolDownNotify: false
+  warmUpNotify: true
+  abortOnMove: false
+  abortOnDamage: false
+  cooldowns:
+    default: 15
+    user: 30
+  warmups:
+    default: 15
+    user: 30
+```
 
 * `enabled` controls if the system is enabled,
 * `coolDownNotify` if enabled user will receive a message when they have cooled down and can warp again,
@@ -43,14 +45,18 @@ Users can easily bypass warmups and/or cooldowns, if they have the corresponding
 ## Examples
 All users have to wait 15 seconds before they are teleported to their warp. Afterwards they cannot use /warp for one minute:
 
-    cooldowns:
-      default: 60
-    warmups:
-      default: 15
+```YAML
+cooldowns:
+  default: 60
+warmups:
+  default: 15
+```
 
 Users with `mywarp.cooldown.example` and `mywarp.warmup.example` are teleported directly, but must wait two minutes before they can use /warp again:
 
-    cooldowns:
-      example: 120
-    warmups:
-      example: 0
+```YAML
+cooldowns:
+  example: 120
+warmups:
+  example: 0
+```
