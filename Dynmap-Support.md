@@ -3,16 +3,18 @@ If you are using [Dynmap](http://dev.bukkit.org/server-mods/dynmap/), you might 
 ## Usage
 You can fully customize the way MyWarp's marker will look in `DynMap` section of the configuration-file:
 
-    dynmap:
-      enabled: false
-      layer:
-        displayName: 'MyWarp'
-        hideByDefault: false
-        priority: 10
-      marker:
-        showLabel: false
-        iconID: 'mywarp_warp-32'
-        minZoom: 0
+```YAML
+dynmap:
+  enabled: false
+  layer:
+    displayName: 'MyWarp'
+    hideByDefault: false
+    priority: 10
+  marker:
+    showLabel: false
+    iconID: 'mywarp_warp-32'
+    minZoom: 0
+```
 
 Most settings are divided between `layer` and `marker`, depending on their effect:
 * `enabled` controls if the support is enabled,
@@ -26,7 +28,7 @@ Most settings are divided between `layer` and `marker`, depending on their effec
 If the system is enabled and Dynmap is not used, you will see an error-message in the console and support will be disabled until the next server (re)start or reload.
 
 ### Configure the label-text
-MyWarp gives you full control over the text visible on each warp's label. All you need to do is editing the corresponding entry in the active [language-file](Translations):
+MyWarp gives you full control over the text visible on each warp's label. All you need to do is editing the corresponding entry in the active [localization-file](Translations):
 
     dynmap.marker:<b>%warp%</b></br><i>Created by %creator%</i>
 
