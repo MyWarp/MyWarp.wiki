@@ -17,9 +17,11 @@ Please note that users, even those with `mywarp.admin.*` permission, will not se
 ## Example
 Users may use warps in worlds called _sky-city_ and _CASTLE-LAND_, but not in world _Nether_ - they will not even see warps in _Nether_ when listing or searching warps. Once they are in _Nether_ they can use all warps inside that world and also warp to _sky-city_ and _CASTLE-LAND_.  
 
-    permissions:
-      - mywarp.warp.world.sky-city
-      - mywarp.warp.world.CASTLE-LAND
-      - mywarp.warp.world.currentworld
+```YAML
+permissions:
+- mywarp.warp.world.sky-city
+- mywarp.warp.world.CASTLE-LAND
+- mywarp.warp.world.currentworld
+```
 
 **Attention**: the actual syntax depends on the permission plugin you are using!
