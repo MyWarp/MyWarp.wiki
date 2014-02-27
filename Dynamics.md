@@ -20,8 +20,10 @@ Warp suggestions continues were the intelligent part described here left of. Whe
 
 Warp suggestions are enabled by default:
 
-    dynamics:
-      suggestWarps: true
+```YAML
+dynamics:
+  suggestWarps: true
+```
 
 ### Example
 If we look at the last example above, Joe will not be send to any warp if he uses _/warp arm_ because he could have meant both, _Farm_ and _farm_. Now let us assume that _farm_ has been visited 5 times, while _Farm_ has been visited 28 times. And because of this MyWarp will ask Joe if he may have meant _Farm_.
