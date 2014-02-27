@@ -3,11 +3,13 @@ While warps will (nearly) always point to a safe location when they are created,
 The system is completely optional, but enabled by default.
 
 ## Configuration
-    warpSafety:
-      enabled: true
-      searchRadius: 5
-      teleportHorses: true
-      teleportLeashed: false
+```YAML
+warpSafety:
+  enabled: true
+  searchRadius: 5
+  teleportHorses: true
+  teleportLeashed: false
+```
 
 * `enabled` controls if the system is enabled - if not, a warp's safety is not checked at all,
 * `searchRadius` the radius around a location in blocks in which a safe location should be searched (see below for a more detailed explanation),
