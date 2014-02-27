@@ -6,50 +6,56 @@ MyWarp uses [Vault](http://dev.bukkit.org/server-mods/vault/) for economy suppor
 
 First, make sure that Vault is correctly installed and that you have a working economy plugin supported by Vault. MyWarp will automatically deactivate every economy support if it is unable to hook into Vault correctly!
 
-    economy:
-      enabled: false
-      informAfterTransaction: true
-      fees:
-        default:
-          create: 25
-          create-private: 25
-          delete: 25
-          give: 25
-          help: 0
-          invite: 25
-          list: 0
-          listall: 0
-          point: 25
-          private: 25
-          public: 25
-          search: 0
-          uninvite: 25
-          update: 25
-          warp-player: 25
-          warp-sign-create: 25
-          warp-sign-use: 25
-          warp-to: 25
-          welcome: 25
-        user:
-          create: 50
-          create-private: 50
-          delete: 50
-          give: 25
-          help: 0
-          invite: 25
-          list: 0
-          listall: 0
-          point: 25
-          private: 25
-          public: 25
-          search: 0
-          uninvite: 25
-          update: 50
-          warp-player: 50
-          warp-sign-create: 25
-          warp-sign-use: 25
-          warp-to: 50
-          welcome: 25
+```YAML
+economy:
+  enabled: false
+  informAfterTransaction: true
+  fees:
+    default:
+      assets: 0
+      accept: 0
+      create: 25
+      create-private: 25
+      delete: 25
+      give: 25
+      help: 0
+      info: 0
+      invite: 25
+      list: 0
+      point: 25
+      private: 25
+      public: 25
+      search: 0
+      uninvite: 25
+      update: 25
+      warp-player: 25
+      warp-sign-create: 25
+      warp-sign-use: 25
+      warp-to: 25
+      welcome: 25
+    user:
+      assets: 0
+      accept: 25
+      create: 50
+      create-private: 50
+      delete: 50
+      give: 25
+      help: 0
+      info: 0
+      invite: 25
+      list: 0
+      point: 25
+      private: 25
+      public: 25
+      search: 0
+      uninvite: 25
+      update: 50
+      warp-player: 50
+      warp-sign-create: 25
+      warp-sign-use: 25
+      warp-to: 50
+      welcome: 25
+```
 
 * `enabled` controls if the system is enabled,
 * `informAfterTransaction` controls, if the user should be informed by MyWarp when he was charged (some economy plugins so this by themselves, some not)
