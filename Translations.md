@@ -77,32 +77,32 @@ It is best described by an example, here the message, a user sees, when trying t
 Th first part, `0,choice` tells Java it deals with a choice format. All party after that, each separated by commas, are the conditions. Here, of the given number is 1, `only one page` is outputted, but if the number is greater than 1, `are only DYNAMIC-NUMBER pages` is outputted.
 
 ### Formatting Codes
-You can control the formatting of each message by using the well-known Minecraft formatting codes:
+You can control the formatting of each message by using the well-known Minecraft formatting codes with a `&`:
 
 |variable|description|
 |----|----|
-|§0|Colours the following text in **Black**
-|§1|Colours the following text in **Dark Blue**
-|§2|Colours the following text in **Dark Green**
-|§3|Colours the following text in **Dark Aqua**
-|§4|Colours the following text in **Dark Red**
-|§5|Colours the following text in **Purple**
-|§6|Colours the following text in **Gold**
-|§7|Colours the following text in **Gray**
-|§8|Colours the following text in **Dark Gray**
-|§9|Colours the following text in **Blue**
-|§a|Colours the following text in **Green**
-|§b|Colours the following text in **Aqua**
-|§c|Colours the following text in **Red**
-|§d|Colours the following text in **Light Purple**
-|§e|Colours the following text in **Yellow**
-|§f|Colours the following text in **White**
-|§k|**Obfuscates** the following text (making it unreadable)
-|§l|Formates the following text in **Bold**
-|§m|**Strikethrough** the following text
-|§n|**Underlines** the following text
-|§o|Formates the following text in **Italic**
-|§r|**Resets** all used values (white, non formated text)
+|&0|Colours the following text in **Black**
+|&1|Colours the following text in **Dark Blue**
+|&2|Colours the following text in **Dark Green**
+|&3|Colours the following text in **Dark Aqua**
+|&4|Colours the following text in **Dark Red**
+|&5|Colours the following text in **Purple**
+|&6|Colours the following text in **Gold**
+|&7|Colours the following text in **Gray**
+|&8|Colours the following text in **Dark Gray**
+|&9|Colours the following text in **Blue**
+|&a|Colours the following text in **Green**
+|&b|Colours the following text in **Aqua**
+|&c|Colours the following text in **Red**
+|&d|Colours the following text in **Light Purple**
+|&e|Colours the following text in **Yellow**
+|&f|Colours the following text in **White**
+|&k|**Obfuscates** the following text (making it unreadable)
+|&l|Formates the following text in **Bold**
+|&m|**Strikethrough** the following text
+|&n|**Underlines** the following text
+|&o|Formates the following text in **Italic**
+|&r|**Resets** all used values (white, non formated text)
 
 For a better understanding of colour and formatting you might want to have a look at the corresponding [articel](http://www.minecraftwiki.net/wiki/Formatting_codes) in the Minecraft-Wiki.
 
@@ -117,6 +117,8 @@ Welcome messages have a special set of usable variables that can be used in both
 |%visits%|The current number of visits.
 |%warp%|The name of the warp.
 |%world%|The name of the world the warp is located in.
+
+**Note:** Welcome messages also support the formatting codes mentioned above, both in the localization-file and in-game.
 
 ## Keep custom language-files up-to-date
 Localizations bundled with MyWarp will always be updated automatically, when new keys are added with a plugin update. Custom localizations, meaning languages that MyWarp does not provide, must be updated manually. Missing keys are taken from the appropriate parental bundle, as described above.
