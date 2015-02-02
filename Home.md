@@ -1,4 +1,4 @@
-![MyWarp](http://dev.bukkit.org/media/images/55/821/MyWarp_horLogo.png)
+![MyWarp](https://raw.githubusercontent.com/wiki/TheE/MyWarp/images/logo_vertical.png)
 
 Welcome to the MyWarp-Wiki. It acts as primary documentation for the project and contains all information about the project. 
 
