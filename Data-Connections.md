@@ -1,60 +1,60 @@
-MyWarp uses either SQLite or MySQL to save warps, while SQlite is the default. Both implementations are fast and should work for all sizes of warp networks, so which one you choose depends entirely on your needs and preferences.
+MyWarp uses either SQLite or MySQL to store warps. Both implementations are fast and should work for all sizes of warp networks, so which one you choose depends entirely on your needs and preferences.
 
 ## SQLite
-As sad above, SQLite is the default way of saving warps. If you want to use SQlite, just make sure that MySQL is not enabled:
+SQLite is the default way of storing warps. If you want to use SQlite, just make sure that MySQL is not enabled:
 
-```YAML
-mysql:
-  enabled: false
+```
+mysql.enabled: false
 ```
 
-The SQLite database will be created in the plugins's data folder, usually named _warps.db_.
+The SQLite database will be created in the plugins's data folder, usually named _mywarps.db_.
 
 ### SQLite database layout
-MyWarp will create one table named _warpTable_ that contains all the warps with there specific informations (position, invited players and groups, welcome messages...). For reference you can find the command used to create the database below:
-
-```SQL
-CREATE TABLE `warpTable` (`id` INTEGER PRIMARY KEY, `name` varchar(32) NOT NULL DEFAULT 'warp', `creator` varchar(32) NOT NULL DEFAULT 'Player', `world` varchar(32) NOT NULL DEFAULT '0', `x` DOUBLE NOT NULL DEFAULT '0', `y` smallint NOT NULL DEFAULT '0', `z` DOUBLE NOT NULL DEFAULT '0', `yaw` smallint NOT NULL DEFAULT '0', `pitch` smallint NOT NULL DEFAULT '0', `publicAll` boolean NOT NULL DEFAULT '1', `permissions` text NOT NULL, `groupPermissions` text NOT NULL, `welcomeMessage` varchar(100) NOT NULL DEFAULT '', `visits` int DEFAULT '0');
-```
+MyWarp database layout is highly normalized and used multiple tables. It is automatically updated when needed by relying on FlyWay. For reference, the database creation scripts can be found here.
 
 ## MySQL
-If you want to use MySQL you need to enable it in the `mysql` section in config-file and provide all informations needed to connect to the database-server, including host, port and user:
+If you want to use MySQL you need to enable it in the `mysql` section in config-file and provide all informations needed to connect to the database-server::
 
-```YAML
-mysql:
-  enabled: false
-  host: 'localhost'
-  port: 3306
-  database: 'minecraft'
-  table: 'warpTable'
-  username: 'root'
-  password: 'password'
+```
+  mysql.enabled: false
+  mysql.dsn: 'jdbc:mysql://localhost/mywarp'
+  mysql.username: 'username'
+  mysql.password: 'password'
 ```
 
 * `enabled` controls if you want to use MySQL,
-* `host` the host the MySQL-Server is running on,
-* `port` the port that is used by the server,
-* `database` the database that should contain the table,
-* `table` the name of the table that is used to store the warps. MyWarp will create it if it does not exist,
+* `dsn` the [data source name](https://de.wikipedia.org/wiki/Data_Source_Name) of MySQL-Server, including the database to use,
 * `username` the MySQL user that is used to access the server,
 * `password` the password of the user entered above.
 
-**Attention:** Even if it says `root` in the default configuration, you should always use a user that only has as many rights as needed!
+> **Attention:** MyWarp manages its scheme automatically by relying on FlyWay. It is recommended to use a separated database for MyWarp only because MyWarp will create multiple tables.
 
 Once you have entered all informations, just (re)start your server. MyWarp will try to connect with the database using the provided informations. If it cannot connect (mostly because the informations are not correct) you will see an error message in the console and MyWarp will disable itself.
 
 ### MySQL database layout
-As in SQLite, MyWarp only needs one table that contains all warps with there specific informations (position, invited players and groups, welcome messages...). For reference you can find the command used to create the database below (assuming the table name is `warpTable`):
+MyWarp database layout is highly normalized and used multiple tables. It is automatically updated when needed by relying on FlyWay. For reference, the database creation scripts can be found here.
 
-```SQL
-CREATE TABLE `warpTable` (`id` INTEGER PRIMARY KEY NOT NULL AUTO_INCREMENT, `name` varchar(32) NOT NULL DEFAULT 'warp', `creator` varchar(32) NOT NULL DEFAULT 'Player', `world` varchar(32) NOT NULL DEFAULT '0', `x` DOUBLE NOT NULL DEFAULT '0', `y` smallint NOT NULL DEFAULT '0', `z` DOUBLE NOT NULL DEFAULT '0', `yaw` smallint NOT NULL DEFAULT '0', `pitch` smallint NOT NULL DEFAULT '0', `publicAll` boolean NOT NULL DEFAULT '1', `permissions` text NOT NULL, `groupPermissions` text NOT NULL, `welcomeMessage` varchar(100) NOT NULL DEFAULT '', `visits` int DEFAULT '0');
-```
 
 ## Migrating
 If you want to change from SQlite to MySQL or vice-versa and wish to keep existing warps, MyWarp can do the migration for you. Just configure the new database as described above and use the following command:
 
 |Command|Permissions|
 |----|----|
-|/warp import [-f] [sqlite/mysql]|mywarp.admin.import
+|/warp import sqlite [path/to/sqlite/db]|mywarp.admin.import
+|/warp import mysql [dsn] [username] [password]|mywarp.admin.import
 
-The command will connect to the given database (which should be the old one) using the informations provided in the configuration-file and try to import all warps into the new database. Already existing warps will be skipped unless [-f] is used.
+> **Note:** The path is parsed relatively to MyWarp's data-folder.
+
+The command will connect to the given database (which should be the old one) using the informations provided in the configuration-file and try to import all warps into the new database. Already existing warps will be skipped.
+
+### Migrating from versions prior to 3.0
+To migrate from versions prior to 3.0 with used a completely different database layout use the commands below.
+
+|Command|Permissions|
+|----|----|
+|/warp import pre3-sqlite [path/to/sqlite/db]|mywarp.admin.import
+|/warp import pre3-mysql [dsn] [username] [password] [tableName]|mywarp.admin.import
+
+> **Note:** The path is parsed relatively to MyWarp's data-folder.
+
+This migration will import all compatible warps into the new database while converting all player names to UUIDs. Names that do not have a matching UUID will be skipped, as will warps that can not be connected to an existing world.
