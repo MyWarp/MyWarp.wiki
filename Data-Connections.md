@@ -48,7 +48,7 @@ If you want to change from SQlite to MySQL or vice-versa and wish to keep existi
 The command will connect to the given database (which should be the old one) using the informations provided in the configuration-file and try to import all warps into the new database. Already existing warps will be skipped.
 
 ### Migrating from versions prior to 3.0
-To migrate from versions prior to 3.0 with used a completely different database layout use the commands below.
+To migrate from versions prior to 3.0 with used a completely different database layout use the commands below. Please note that currently there is **no way to downgrade** to older versions from 3.0. 
 
 |Command|Permissions|
 |----|----|
