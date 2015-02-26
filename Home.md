@@ -1,8 +1,8 @@
 ![MyWarp](https://raw.githubusercontent.com/wiki/TheE/MyWarp/images/logo_vertical.png)
 
-Welcome to the MyWarp-Wiki. It acts as primary documentation for the project and contains all information about the project.
+Welcome to the MyWarp wiki. It acts as primary documentation for end-users. Unless explicitly noted, the information cover the latest stable version. Likewise platform specific behaviour is also covered explicitly.
 
->**Note:** Most of the information available in this wiki apply to MyWarp 2. And are not yet updated to MyWarp 3.
+>**Note:** Most of the information available in this wiki was written for MyWarp 2 and are not yet updated to MyWarp 3.
 
 ## Basics
 * If you are new to MyWarp, you should read the [introduction](https://github.com/TheE/MyWarp/wiki/How-MyWarp-Works) to understand how MyWarp manages Warps,
