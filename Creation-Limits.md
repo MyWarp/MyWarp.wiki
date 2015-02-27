@@ -62,11 +62,11 @@ Limits can be disobeyed via permissions:
 
 | Permission | Effect |
 | ----- | ----- |
-|mywarp.limit.disobey.[WORLDNAME].total | The total limit does not apply on this world. |
-|mywarp.limit.disobey.[WORLDNAME].private | The private limit does not apply on this world. |
-|mywarp.limit.disobey.[WORLDNAME].public | The public limit does not apply on this world. |
-|mywarp.limit.disobey.[WORLDNAME].* | No limit applies on this world. |
-|mywarp.limit.disobey.total | The total limit does not apply anywhere. |
-|mywarp.limit.disobey.private | The private limit does not apply anywhere. |
-|mywarp.limit.disobey.public | The public limit does not apply anywhere. |
-|mywarp.limit.disobey.* | No limit applies anywhere. |
+|`mywarp.limit.disobey.[WORLDNAME].total` | The total limit does not apply on this world. |
+|`mywarp.limit.disobey.[WORLDNAME].private` | The private limit does not apply on this world. |
+|`mywarp.limit.disobey.[WORLDNAME].public` | The public limit does not apply on this world. |
+|`mywarp.limit.disobey.[WORLDNAME].*` | No limit applies on this world. |
+|`mywarp.limit.disobey.total` | The total limit does not apply anywhere. |
+|`mywarp.limit.disobey.private` | The private limit does not apply anywhere. |
+|`mywarp.limit.disobey.public` | The public limit does not apply anywhere. |
+|`mywarp.limit.disobey.*` | No limit applies anywhere. |
