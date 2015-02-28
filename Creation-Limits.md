@@ -15,6 +15,8 @@ Each limit consists of four distinct values:
 
 On Bukkit limits are defined in the configuration file and than set via permission. There is a **default limit** that applies for anybody who does not have a more specific limit. Since it acts like a fallback it is always global.
 
+To enable limit, set `limits.enabled` to `true`.
+
 An example with three configured limits would look like this:
 
 ````YAML
