@@ -10,7 +10,7 @@ mysql.enabled: false
 The SQLite database will be created in the plugins's data folder, usually named _mywarps.db_.
 
 ### SQLite database layout
-MyWarp database layout is highly normalized and used multiple tables. It is automatically updated when needed by relying on FlyWay. For reference, the database creation scripts can be found here.
+MyWarp database layout is highly normalized and used multiple tables. It is automatically updated when needed by relying on FlyWay.
 
 ## MySQL
 If you want to use MySQL you need to enable it in the `mysql` section in config-file and provide all informations needed to connect to the database-server::
@@ -32,7 +32,7 @@ If you want to use MySQL you need to enable it in the `mysql` section in config-
 Once you have entered all informations, just (re)start your server. MyWarp will try to connect with the database using the provided informations. If it cannot connect (mostly because the informations are not correct) you will see an error message in the console and MyWarp will disable itself.
 
 ### MySQL database layout
-MyWarp database layout is highly normalized and used multiple tables. It is automatically updated when needed by relying on FlyWay. For reference, the database creation scripts can be found here.
+MyWarp database layout is highly normalized and used multiple tables. It is automatically updated when needed by relying on FlyWay.
 
 
 ## Migrating
@@ -57,4 +57,4 @@ To migrate from versions prior to 3.0 with used a completely different database 
 
 > **Note:** The path is parsed relatively to MyWarp's data-folder.
 
-This migration will import all compatible warps into the new database while converting all player names to UUIDs. Names that do not have a matching UUID will be skipped, as will warps that can not be connected to an existing world.
+This migration will import all compatible warps into the new database while converting all player names to UUIDs. Names that do not have a matching UUID will be skipped, as will warps that lie on a world that is not present on the server when importing. All skips are logged to the console.
