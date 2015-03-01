@@ -62,7 +62,7 @@ economy:
       warpSignCreate: 10
 ````
 * Users under the `default` limit are charged `10` points for using warps and warp signs, but can use the info, help, list and assets commands for free. Anything else costs them `25` points.
-* Users with the `vip` limit will be charged for creating warps and warp signs. Not that all other entries are omitted, with automatically sets them to `0` - so any other action is free. 
+* Users with the `vip` limit will be charged for creating warps and warp signs. Note that all other entries are omitted, witch automatically sets them to `0` - so any other action is free. 
 
 To have one of the configured fees, a user must have the corresponding `mywarp.economy.[NAME]` permission. So, for example, to have the fees defined under `vip` above, a user must have the `mywarp.economy.vip` permission.
 
