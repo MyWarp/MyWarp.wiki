@@ -10,23 +10,23 @@ This article summarizes the different configuration options in the configuration
 | `settings.showTeleportEffect` | If set, players who use warps disappear in a poof of smoke. |
 | `localization.defaultLocale` | The default locale. It acts as fallback if per player localizations are not used or a player does not have a valid locale. |
 | `localization.perPlayer` |  If set, the localization will be requested using the locale of each individual player. |
-| `teleportSafety.enabled` | See teleport safety. |
+| `teleportSafety.enabled` | See [[teleport safety|Teleport-Safety]]. |
 | `teleportSafety.searchRadius` | |
-| `warpSigns.enabled` | See warp signs. |
+| `warpSigns.enabled` | See [[warp signs|Warp-Signs]]. |
 | `warpSigns.identifier` | |
-| `mysql.enabled` | See data connections. |
+| `mysql.enabled` | See [[data connections|Data-Connections]]. |
 | `mysql.dsn` | |
 | `mysql.username` | |
 | `mysql.password` | |
-| `limits.enabled` | See limits. |
+| `limits.enabled` | See [[creation limits|Creation-Limits]]. |
 | `limits.defaultLimit` | |
-| `timers.enabled` | See timers. |
+| `timers.enabled` | See [[warmups and cooldowns|Warmups-and-Cooldowns]]. |
 | `timers.warpCooldown.notifyOnFinish` | |
 | `timers.warpWarmup.abortOnDamage` | |
 | `timers.warpWarmup.abortOnMove`  | |
 | `timers.warpWarmup.notifyOnStart` | |
 | `timers.defaultTimer` | |
-| `economy.enabled` | See economy and fees.
+| `economy.enabled` | See [[economy and fees|Economy-and-Fees]].
 | `economy.informAfterTransaction` | |
 | `economy.defaultFee` | |
 
