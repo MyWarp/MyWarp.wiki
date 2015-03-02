@@ -1,4 +1,6 @@
-#### Getting started:
+[[Home|Home]]
+
+### Getting started:
 * [[Introduction|Introduction]]
 * [[Configuration Reference|Configuration-Reference]]
 * [[Command Reference|Command-Reference]]
@@ -16,5 +18,5 @@
 * [[Warmups and Cooldowns|Warmups-and-Cooldowns]]
 * [[World Access Control|World-Access-Control]]
 
-#### Platform Specific Functions:
+#### Platform Specific:
 * [[Dynmap Integration|Dynmap-Integration]]
