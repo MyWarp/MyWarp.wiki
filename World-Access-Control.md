@@ -4,7 +4,11 @@ Warps inaccessible from the current location are completely hidden. They are, fo
 
 ## Configuration
 
-World access control is disabled by default and must be enabled in the configuration file, just set `settings.controlWorldAccess`to `true`.
+World access control must be enabled in the configuration file:
+
+| Configuration Node | Effect |
+| ---- | ---- |
+| `settings.worldAccessControl` | Controls whether world access control are enabled. |
 
 The system itself is controlled via permission:
 
