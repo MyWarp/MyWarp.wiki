@@ -30,6 +30,9 @@ In a system controlled by its users, it is important that administrators can int
 
 Additionally, MyWarp provides a lot of ways to limit or regulate usage of warps. For example, it can be connected with an external economy to charge for some functions, warp creation limits can be set up or cooldown and warmups can forbid a to frequent usage of warps - check the [home](Home) page for more information.
 
+## Name Changes
+Since February 2015, Minecraft allows registered players to change their name. Since version 3, MyWarp fully supports name changes by storing only the universal unique identifier of a player. In actions where the name is actually involved, MyWarp resolves this UUID on a best afford basis: If a player with the UUID is online or present in the cache, his name is displayed. If no such player could be found, the UUID is displayed.
+
 ## Further information
 MyWarp has been around since January 2011. It was started by Taylor "tkelly" Kelly together with MyHome, a plugin that provides a self managing network of homes only. After tkelly left, MyWarp was continued by Arthur "flames" Mayer and later by Andy "spathzilla" F. who was joined by "_thee" soon after.
 
