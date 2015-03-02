@@ -1,4 +1,4 @@
-The Bukkit version of MyWarp can hook into Dynmap to display, and automatically update Markers for public warps.
+The Bukkit version of MyWarp can hook into Dynmap to display and automatically update Markers for public warps.
 
 To use the integration, the Dynmap plugin needs to be installed and configured. MyWarp will automatically disable the Dynmap integration if the plugin is not found.
 
