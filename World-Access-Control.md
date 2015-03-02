@@ -1,6 +1,6 @@
-MyWarp allows you to restrict world access via warps. You may forbit using warps to change worlds, or you may allow warp usage from one world to another, but not back.
+MyWarp allows you to restrict world access via warps. You may forbid using warps to travel from one world to another, or you may allow warp usage from one world to another, but not back.
 
-Warps inaccessible from the current location are completly hidden. They are, for example, not visible when using the list or the info command.
+Warps inaccessible from the current location are completely hidden. They are, for example, not visible when using the list or the info command.
 
 ## Configuration
 
@@ -8,7 +8,7 @@ World access control is disabled by default and must be enabled in the configura
 
 The system itself is controlled via permission:
 
-|Permission|Effect|
+| Permission | Effect |
 |----|----|
 |`mywarp.warp.world.[WORLDNAME]`|Allows usage of warps in the given world.
 |`mywarp.warp.world.currentworld`|Allows usage of warps inside the user's current world, but not warps in other worlds.

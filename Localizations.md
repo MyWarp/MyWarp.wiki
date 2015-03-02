@@ -1,5 +1,7 @@
 MyWarp allows you to configure every message users will ever see when using the plugin. Using this system allows you to adjust the plugin perfectly to the needs of your server, whether you want to translate everything for non-english speakers or just adjust some messages so they fit the theme of your server (RPG...), everything is possible. Not changeable are error messages that are only visible in the console due to security concerns.
 
+>**Attention:** User configurable translations are not yet available in MyWarp3. The information below apply for MyWarp 2.6.x.
+
 After a complete rewrite with version 2.6.4, the feature uses yaml-formatted resource bundles, the Java standard for localizations. In addition, dynamic per-player localizations where added for multi-language servers.
 
 MyWarp comes with two pre-configured language-files, English and German. You will notice the files in the plugin directory.
@@ -26,17 +28,17 @@ The huge benefit from Java resource bundles over custom implementations is the p
 ### Understand the Parent-Child Structure
 The structure comes into affect when a child bundle does not exist or does not contain the value needed. Than the value is taken from the parent bundle. If also does not exist here, it is taken from the parent of the former parent and so one. Only if none of the parents contains the value an exception is thrown.
 
-To understand the three (or, in rare contexts, even four) level structure, it might be worth to look at an example. Given that there a three localization files:   
-1. `mywarp_lang.yml`   
-2. `mywarp_lang_en.yml`   
-3. `mywarp_lang_en_US.yml`   
+To understand the three (or, in rare contexts, even four) level structure, it might be worth to look at an example. Given that there a three localization files:
+1. `mywarp_lang.yml`
+2. `mywarp_lang_en.yml`
+3. `mywarp_lang_en_US.yml`
 The first bundle (`mywarp_lang.yml`) is the parent of the second (`my warp_lang_en.yml`), and the second is the parent of the third (`mywarp_lang_en_US.yml`).
 
 However, if there would be fourth bundle, `mywarp_lang_en_GB.yml`, it would also be the child of the second bundle, since both, the third and the fourth, are english and only differ in the country (`US` vs. `GB`) they belong to.
 
 ### Benefit from the Parent-Child Structure
-The described structure comes into effect when a user need a translation that does not exist. Looking at the example above, if a user requests a translation using `en_US` as locale, the mechanisms loads the third bundle and everything is fine.    
-But if a user requests a translation using `en_GB`, the mechanisms searches for the corresponding bundle, `mywarp_lang_en_GB.yml` with does not exist. Then, it looks at the parent of the non existing bundle, the second-level `mywarp_lang_en.yml` witch exists and takes the requester value from there.   
+The described structure comes into effect when a user need a translation that does not exist. Looking at the example above, if a user requests a translation using `en_US` as locale, the mechanisms loads the third bundle and everything is fine.
+But if a user requests a translation using `en_GB`, the mechanisms searches for the corresponding bundle, `mywarp_lang_en_GB.yml` with does not exist. Then, it looks at the parent of the non existing bundle, the second-level `mywarp_lang_en.yml` witch exists and takes the requester value from there.
 Same goes for a locale that does not exist at all, e.g. `de_DE`. second and third level do not exist, so the mechanisms uses the existing parent of the second level, the default bundle `mywarp_lang.yml` which would be english too.
 
 This logic does not only apply for missing files, but also for missing keys in a translation. If `mywarp_lang_en_US.yml` lacks a requested key, the mechanisms will fall back to the parent that provides it etc. This can be used to quickly create modifications for certain, country specific aspects. Imagine that `mywarp_lang_en.yml` is written in British english, and you want to create a appropriate localization for Americans. To do so, you would simply create `mywarp_lang_en_US.yml`, which _only_ contains the values, that actually differ from those in the parental bundle.
@@ -73,7 +75,7 @@ There are also some messages where the whole grammar of the sentence needs to ch
 It is best described by an example, here the message, a user sees, when trying to access a page of a paginated command (like warp-listing) that does not exist:
 
 	There {0,choice,1#is only one page|1<are only {0, number, integer} pages} in total."
-	
+
 Th first part, `0,choice` tells Java it deals with a choice format. All party after that, each separated by commas, are the conditions. Here, of the given number is 1, `only one page` is outputted, but if the number is greater than 1, `are only DYNAMIC-NUMBER pages` is outputted.
 
 ### Formatting Codes

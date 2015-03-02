@@ -1,62 +1,64 @@
-If you want to limit how often you users use warps, you may want to use cooldowns and/or warmups. Basically this system forces users to wait a certain time before they are teleported or before they can teleport again. The whole system is very flexible and should cover any possible setup.
+MyWarp allows you to create cooldowns and warmups that run after or before a certain feature is used. At the moment, only usage of warps is supported.
 
-## Setup
-You can find every setting for warmups/cooldowns in the config-file in the `timers` section. They are disabled by default:
+## Timers
 
-```YAML
+Timers define how long a warmup or cooldown runs. The definition is written in seconds.
+
+* The `warpCooldown` timer defines, how long a user needs to cooldown *after* warps where used.
+* The `warpWarmup` timer defines, how long a user needs to warmup *before* he is teleported to a warp.
+
+## Configuration
+
+### General setup
+
+Timers need to enabled in the configuration file:
+
+| Configuration Node | Effect |
+| ---- | ---- |
+| `timers.enabled` | Controls whether timers are enabled |
+| `timers.warpCooldown.notifyOnFinish` | If enabled, the user is notified after his cooldown ended. |
+| `timers.warpWarmup.abortOnDamage` | If enabled, the warmup is aborted if the user moves. |
+| `timers.warpWarmup.abortOnMove` | If enabled, the warmup is aborted if the user takes damage. |
+| `timers.warpWarmup.notifyOnStart` | If enabled, the user is notified when his warmup starts. |
+
+### On Bukkit
+
+On Bukkit, timers are defined in the configuration file and than set via permission. There is a **default timer** that applies for anybody who does not have a more specific timer.
+
+An example with one configured timer looks like this:
+
+````YAML
 timers:
-  enabled: false
-  coolDownNotify: false
-  warmUpNotify: true
-  abortOnMove: false
-  abortOnDamage: false
-  cooldowns:
-    default: 15
-    user: 30
-  warmups:
-    default: 15
-    user: 30
-```
+  enabled: true
+  warpCooldown:
+    notifyOnFinish: false
+  warpWarmup:
+    abortOnDamage: false
+    abortOnMove: false
+    notifyOnStart: true
+  defaultTimer:
+    warpCooldown: 15
+    warpWarmup: 15
+  configuredTimers:
+    vip:
+      warpCooldown: 10
+````
 
-* `enabled` controls if the system is enabled,
-* `coolDownNotify` if enabled user will receive a message when they have cooled down and can warp again,
-* `warmUpNotify` if enabled user will receive a message that informs them that they are now warming up when upon using _/warp_,
-* `abortOnMove` if enabled users must not move while warming up or there warmup will be cancelled,
-* `abortOnDamage` if enabled users must not take damage from any source while warming up or there warmup will be cancelled,
-* `cooldowns` all defined cooldowns (see below),
-* `warmups` all defined warmups (see below).
+* User affected by the default timer need to cool down 15 seconds after using a warp and warm up 15 seconds before using a warp.
+* Users affected by the `vip` timer need to cool down 10 seconds after using a warp. Note that the `warpWarmup` entry is omitted, witch automatically sets them to `0`.
 
-The way cooldowns and warmups are assigned is very similar to the way used to assign [creation limits](Creation-Limits#setting-limits). The values defined under `default` apply for all users, those defined under other terms such as `user` apply only for those who have the corresponding `mywarp.cooldown.[COOLDOWN-NAME]`  (here: `mywarp.cooldown.user`) and respectively `mywarp.warmup.[WARMUP-NAME]` (here: `mywarp.warmup.user`) permission. You can define as much individual limits here as you need.
+To have one of the configured timers, a user must have the corresponding `mywarp.timer.[TIMERNAME]` permission. So, for example, to have the fees defined under `vip` above, a user must have the `mywarp.timer.vip` permission.
 
-If a user happens to have two sets, they are prioritized via alphabetical order. So if a user has both, `mywarp.cooldown.awesome` and `mywarp.cooldown.boring` permissions, the cooldown defined for awesome applies.
+> **Attention:** Permissions are case-sensitive.
 
-## Bypass Warmup/Cooldowns
-Users can easily bypass warmups and/or cooldowns, if they have the corresponding permission:
+Timer permissions are resolved in [lexicographical order](http://en.m.wikipedia.org/wiki/Lexicographical_order). If a user happens to have permission for two timers, the lexicographical first applies.
 
-|permission|description|
+## Disobey permissions
+
+Timers can be disobeyed via permissions:
+
+| Permission | Effect |
 |----|----|
-|mywarp.cooldown.disobey|Users are not affected by any cooldown
-|mywarp.warmup.disobey|Users are not affected by any warmup
-|mywarp.warmup.disobey.dmgabort|User's warmup is not aborted when he takes damage during warmup
-|mywarp.warmup.disobey.moveabort|User's warmup is not aborted when he moves during warmup
-
-**Note:** By default OPs have all these permissions and are not affected by any cooldown or warmup.
-
-## Examples
-All users have to wait 15 seconds before they are teleported to their warp. Afterwards they cannot use /warp for one minute:
-
-```YAML
-cooldowns:
-  default: 60
-warmups:
-  default: 15
-```
-
-Users with `mywarp.cooldown.example` and `mywarp.warmup.example` are teleported directly, but must wait two minutes before they can use /warp again:
-
-```YAML
-cooldowns:
-  example: 120
-warmups:
-  example: 0
-```
+| `mywarp.timer.disobey` | No timer applies. |
+| `mywarp.warmup.disobey.dmgabort` | Even if enabled, a warmup is not aborted if the user takes damage. |
+| `mywarp.warmup.disobey.moveabort` | Even if enabled, a warmup is not aborted if the user moves. |

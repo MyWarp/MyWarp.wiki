@@ -1,43 +1,59 @@
-This list contains all commands used by MyWarp together with their permissions, divided by their function: basic management, social functions and, of course, admin related tasks. Arguments enclosed by relational operators (e.g. `<name>`) are required, while arguments enclosed by brackets (e.g. `[player]`) are optional. Normally an argument consist of one word - if multiple words are needed, the argument must be enclosed in double-quotes (e.g. `"This warp-name contains spaces."`).   
-Some commands also use flags, a minus followed by a certain character, in order to provide additional, non required information or to modify the behaviour of the command. Some flags also take arguments. A flag-argument must always be entered right after the flag (e.g. `-w awesome-world`). Flags without arguments can be grouped together (e.g. you can write `-df` instead of `-d -f`), flag with arguments obviously not (e.g. `-w awesomeWorld -c myPlayer -p`).
-
-Even if it says /warp here, remember that MyWarp has three build in aliases that you can you use together with these commands: `warp`, `mywarp`, and `mw`. Additional aliases can easily be created using bukkit's build-in [alias function](http://wiki.bukkit.org/Bukkit.yml#aliases).
+This article provides a list of all commands used by MyWarp together with their permissions, divided by their function.
 
 All commands have an ingame help that explains usage and syntax. It can be called by using the command followed by a `-?`. So if you want to see the help-page of _/warp create_ you would type in: `/warp create -?`.
 
-**Note:** All commands that use warps take into account if the user have the rights do use and/or modify this warp as described in the "[General Usage](How-MyWarp-Works)" article.
+>**Note:** All commands that use warps take into account if the user have the rights to view, modify or use the warp, depending on desired action. Warp names are automatically completed and popular matches are suggested.
 
-## Basic Commands
-|command|permission|description|
-|---|---|---|
-|/warp &lt;name&gt;| ` mywarp.warp.basic.warp ` |Warps the player to &lt;name&gt;, if he may visit it.
-|/warp create &lt;name&gt;<br/>/warp set &lt;name&gt;| ` mywarp.warp.basic.createpublic ` |Creates a new public warp called &lt;name&gt; in the player's current location.
-| /warp pcreate &lt;name&gt; <br/> /warp pset &lt;name&gt; | ` mywarp.warp.basic.createprivate ` |Creates a new private warp called &lt;name&gt; in the player's current location.
-| /warp delete &lt;name&gt; <br/> /warp remove &lt;name&gt; | ` mywarp.warp.basic.delete ` |Deletes the warp &lt;name&gt;.
-|/warp update &lt;name&gt;| ` mywarp.warp.basic.update ` |Updates &lt;name&gt; to the player's current position.
-|/warp welcome &lt;name&gt;| ` mywarp.warp.basic.welcome ` |Changes the welcome message of &lt;name&gt;. The player will be ask to enter the welcome message afterwards. <br/>The message can be made dynamic using special [variables](Translations#welcome-messages).
-|/warp point [name]|`mywarp.warp.basic.compass`|Points the player's compass towards [name]. To reset the compass, the command can be used without specifying a warp.
-|/warp assets [player] <br/> /warp pstats [player] <br/> /warp pinfo [player] <br/> /warp limits [player]| ` mywarp.warp.basic.assets ` <br/> ` mywarp.warp.basic.assets.other ` (for other players)|Lists all warps owned by the [player] together with the corresponding warp-limit.
-|/warp list [-p] [-c creator] [-w world] [#]| `mywarp.warp.basic.list ` |Lists all warps a player can visit. Use [-c creator] to list warps of the given creator only and [-w world] to list warps of the given world only. If the warps should be listed by popularity, use [-p].
-|/warp search [-p] &lt;name&gt;| ` mywarp.warp.basic.search ` |Searches for warps under the given &lt;name&gt;. Use [-p] if the warps should be listed by popularity.
-|/warp info &lt;name&gt; <br/> /warp stats &lt;name&gt; | ` mywarp.warp.basic.info ` |Gives you all available information about &lt;name&gt;.
-|/warp help [#]| ` mywarp.warp.basic.help ` |Displays the help menu.
+## Aliases
+MyWarp has two top-level commands, `to` and `warp`. For `warp`, there are two separated aliases that can be used instead: `mywarp` and `mw`. In the following, only `warp`is mentioned for simplicity.
+
+## Syntax and Parsing
+* Arguments enclosed by relational operators (e.g. `<name>`) are required, arguments enclosed by brackets (e.g. `[player]`) are optional.
+* An argument consist of one word - if multiple words are needed, the argument must be enclosed in double-quotes (e.g. `"spaces are awesome"`).
+*  Some commands use flags, a minus followed by a certain character, to provide additional, non required information or to modify the behavior of the command. Some flags also take arguments. A flag-argument must always be entered right after the flag (e.g. `-w awesome-world`).
+
+## Usage Commands
+| Command | Permission | Effect |
+|----|----|----|
+| `/to <name>`<br/>`/warp <name>` | `mywarp.warp.basic.warp` | Teleports the user to the warp of the given name. |
+
+## Management Commands
+| Command | Permission | Effect |
+|----|----|----|
+| `/warp create <name>`<br/>`/warp set <name>` | `mywarp.warp.basic.createpublic` | Creates a new public warp of the given name at the user's location. All players will be able to access it. |
+| `/warp pcreate <name>`<br/>`/warp pset <name>` | `mywarp.warp.basic.createprivate` | Creates a new private warp of the given name at the user's location. Only the creator and invited players will be able to access it. |
+| `/warp delete <name>`<br/>`/warp remove <name>` | `mywarp.warp.basic.delete` | Deletes the warp of the given name. |
+| `/warp update <name>` | `mywarp.warp.basic.update` | Updates the location of the warp of the given name to the one of the user. |
+| `/warp welcome <name>` | `mywarp.warp.basic.welcome` | Changes the welcome message of the warp of the given name. The user will be asked to enter the new welcome message afterwards. |
+
+## Informative Commands
+| Command | Permission | Effect |
+|----|----|----|
+| `/warp assets [player]`<br/>`/warp limits [player]` | `mywarp.warp.basic.assets`<br/> `mywarp.warp.basic.assets.other` (for other players) | Lists all warps owned by the user or the given player. Each warp is shown under the limit it is counted under. |
+| `/warp list [-c creator] [-n name] [-r radius] [-w world] [#]` | `mywarp.warp.basic.list` | Lists all usable warps matching all of the given criteria.Use [-c] to only display warps with a creator whose name matches the given one.Use [-n] to only display warps whose name matches the given one.Use [-r] to only display warps located within that radius from your current position.Use [-w] to only display warps located on a world whose name matches the given one. |
+| `/warp info <name>`<br/>`/warp stats <name>` | `mywarp.warp.basic.info` | Displays all accessible information about the warp of the given name. |
 
 ## Social Commands
-|command|permission|description|
+| Command | Permission | Effect |
 |----|----|----|
-|/warp accept|`mywarp.warp.soc.accept`|Accepts a warp that has been given to the player by another player.
-|/warp give [-df] &lt;player&gt; &lt;name&gt;|`mywarp.warp.soc.give`<br/>`mywarp.warp.soc.give.direct` (to use `-d`)<br/>`mywarp.warp.soc.give.force` (to use `-f`)|Gives a player's warp &lt;name&gt; to &lt;player&gt;. Use [-d] to give the warp directly and [-f] to ignore warp limits (if enabled).<br/>**Hint:** Use `-df`` to give a warp to an offline player.
-|/warp invite &lt;player&gt; &lt;name&gt;|`mywarp.warp.soc.invite`|Invites &lt;player&gt; to &lt;name&gt;.
-|/warp invite &lt;g:group&gt; &lt;name&gt;|`mywarp.warp.soc.invite.group`|Invites all players in permission &lt;group&gt; to &lt;name&gt; ([group support](Permission-Reference#a-note-to-group-support) needs to be set correctly).
-|/warp uninvite &lt;player&gt; &lt;name&gt;|`mywarp.warp.soc.uninvite`|Uninvites &lt;player&gt; from &lt;name&gt;.
-|/warp uninvite &lt;group&gt; &lt;name&gt;|`mywarp.warp.soc.uninvite.group`|Uninvites all players in permission &lt;g:group&gt; to &lt;name&gt; ([group support](Permission-Reference#a-note-to-group-support) needs to be set correctly).<br/>**Attention:** Directly invited players out of the uninvited group can still use your warp.
-|/warp public &lt;name&gt; |`mywarp.warp.soc.public`|Makes &lt;name&gt; public.
-|/warp private &lt;name&gt; |`mywarp.warp.soc.private`|Makes &lt;name&gt; private.
+| `/warp give [-df] <player> <name>`	| `mywarp.warp.soc.give`<br/>`mywarp.warp.soc.give.direct` (to use -d)<br/>`mywarp.warp.soc.give.force` (to use -f) | Gives the warp of the given name to the player of the given name, if he accepts it.Use [-f] to ignore any warp-limits of the receiving player.Use [-d] to give the warp directly without asking for acceptation first.	|
+| `/warp invite [-g] <identifier> <name>` | `mywarp.warp.soc.invite`<br/> `mywarp.warp.soc.invite.group` (to use -g) | Invites players or groups to the warp of the given name.To invite a player, simply enter his name.To invite a group, enter the name of group and use [-g]. |
+| `/warp uninvite  [-g] <identifier> <name>` | `mywarp.warp.soc.uninvite`<br/> `mywarp.warp.soc.uninvite.group` (to use -g) | Uninvites players or groups from the warp of the given name.To uninvite a player, simply enter his name. To uninvite a group, enter the name of group and use [-g]. |
+| `/warp public <name>` | `mywarp.warp.soc.public` | Publicizes the warp of the given name. All players will be able to visit it, regardless if they are invited ot not. |
+| `/warp private <name>` | `mywarp.warp.soc.private`	| Privatizes the warp of the given name. Players will be no longer able to visit it unless they are invited.	|
 
-##Admin Commands
-|command|permission|description|
+## Utility Commands
+| Command | Permission | Effect |
 |----|----|----|
-|/warp player &lt;player&gt; &lt;name&gt;|`mywarp.admin.warpto`|Warps &lt;player&gt; to &lt;name&gt; if the player who uses the command may visit it.
-|/warp reload|`mywarp.admin.reload`|Reloads the configuration from disk.
-|/warp import [-f] &lt; sqlite/mysql&gt;|`mywarp.admin.import`|Imports warps from &lt; sqlite/mysql&gt; into the current database. Existing warps are only overwritten unless [-f] is used. See the ["Data Connections"-articel](Data-Connections) for more informations.
+| `/warp point [name]` | `mywarp.warp.basic.compass` | Points the user's compass to the warp of the given name. To reset the compass back to the spawn point use this command without specifying a warp. |
+| `/warp help [#]` | `mywarp.warp.basic.help` | Displays the help, starting at the given page. |
+
+## Administrative Commands
+| Command | Permission | Effect |
+|----|----|----|
+| `/warp player <player> <name>` | `mywarp.admin.warpto` | Teleports the player of the given name to the warp of the given name. This command works on all warps the user may use, regardless if the teleported player may use them too. |
+| `/warp reload` | `mywarp.admin.reload` | Reloads the configuration from disk and all warps from the configured database. |
+| `/warp import sqlite <database>` | `mywarp.admin.import` | Imports warp from an up-to-date SQLite database within the given file into the current database. The position of the SQLite file is parsed relatively to MyWarp's data-folder." |
+| `/warp import mysql <dsn> <user> <password>` | `mywarp.admin.import` | Imports warp from an up-to-date MySQL database into the current database. The MySQL server must be accessible from the given DSN which must include the database name, e.g. `jdbc\:mysql\://localhost/mywarp`. |
+| `/warp import pre3-sqlite <database>` | `mywarp.admin.import` | Imports warp from a legacy SQLite database (pre 3.0) into the current database. The importation tries to read the old data from the given table and convert it (UUIDs). The position of the SQLite file is parsed relatively to MyWarp's data-folder. |
+| `/warp import mysql <dsn> <user> <password> <table>` | `mywarp.admin.import` | Imports warp from a legacy MySQL database (pre 3.0) into the current database. The importation tries to read the old data from the given table and convert it (UUIDs). The MySQL server must be accessible from the given DSN which must include the database, e.g. `jdbc\:mysql\://localhost/mywarp`. |

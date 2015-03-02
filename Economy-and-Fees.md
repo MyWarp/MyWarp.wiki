@@ -8,21 +8,30 @@ Fees define how much a user must pay for that feature. A fee consists of several
 * The `create-private` fee is charged when a private warp is created.
 * The `delete` fee is charged when a warp is deleted.
 * The `give` fee is charged when a warp is given to another user.
-* The `help` fee is charged when the build-in help is used. 
-* The `invite` fee is charged when a player or group is invited to a warp. 
-* The `list` fee is charged when a warps are listed. 
+* The `help` fee is charged when the build-in help is used.
+* The `invite` fee is charged when a player or group is invited to a warp.
+* The `list` fee is charged when a warps are listed.
 * The `point` fee is charged when a users points if compass to a warp.
 * The `private` fee is charged when a warp is privatized.
-* The `public` fee is charged when a warp is publizised.
-* The `uninvite` fee is charged when a player or group is uninvited from a warp. 
+* The `public` fee is charged when a warp is publicised.
+* The `uninvite` fee is charged when a player or group is uninvited from a warp.
 * The `update` fee is charged when a warp's location is updated.
 * The `warp-player` fee is charged when a player is teleported to a warp by _another_ player.
 * The `warp-sign-create` fee is charged when a warp sign is created.
-* The `warp-sign-use` fee is charged when a warp isgn is used.
+* The `warp-sign-use` fee is charged when a warp sign is used.
 * The `warp-to` fee is charged when a warp is used.
 * The `welcome` fee is charged when a warp's welcome message is changed.
 
 ## Configuration
+
+### General setup
+
+Economy support need to enabled in the configuration file:
+
+| Configuration Node | Effect |
+| ---- | ---- |
+| `economy.enabled` | Controls whether economy support are enabled. |
+| `economy.informAfterTransaction` | If enabled, the user is notified after a transaction takes place. |
 
 ### On Bukkit
 
@@ -30,7 +39,6 @@ On Bukkit, [Vault](http://dev.bukkit.org/server-mods/vault/) is used to connect 
 
 Fees are defined in the configuration file and than set via permission. There is a **default fee** that applies for anybody who does not have a more specific fee.
 
-To enable the economy support, set `economy.enabled` to `true`. To inform users after they have been charged, set `informAfterTransaction` to `true`.
 ````YAML
 economy:
   enabled: true
@@ -62,11 +70,11 @@ economy:
       warpSignCreate: 10
 ````
 * Users under the `default` limit are charged `10` points for using warps and warp signs, but can use the info, help, list and assets commands for free. Anything else costs them `25` points.
-* Users with the `vip` limit will be charged for creating warps and warp signs. Note that all other entries are omitted, witch automatically sets them to `0` - so any other action is free. 
+* Users with the `vip` limit will be charged for creating warps and warp signs. Note that all other entries are omitted, witch automatically sets them to `0` - so any other action is free.
 
-To have one of the configured fees, a user must have the corresponding `mywarp.economy.[NAME]` permission. So, for example, to have the fees defined under `vip` above, a user must have the `mywarp.economy.vip` permission.
+To have one of the configured fees, a user must have the corresponding `mywarp.economy.[FEENAME]` permission. So, for example, to have the fees defined under `vip` above, a user must have the `mywarp.economy.vip` permission.
 
-> **Attention:** Permissions are case-sensitive. 
+> **Attention:** Permissions are case-sensitive.
 
 Fee permissions are resolved in [lexicographical order](http://en.m.wikipedia.org/wiki/Lexicographical_order). If a user happens to have permission for two fees, the lexicographical first applies.
 

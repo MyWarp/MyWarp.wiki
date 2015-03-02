@@ -1,32 +1,38 @@
-This list contains all Permissions that are used by MyWarp, including the command-related permissions. See the ["Command Reference"](Command-Reference) for a more detailed list of per-command permissions.
+This list contains all Permissions that are used by MyWarp.
 
-By default, users will have absolutely no permissions, you need to assign them via a permissions plugin of your choice. OPs have all permissions, except those that would not made sense (OPs have the permission to create an unlimited number of warps, so they do not need permissions for a certain limit).
+By default, users will have no permissions. OPs have all permissions, except those of specific limits, fees and timers since they already have the corresponding disobey permissions.
 
-## A Note To Group Support
-Group support for the (un)invitation is done via permissions. The only problem is that bukkit's permission API does not provide any way of getting the group of a player, so MyWarp needs to hook into the permission plugin directly for that.
+## Group Support
 
-Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods/bpermissions/), [PermissionsEx](http://dev.bukkit.org/server-mods/permissionsex/) and [Group Manager](http://wiki.ess3.net/wiki/Group_Manager) plus almost any other permissions plugin existing via [Vault](http://dev.bukkit.org/server-mods/vault/). If you use an unsupported plugin and do not want to use Vault, MyWarp has some sort of backup-system. Just assign every permissions-group the `mywarp.group.[GROUPNAME]` node. Group (un)invitation will than use the name provided here to determine if a player is in a group or not.
+### On Bukkit
+Since Bukkit's official permission API does not support getting a player's group, MyWarp provides hooks into various permission plugins to resolve groups.
+
+Out of the box MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods/bpermissions/), [PermissionsEx](http://dev.bukkit.org/server-mods/permissionsex/), [Group Manager](http://wiki.ess3.net/wiki/Group_Manager) and almost any other plugin via [Vault](http://dev.bukkit.org/server-mods/vault/). If an unsupported plugin is used and Vault is not an option, the `mywarp.group.[GROUPNAME]` node can be manually assigned to to every permission group. MyWarp will than check groups against this permission.
 
 ## Command Permissions
-* **[Basic Command Permissions:](Command-Reference#basic-commands)**
 
+### Usage Command Permissions:
 `mywarp.warp.basic.warp`  
+
+### Management Command Permissions:
 `mywarp.warp.basic.createpublic`  
 `mywarp.warp.basic.createprivate`  
 `mywarp.warp.basic.delete`  
 `mywarp.warp.basic.update`  
 `mywarp.warp.basic.welcome`  
-`mywarp.warp.basic.compass`  
+
+### Informative CommandPermissions:
 `mywarp.warp.basic.assets`  
 `mywarp.warp.basic.list`  
 `mywarp.warp.basic.search`  
-`mywarp.warp.basic.info`  
+`mywarp.warp.basic.info`
+
+### Utility Command Permissions:
+`mywarp.admin.warpto`  
 `mywarp.warp.basic.help`  
+`mywarp.warp.basic.compass`
 
-`mywarp.warp.basic.*` - all of the above.
-
-* **[Social Command Permissions:](Command-Reference#social-commands)**
-
+### Social Command Permissions:
 `mywarp.warp.soc.accept`  
 `mywarp.warp.soc.give`  
 `mywarp.warp.soc.give.direct`  
@@ -40,58 +46,55 @@ Out-of-the-box, MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods
 
 `mywarp.warp.soc.*` - all of the above.
 
-* **[Admin Command Permissions:](Command-Reference#admin-commands)**
+### Administrative Command Permissions:
 
-`mywarp.admin.warpto`  
 `mywarp.admin.reload`  
-`mywarp.admin.import`  
+`mywarp.admin.import`
 
-`mywarp.admin.*` - all of the above.
-
-## Admin Permissions
-[`mywarp.admin.accessall`](How-MyWarp-Works#admin-overrides)  
-[`mywarp.admin.modifyall`](How-MyWarp-Works#admin-overrides)  
-
-[`mywarp.admin.*`](How-MyWarp-Works#admin-overrides) - all of the above.
+## State Permissions
+`mywarp.admin.accessall`  
+`mywarp.admin.modifyall`
 
 ## Creation Limit Permissions
-[`mywarp.limit.disobey.[WORLDNAME].total`](Creation-Limits#bypass-creation-limits)  
-[`mywarp.limit.disobey.[WORLDNAME].public`](Creation-Limits#bypass-creation-limits)  
-[`mywarp.limit.disobey.[WORLDNAME].private`](Creation-Limits#bypass-creation-limits)  
+`mywarp.limit.[LIMITNAME]`
 
-[`mywarp.limit.disobey.[WORLDNAME].*`](Creation-Limits#bypass-creation-limits) - all of the above on the corresponding world  
+`mywarp.limit.disobey.[WORLDNAME].total`  
+`mywarp.limit.disobey.[WORLDNAME].public`  
+`mywarp.limit.disobey.[WORLDNAME].private`
 
-[`mywarp.limit.disobey.total`](Creation-Limits#bypass-creation-limits)  
-[`mywarp.limit.disobey.public`](Creation-Limits#bypass-creation-limits)  
-[`mywarp.limit.disobey.private`](Creation-Limits#bypass-creation-limits)  
+`mywarp.limit.disobey.[WORLDNAME].*` - all of the above on the corresponding world.
 
-[`mywarp.limit.disobey.*`](Creation-Limits#bypass-creation-limits) - all of the above
+`mywarp.limit.disobey.total`  
+`mywarp.limit.disobey.public`  
+`mywarp.limit.disobey.private`
+
+`mywarp.limit.disobey.*`
 
 ## Economy Permissions
-[`mywarp.economy.[ECONOMYNAME]`](Economy-Support#setup)  
-[`mywarp.economy.free`](Economy-Support#bypass-fees-completely)  
+`mywarp.economy.[FEENAME]`  
+`mywarp.economy.disobey`
 
 ## Warmup/Cooldown Permissions
-[`mywarp.cooldown.[COOLDOWN]`](Warmups-and-Cooldown#setup)  
-[`mywarp.cooldown.disobey`](Warmups-and-Cooldowns#bypass-warmupcooldowns)  
-[`mywarp.warmup.[WARMUP]`](Warmups-and-Cooldown#setup)  
-[`mywarp.warmup.disobey`](Warmups-and-Cooldown#bypass-warmupcooldowns)  
-[`mywarp.warmup.disobey.dmgabort`](Warmups-and-Cooldown#bypass-warmupcooldowns)  
-[`mywarp.warmup.disobey.moveabort`](Warmups-and-Cooldown#bypass-warmupcooldowns)  
+`mywarp.timer.[TIMERNAME]`  
+`mywarp.timer.disobey`  
+`mywarp.warmup.disobey.dmgabort`  
+`mywarp.warmup.disobey.moveabort`
 
 ## World Access Permissions
-[`mywarp.warp.world.[WORLDNAME]`](World-Access#setup-and-permissions)  
-[`mywarp.warp.world.currentworld`](World-Access#setup-and-permissions)  
+`mywarp.warp.world.[WORLDNAME]`  
+`mywarp.warp.world.currentworld`
 
-[`mywarp.warp.world.*`](World-Access#setup-and-permissions) - all of the above.
+`mywarp.warp.world.*` - all of the above.
 
-## Warp Sign Permissions`  
-[`mywarp.warp.sign.create`](Warp-Signs#permissions)  
-[`mywarp.warp.sign.create.all`](Warp-Signs#permissions)  
-[`mywarp.warp.sign.use`](Warp-Signs#permissions)  
+## Warp Sign Permissions
+`mywarp.warp.sign.create`  
+`mywarp.warp.sign.create.all`  
+`mywarp.warp.sign.use`  
 
-[`mywarp.warp.sign.*`](Warp-Signs#permissions) - all of the above.
+`mywarp.warp.sign.*` - all of the above.
 
 ## Additional Permission Containers
-`mywarp.warp.*` - all permissions prefixed with `mywarp.warp`  
-`mywarp.*` - all MyWarp permissions
+`mywarp.admin.*` - all permissions prefixed with `mywarp.admin`.  
+`mywarp.warp.basic.*` - all permissions prefixed with `mywarp.warp.basic`.  
+`mywarp.warp.*` - all permissions prefixed with `mywarp.warp`.  
+`mywarp.*` - all permissions.

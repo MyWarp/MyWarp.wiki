@@ -1,41 +1,43 @@
-Physical interactions with the world is what Minecraft is all about. That is why signs can be used to teleport players to warps. You can either have simple signs that are clicked by players, or you can connect signs with buttons, levers and pressure plates and so warping becomes literally as simple as pressing a button.
+MyWarp allows users use signs to teleport to warps. You can even connect buttons or pressure plates with signs and warp usage becomes as simple as pressing a button.
 
-Unlike other plugins, MyWarp detects warp signs automatically upon the interaction in the world. They are never saved to a database, which makes the whole process much smoother, does not waste performance for the database and avoids several problems, like tracking removal of warp signs.
+Warps signs are always detected upon interaction and never stored anywhere. Therefore there are no incompatibilities with plugins or mods that alter world and destroy the sign.
 
-## Setup
-You enable or disable warp signs completely in the configiguration file. They are enabled by default:
+## Creation and Usage
 
-```YAML
-warpSigns:
-  enabled: true
-  identifiers:
-  - MyWarp
-  - Warp
-```
+### Simple warp signs
 
-* `enabled` controls if warp signs are enabled
-* `identifiers` here you can set the identifiers that are used to identify a warp sign. If a sign has one of those words in the second line enclosed in brackets (e.g. `[MyWarp]`), MyWarp threats the sign as warp sign. Identifiers are case-insensitive.
+To create a warp sign, the user needs to place a sign and put one of the configured identifiers enclosed by brackets in the **second** line (e.g. `[MyWarp]`). If the warp exists and the user may visits it, a warp sign is created.
+
+To use it, user simply right click the sign. If he has the rights to visit the warp, he is teleported immediately.
+
+>**Attention:** Warp signs do not use warmups and cooldowns, even if enabled.
+
+### Physical warp signs
+
+To use a warp sign with buttons, levers or pressure plates, first a simple warp sign must be created as explained above. Then the button, lever or pressure plate must be placed at the right spot:
+
+* **Buttons or levers** need to be placed on the back of the block with the sign, so that both are facing each other:
+
+ [[images/warp-signs_lever.png]]
+* **Preassure plates** need to be placed on top of the block under witch the sign is placed:
+
+ [[images/warp-signs_pressureplate.png]]
+
+## Configuration
+
+Warp signs must be enabled in the configuration file:
+
+| Configuration Node | Effect |
+| ---- | ---- |
+| `warpSigns.enabled` | Controls whether warp signs support are enabled. |
+| `warpSigns.identifiers` | A list of _case insensitive_ strings that identify a warp sign. If a sign has one of these strings enclosed in brackets (e.g. `[MyWarp]`) in the **second** line, it is a warp sign.  |
 
 ## Permissions
-The system itself is controlled entirely via permissions:
 
-|permission|description|
+To create and use warp signs, players need specific permissions:
+
+| Permission | Effect |
 |----|----|
-|mywarp.warp.sign.create|Allows to create a warp sign to warps a user owns
-|mywarp.warp.sign.create.all|Allows to create a warp sign to every warp a user can access
-|mywarp.warp.sign.use|Allows to use a warp sign
-
-## Create Warp Signs
-To create a warp sign, all you need to do is place a sign and write `[MyWarp]` in the **second**, and the name of the warp in the **third** line. MyWarp will detect if the warp exists and if you have the rights to create a warp sign to it. If not the sign will be dropped and you will get an information.
-
-If the warp sign could be created, users can right-click the sign and are teleported to the warp immediately, as long as they can access the warp (either the warp is public or they are invited).
-
-Note that warmups and cooldowns do not apply for warp signs.
-
-## Create Physical Warp Signs
-In order to use, buttons, levers or pressure plates to warp, you will first need to create a normal warp sign as described above and than place the button, lever or pressure plate at the right position behind or above the sign:
-
-|Levers Or Buttons|Pressure Plates|
-|----|----|
-|For buttons and levers, the sign needs to be placed on the back of the block with the button/lever, so both are facing each other:|For pressure plates, the sign needs to be placed directly under the block with the pressure plate on it. Facing does not matter here.|
-|![Lever Example](http://dev.bukkit.org/media/images/48/876/mywarp_signwarps_lever.png) | ![Pressure Plate Example](http://dev.bukkit.org/media/images/48/877/mywarp_signwarps_pressureplate.png)
+| `mywarp.warp.sign.create` | Warp signs can be created to warps owned by the user. |
+| `mywarp.warp.sign.create.all` | Warp signs can be created to all accessible warps. |
+|`mywarp.warp.sign.use`| Warp signs can be used. |

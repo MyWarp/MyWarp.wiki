@@ -11,11 +11,17 @@ Each limit consists of four distinct values:
 
 ## Configuration
 
+### General setup
+
+Limits need to enabled in the configuration file:
+
+| Configuration Node | Effect |
+| ---- | ---- |
+| `limits.enabled` | Controls whether limits are enabled. |
+
 ### Bukkit
 
 On Bukkit limits are defined in the configuration file and than set via permission. There is a **default limit** that applies for anybody who does not have a more specific limit. Since it acts like a fallback it is always global.
-
-To enable limits, set `limits.enabled` to `true`.
 
 An example with three configured limits would look like this:
 
@@ -52,9 +58,9 @@ limits:
 
 > **Attention:** World names are case sensitive.
 
-To have one of the configured limits, a user must have the corresponding `mywarp.limit.[NAME]` permission. So, for example, to have the limit defined under `moderator` above, a user must have the `mywarp.limit.moderator` permission.
+To have one of the configured limits, a user must have the corresponding `mywarp.limit.[LIMITNAME]` permission. So, for example, to have the limit defined under `moderator` above, a user must have the `mywarp.limit.moderator` permission.
 
-> **Attention:** Permissions are case-sensitive. 
+> **Attention:** Permissions are case-sensitive.
 
 Limit permissions are resolved in [lexicographical order](http://en.m.wikipedia.org/wiki/Lexicographical_order). If a user happens to have permission for two limits, the lexicographical first applies.
 
