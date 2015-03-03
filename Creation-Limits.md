@@ -21,7 +21,7 @@ Limits need to enabled in the configuration file:
 
 ### Bukkit
 
-On Bukkit limits are defined in the configuration file and than set via permission. There is a **default limit** that applies for anybody who does not have a more specific limit. Since it acts like a fallback it is always global.
+On Bukkit limits are defined in the configuration file and than set via permission. There is a **default limit** that applies for anybody who does not have a more specific limit. Since it acts as a fallback, it is always global.
 
 An example with three configured limits would look like this:
 
