@@ -7,7 +7,12 @@ By default, users will have no permissions. OPs have all permissions, except tho
 ### On Bukkit
 Since Bukkit's official permission API does not support getting a player's group, MyWarp provides hooks into various permission plugins to resolve groups.
 
-Out of the box MyWarp supports [bPermissions](http://dev.bukkit.org/server-mods/bpermissions/), [PermissionsEx](http://dev.bukkit.org/server-mods/permissionsex/), [Group Manager](http://wiki.ess3.net/wiki/Group_Manager) and almost any other plugin via [Vault](http://dev.bukkit.org/server-mods/vault/). If an unsupported plugin is used and Vault is not an option, the `mywarp.group.[GROUPNAME]` node can be manually assigned to to every permission group. MyWarp will than check groups against this permission.
+Out of the box MyWarp supports:
+* [Vault](http://dev.bukkit.org/server-mods/vault/),
+* [bPermissions](http://dev.bukkit.org/server-mods/bpermissions/),
+* [Group Manager](http://wiki.ess3.net/wiki/Group_Manager),
+* [PermissionsEx](http://dev.bukkit.org/bukkit-plugins/permissionsex/),
+* Any plugin that manages Bukkit's SuperPerms by checking if a player has the `group.[GROUPNAME]` permission. So if a non-supported permission plugin is used and Vault is not an option, manually assign this permission to every group.
 
 ## Command Permissions
 
