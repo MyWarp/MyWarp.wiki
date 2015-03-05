@@ -30,7 +30,7 @@ Economy support need to enabled in the configuration file:
 
 | Configuration Node | Effect |
 | ---- | ---- |
-| `economy.enabled` | Controls whether economy support are enabled. |
+| `economy.enabled` | Controls whether economy support is enabled. |
 | `economy.informAfterTransaction` | If enabled, the user is notified after a transaction takes place. |
 
 ### On Bukkit
