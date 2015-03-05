@@ -8,7 +8,7 @@ World access control must be enabled in the configuration file:
 
 | Configuration Node | Effect |
 | ---- | ---- |
-| `settings.worldAccessControl` | Controls whether world access control are enabled. |
+| `settings.worldAccessControl` | Controls whether world access control is enabled. |
 
 The system itself is controlled via permission:
 
