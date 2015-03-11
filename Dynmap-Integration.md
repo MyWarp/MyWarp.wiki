@@ -16,4 +16,4 @@ The Dynmap integration needs to enabled in the configuration file:
 | `dynmap.marker.iconID` | The internal identifier of the marker icon. The default (`mywarp_warp-32`) is automatically created by MyWarp. |
 | `dynmap.marker.minZoom` |The minimal zoom level to show warp markers at. If `0`, they are always visible. |
 
-Also check the [Dynmap wiki entry](https://github.com/webbukkit/dynmap/wiki/Using-markers) on marks for details on how these markers are managed.
+Also check the [Dynmap wiki entry](https://github.com/webbukkit/dynmap/wiki/Using-markers) on markers for details on how these are managed and what other configuration options Dynmap provides.
