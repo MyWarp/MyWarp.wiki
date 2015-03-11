@@ -7,9 +7,10 @@ Even if you can find a list of changed configuration nodes below, it is absolute
 
 ## Changes
 
-* **Database:** MyWarp 3 comes with a completely redesigned database layout. Old warps are **not** converted automatically, but can be imported with a command. Please see the corresponding [[section|Data-Connections#migrating-from-versions-prior-to-30]] in the data-connections article.
+### Database:
+MyWarp 3 comes with a completely redesigned database layout. Old warps are **not** converted automatically, but can be imported with a command. Please see the corresponding [[section|Data-Connections#migrating-from-versions-prior-to-30]] in the data-connections article.
 
-* **Configuration:** Some configuration options where changed or removed:
+### Configuration:
 
 | Old Configuration Node | New Configuration Node |
 | ---- | ---- |
@@ -38,10 +39,11 @@ Even if you can find a list of changed configuration nodes below, it is absolute
 | `economy.fees.default` |  `economy.defaultFee`<br/>_Note that the configuration has changed._ |
 | `dynmap.layer.hideByDefault` | `dynmap.layer.hiddenByDefault` |
 
-* **Localization:** Localizations now use Properties resource bundles, any text formatting has been removed to support multiple platforms. There is no way to convert old YAML resource bundles, as syntax and keys have changed drastically.
+### Localization:
+Localizations now use Properties resource bundles, any text formatting has been removed to support multiple platforms. There is no way to convert old YAML resource bundles, as syntax and keys have changed drastically.
 
-* **Notable changes for users**:
- * The `/warp search <query>` command was removed in favor of `/warp list -n <query>`.
- * Command arguments that contain spaces must now be enclosed by quotes or double quotes, e.g. `"spaces are awesome"`.
- * It is recommended to use the `/to <name>` command to use warps. The old `/warp <name>` command is still supported, though.
- * Internally MyWarp only stores unique IDs to fully support name changes. Whenever a name is needed, the stored unique ID is resolved: If a cached name is found, it is used or displayed. If none is found, the warp is either ignored or the unique ID is displayed instead.
+### Notable changes for users:
+* The `/warp search <query>` command was removed in favor of `/warp list -n <query>`.
+* Command arguments that contain spaces must now be enclosed by quotes or double quotes, e.g. `"spaces are awesome"`.
+* It is recommended to use the `/to <name>` command to use warps. The old `/warp <name>` command is still supported, though.
+* Internally MyWarp only stores unique IDs to fully support name changes. Whenever a name is needed, the stored unique ID is resolved: If a cached name is found, it is used or displayed. If none is found, the warp is either ignored or the unique ID is displayed instead.
