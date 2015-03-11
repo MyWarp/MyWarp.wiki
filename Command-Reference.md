@@ -1,8 +1,8 @@
 This article provides a list of all commands used by MyWarp together with their permissions, divided by their function.
 
-All commands have an ingame help that explains usage and syntax. It can be called by using the command followed by a `-?`. So if you want to see the help-page of _/warp create_ you would type in: `/warp create -?`.
+All commands have an ingame help that explains usage and syntax. It can be called by using the command followed by a `-?` (e.g. to see the help of `/warp create`, the user can type in `/warp create -?`).
 
->**Note:** All commands that use warps take into account if the user have the rights to view, modify or use the warp, depending on desired action. Warp names are automatically completed and popular matches are suggested.
+>**Note:** All commands that use warps take into account if the user have the rights to view, modify or use the warp, depending on desired action. Warp names are automatically completed and popular matches are suggested as described [[here|Dynamics]].
 
 ## Aliases
 MyWarp has two top-level commands, `to` and `warp`. For `warp`, there are two separated aliases that can be used instead: `mywarp` and `mw`. In the following, only `warp`is mentioned for simplicity.
