@@ -7,7 +7,7 @@ Even if you can find a list of changed configuration nodes below, it is absolute
 
 ## Changes
 
-* **Database:** MyWarp 3 comes with a completely redesigned database layout. Old warps are **not** converted automatically, but can be imported with a command. Please see the corresponding [[section|Data-Connections#Migrating from versions prior to 3.0]] in the data-connections article.
+* **Database:** MyWarp 3 comes with a completely redesigned database layout. Old warps are **not** converted automatically, but can be imported with a command. Please see the corresponding [[section|Data-Connections#migrating-from-versions-prior-to-30]] in the data-connections article.
 
 * **Configuration:** Some configuration options where changed or removed:
 
