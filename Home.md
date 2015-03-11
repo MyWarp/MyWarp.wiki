@@ -10,6 +10,8 @@ Unless explicitly noted, the information cover the latest stable version. Some f
 * [[Command Reference|Command-Reference]]
 * [[Permission Reference|Permission-Reference]]
 
+* [[Update from 2.6.x to 3.x|Update-from-2.6.x-to-3.x]]
+
 ## Intermediate:
 * [[Data Connection|Data-Connections]]
 * [[Dynamics|Dynamics]]
