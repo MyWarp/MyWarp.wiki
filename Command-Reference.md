@@ -9,8 +9,8 @@ MyWarp has two top-level commands, `to` and `warp`. For `warp`, there are two se
 
 ## Syntax and Parsing
 * Arguments enclosed by relational operators (e.g. `<name>`) are required, arguments enclosed by brackets (e.g. `[player]`) are optional.
-* An argument consist of one word - if multiple words are needed, the argument must be enclosed in double-quotes (e.g. `"spaces are awesome"`).
-*  Some commands use flags, a minus followed by a certain character, to provide additional, non required information or to modify the behavior of the command. Some flags also take arguments. A flag-argument must always be entered right after the flag (e.g. `-w awesome-world`).
+* An argument consist of one word - if multiple words are needed, the argument must be enclosed in quotes or double-quotes (e.g. `"spaces are awesome"`).
+*  Some commands use flags, a minus followed by a certain character, to provide additional, non required information or to modify the behaviour of the command. Some flags also take arguments. A flag-argument must always be entered right after the flag (e.g. `-w awesome-world`).
 
 ## Usage Commands
 | Command | Permission | Effect |
