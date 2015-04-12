@@ -12,6 +12,8 @@ The SQLite database will be created in the plugins's data folder, usually named 
 ### SQLite database layout
 MyWarp database layout is highly normalized and used multiple tables. It is automatically updated when needed by relying on FlyWay.
 
+Please note that, when running MyWarp for the first time, the database must be empty.
+
 ## MySQL
 If you want to use MySQL you need to enable it in the `mysql` section in config-file and provide all informations needed to connect to the database-server:
 
@@ -28,6 +30,8 @@ Once you have entered all informations, (re)start your server. MyWarp will try t
 
 ### MySQL database layout
 MyWarp database layout is highly normalized and used multiple tables. It is automatically updated when needed by relying on FlyWay.
+
+Please note that, when running MyWarp for the first time, the database must be empty.
 
 ## Migrating
 If you want to change from SQLite to MySQL or vice-versa and wish to keep existing warps, MyWarp can do the migration for you. Just configure the new database as described above and use the following command:
