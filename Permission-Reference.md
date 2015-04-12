@@ -27,6 +27,7 @@ Out of the box MyWarp supports:
 `mywarp.cmd.welcome`
 
 ### Informative Commands
+`mywarp.cmd.assets.self`  
 `mywarp.cmd.assets`  
 `mywarp.cmd.list`  
 `mywarp.cmd.info`  
