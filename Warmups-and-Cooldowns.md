@@ -60,5 +60,6 @@ Timers can be disobeyed via permissions:
 | Permission | Effect |
 |----|----|
 | `mywarp.timer.disobey` | No timer applies. |
-| `mywarp.warmup.disobey.dmgabort` | Even if enabled, a warmup is not aborted if the user takes damage. |
-| `mywarp.warmup.disobey.moveabort` | Even if enabled, a warmup is not aborted if the user moves. |
+| `mywarp.timer.disobey.warmup-abort.*` | Every enabled abort condition does not abort the user's warmup. |
+| `mywarp.timer.disobey.warmup-abort.damage` | Even if enabled, a warmup is not aborted if the user takes damage. |
+| `mywarp.timer.disobey.warmup-abort.move` | Even if enabled, a warmup is not aborted if the user moves. |

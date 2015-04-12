@@ -16,49 +16,55 @@ Out of the box MyWarp supports:
 
 ## Command Permissions
 
-### Usage Command Permissions:
-`mywarp.warp.basic.warp`  
+### Usage Commands
+`mywarp.cmd.to`  
 
-### Management Command Permissions:
-`mywarp.warp.basic.createpublic`  
-`mywarp.warp.basic.createprivate`  
-`mywarp.warp.basic.delete`  
-`mywarp.warp.basic.update`  
-`mywarp.warp.basic.welcome`  
+### Management Commands
+`mywarp.cmd.create-public`  
+`mywarp.cmd.create-private`  
+`mywarp.cmd.delete`  
+`mywarp.cmd.update`  
+`mywarp.cmd.welcome`
 
-### Informative CommandPermissions:
-`mywarp.warp.basic.assets`  
-`mywarp.warp.basic.list`  
-`mywarp.warp.basic.search`  
-`mywarp.warp.basic.info`
+### Informative Commands
+`mywarp.cmd.assets`  
+`mywarp.cmd.list`  
+`mywarp.cmd.info`  
 
-### Utility Command Permissions:
-`mywarp.admin.warpto`  
-`mywarp.warp.basic.help`  
-`mywarp.warp.basic.compass`
+### Social Commands
+`mywarp.cmd.give`  
+`mywarp.cmd.give.direct`  
+`mywarp.cmd.give.force`  
+`mywarp.cmd.invite`  
+`mywarp.cmd.invite.group`  
+`mywarp.cmd.uninvite`  
+`mywarp.cmd.uninvite.group`  
+`mywarp.cmd.public`  
+`mywarp.cmd.private`  
 
-### Social Command Permissions:
-`mywarp.warp.soc.accept`  
-`mywarp.warp.soc.give`  
-`mywarp.warp.soc.give.direct`  
-`mywarp.warp.soc.give.force`  
-`mywarp.warp.soc.invite`  
-`mywarp.warp.soc.invite.group`  
-`mywarp.warp.soc.uninvite`  
-`mywarp.warp.soc.uninvite.group`  
-`mywarp.warp.soc.public`  
-`mywarp.warp.soc.private`  
+### Utility Commands
+`mywarp.cmd.help `  
+`mywarp.cmd.point`  
 
-`mywarp.warp.soc.*` - all of the above.
+### Administrative Commands
+`mywarp.cmd.player`  
+`mywarp.cmd.reload`  
+`mywarp.cmd.import`  
 
-### Administrative Command Permissions:
 
-`mywarp.admin.reload`  
-`mywarp.admin.import`
+`mywarp.cmd.*` - all of the above.
 
-## State Permissions
-`mywarp.admin.accessall`  
-`mywarp.admin.modifyall`
+## Warp Sign Permissions
+`mywarp.sign.create.self`  
+`mywarp.sign.create`  
+`mywarp.sign.use`
+
+`mywarp.sign.*` - all of the above.
+
+## World Access Permissions
+`mywarp.world.[WORLDNAME]`
+
+`mywarp.world.*` - all of the above.
 
 ## Creation Limit Permissions
 `mywarp.limit.[LIMITNAME]`
@@ -69,37 +75,27 @@ Out of the box MyWarp supports:
 
 `mywarp.limit.disobey.[WORLDNAME].*` - all of the above on the corresponding world.
 
-`mywarp.limit.disobey.total`  
-`mywarp.limit.disobey.public`  
-`mywarp.limit.disobey.private`
-
-`mywarp.limit.disobey.*`
+`mywarp.limit.disobey.*` - all of the above.
 
 ## Economy Permissions
 `mywarp.economy.[FEENAME]`  
 `mywarp.economy.disobey`
 
-## Warmup/Cooldown Permissions
+## Timer Permissions
 `mywarp.timer.[TIMERNAME]`  
-`mywarp.timer.disobey`  
-`mywarp.warmup.disobey.dmgabort`  
-`mywarp.warmup.disobey.moveabort`
+`mywarp.timer.disobey`
 
-## World Access Permissions
-`mywarp.warp.world.[WORLDNAME]`  
-`mywarp.warp.world.currentworld`
+`mywarp.timer.disobey.warmup-abort.damage`  
+`mywarp.timer.disobey.warmup-abort.move`
 
-`mywarp.warp.world.*` - all of the above.
+`mywarp.timer.disobey.warmup-abort.*` - both of the above
 
-## Warp Sign Permissions
-`mywarp.warp.sign.create`  
-`mywarp.warp.sign.create.all`  
-`mywarp.warp.sign.use`  
+## Override Permissions
+`mywarp.override.use`  
+`mywarp.override.modify`  
+`mywarp.override.view`
 
-`mywarp.warp.sign.*` - all of the above.
+`mywarp.override.*`
 
 ## Additional Permission Containers
-`mywarp.admin.*` - all permissions prefixed with `mywarp.admin`.  
-`mywarp.warp.basic.*` - all permissions prefixed with `mywarp.warp.basic`.  
-`mywarp.warp.*` - all permissions prefixed with `mywarp.warp`.  
 `mywarp.*` - all permissions.

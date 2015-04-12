@@ -38,6 +38,7 @@ To create and use warp signs, players need specific permissions:
 
 | Permission | Effect |
 |----|----|
-| `mywarp.warp.sign.create` | Warp signs can be created to warps owned by the user. |
-| `mywarp.warp.sign.create.all` | Warp signs can be created to all accessible warps. |
-|`mywarp.warp.sign.use`| Warp signs can be used. |
+| `mywarp.sign.create.self` | Warp signs can be created to warps owned by the user. |
+| `mywarp.sign.create` | Warp signs can be created to all accessible warps. |
+| `mywarp.sign.use` | Warp signs can be used. |
+| `mywarp.sign.*` | Warp signs can be created and used freely. |

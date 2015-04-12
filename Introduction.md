@@ -25,8 +25,9 @@ In a system controlled by its users, it is important that administrators can int
 
 | Permission | Effect |
 | ---- | ---- |
-|`mywarp.admin.accessall` | All warps can be used, regardless if public or private.  |
-|`mywarp.admin.modifyall` | All warps can be modified, regardless if created by the user.|
+| `mywarp.override.modify` | All warps can be modified, regardless if created by the user.|
+| `mywarp.override.use` | All warps can be used, regardless if public or private.  |
+| `mywarp.override.view` | All warps can be viewed, regardless if public or private. |
 
 Additionally, MyWarp provides a lot of ways to limit or regulate usage of warps. For example, it can be connected with an external economy to charge for some functions, warp creation limits can be set up or cooldown and warmups can forbid a to frequent usage of warps - check the [home](Home) page for more information.
 

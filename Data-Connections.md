@@ -34,8 +34,8 @@ If you want to change from SQLite to MySQL or vice-versa and wish to keep existi
 
 |Command|Permission|
 |----|----|
-|`/warp import sqlite [path/to/sqlite/db]`|`mywarp.admin.import` |
-|`/warp import mysql [dsn] [username] [password]`|`mywarp.admin.import` |
+|`/warp import sqlite [path/to/sqlite/db]`|`mywarp.cmd.import` |
+|`/warp import mysql [dsn] [username] [password]`|`mywarp.cmd.import` |
 
 > **Note:** The path is parsed relatively to MyWarp's data-folder.
 
@@ -46,8 +46,8 @@ To migrate from versions prior to 3.0 with used a completely different database 
 
 |Command|Permission|
 |----|----|
-|`/warp import pre3-sqlite [path/to/sqlite/db]` | `mywarp.admin.import` |
-|`/warp import pre3-mysql [dsn] [username] [password] [tableName]` | `mywarp.admin.import` |
+|`/warp import pre3-sqlite [path/to/sqlite/db]` | `mywarp.cmd.import` |
+|`/warp import pre3-mysql [dsn] [username] [password] [tableName]` | `mywarp.cmd.import` |
 
 > **Note:** The path is parsed relatively to MyWarp's data-folder.
 

@@ -14,8 +14,7 @@ The system itself is controlled via permission:
 
 | Permission | Effect |
 |----|----|
-|`mywarp.warp.world.[WORLDNAME]`|Allows usage of warps in the given world.
-|`mywarp.warp.world.currentworld`|Allows usage of warps inside the user's current world, but not warps in other worlds.
-|`mywarp.warp.world.*`|Allows usage of warp within all worlds.
+|`mywarp.world-access.[WORLDNAME]`| Allows usage of warps in the given world. |
+|`mywarp.world-access.*`| Allows usage of warp within all worlds. |
 
 > **Attention:** World names are case sensitive.
