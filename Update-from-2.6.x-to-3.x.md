@@ -97,6 +97,7 @@ Below you can find a table of old and new permissions.
 | `mywarp.warmup.disobey` | _Use `mywarp.timer.disobey` instead._ |
 | `mywarp.warmup.disobey.dmgabort` | `mywarp.timer.disobey.warmup-abort.damage` |
 | `mywarp.warmup.disobey.moveabort` | `mywarp.timer.disobey.warmup-abort.move` |
+| `mywarp.group.[GROUPNAME]` | `group.[GROUPNAME]` |
 
 ### Notable changes for users:
 * The `/warp search <query>` command was removed in favor of `/warp list -n <query>`.
