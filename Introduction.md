@@ -1,20 +1,20 @@
 This article should give a brief overview on the core concepts and features that MyWarp provides and it will explain what makes MyWarp different from other plugins that provide a warp system.
 
 ## Player created Warps
-The central idea that sets MyWarp apart from other plugins is, that warps should be created and managed (to some extend) by players, rather than by admins. The idea is that players create a flexible and dynamic network of warps. If a warp is no longer needed, the player removes it, if certain spot on the map suddenly becomes important, someone will create a warp there.
+The central idea that sets MyWarp apart from other plugins is that warps should be created and managed (to some extend) by players, rather than by admins so that the players create a flexible and dynamic network of warps. If a warp is no longer needed, the player removes it, if certain spot on the map suddenly becomes important, a player creates a warp to access it.
 
 ### Public versus Private Warps
-However, in such a network, there are different needs a warp might fulfill. For example, if a new town is build somewhere by the community, all players should be able to access it with a warp. But if a player builds a large house with a friend, probably not everyone should be able to access it. MyWarp's answer to this problem is the introduction of public and private warps:
-* A **public warp** is a warp that everyone one the server can use. (Typically this is what other plugins know provide, wheen they talke about warps.)
+However, in such a network, there are different needs a warp might full fill. For example, if a new town is build somewhere by the community, all players should be able to access it with a warp. But if a player builds a large house with a friend, probably not everyone should be able to access it. MyWarp's answer to this problem is the introduction of public and private warps:
+* A **public warp** is a warp that everyone one the server can use. (Typically this is what other plugins provide, when they are offering warps.)
 * A **private warp** is a warp that only the creator can access. (Some other plugins know this as 'home'.)
 
 ### Social functions
-On top of this devision, MyWarp integrates social functions. A private warp can be extended to a greater audience by allowing other players, or permission based groups, to use it. Likewise, if somebody is no longer welcome at a warp, he can be uninvited easily. Naturally, the state of warps can be changed from private to public or vise versa with a simple command. If needed, a warp can even be transferred to another player.
+On top of this division, MyWarp integrates social functions. A private warp can be extended to a greater audience by allowing other players, or permission based groups, to use it. Likewise, if somebody is no longer welcome at a warp, he can be uninvited easily. Naturally, the state of warps can be changed from private to public or vise versa with a simple command. If needed, a warp can even be transferred to another player.
 
 All these functions are available for the creator of a warp (and, of course, administrators via permissions). That means, you can easily combine a standard 'static' approach to warps with the dynamic, social player controlled approach. The static warps simply need to be created by administrators.
 
 ### Warps as a Network
-To realize the idea of a global, dynamic and player controlled network, it important that players have ways to discover warps they might need. For example, MyWarp's `list` command lists allows to list all warps that match certain criteria, e.g. warps on a certain world, within a certain range or created by a certain player. Like all commands, **only the warps the user can use**, are actually displayed. A user will never see a warp he is not interested in.
+To implement the idea of a global, dynamic and player controlled network, it important that players have ways to discover warps they might need. For example, MyWarp's `list` command lists allows to list all warps that match certain criteria, e.g. warps on a certain world, within a certain range or created by a certain player. Like all commands, **only the warps the user can use**, are actually displayed. A user will never see a warp he is not interested in.
 
 But MyWarp takes it one step further: intelligent [auto-completion of warp names and popularity based suggestion](Dynamics) of matching warps make it incredibly easy to use existing or discover new warps.
 
