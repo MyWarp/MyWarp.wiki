@@ -63,9 +63,9 @@ Out of the box MyWarp supports:
 `mywarp.sign.*` - all of the above.
 
 ## World Access Permissions
-`mywarp.world.[WORLDNAME]`
+`mywarp.world-access.[WORLDNAME]`
 
-`mywarp.world.*` - all of the above.
+`mywarp.world-access.*` - all of the above.
 
 ## Creation Limit Permissions
 `mywarp.limit.[LIMITNAME]`
