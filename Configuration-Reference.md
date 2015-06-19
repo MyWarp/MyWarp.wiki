@@ -14,10 +14,6 @@ This article summarizes the different configuration options in the configuration
 | `teleportSafety.searchRadius` | |
 | `warpSigns.enabled` | See [[warp signs|Warp-Signs]]. |
 | `warpSigns.identifier` | |
-| `mysql.enabled` | See [[data connections|Data-Connections]]. |
-| `mysql.dsn` | |
-| `mysql.username` | |
-| `mysql.password` | |
 | `limits.enabled` | See [[creation limits|Creation-Limits]]. |
 | `limits.defaultLimit` | |
 | `timers.enabled` | See [[warmups and cooldowns|Warmups-and-Cooldowns]]. |

@@ -8,7 +8,7 @@
 * [[Update from 2.6.x to 3.x|Update-from-2.6.x-to-3.x]]
 
 #### Intermediate:
-* [[Data Connection|Data-Connections]]
+* [[Warp Storage|Warp-Storage]]
 * [[Dynamics|Dynamics]]
 * [[Localizations|Localizations]]
 

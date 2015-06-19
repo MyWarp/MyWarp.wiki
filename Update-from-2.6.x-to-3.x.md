@@ -6,7 +6,7 @@ Before updating, make backups of your old database and the configuration file.
 ## Changes
 
 ### Database:
-MyWarp 3 comes with a completely redesigned database layout. Old warps are **not** converted automatically, but can be imported with a command. Please see the corresponding [[section|Data-Connections#migrating-from-versions-prior-to-30]] in the data-connections article.
+MyWarp 3 comes with a completely redesigned database layout. Old warps are **not** converted automatically, but can be imported with a command. Please see the corresponding [[section|Warp-Storage#migrating-from-versions-prior-to-30]] in the data-connections article.
 
 ### Configuration:
 Several configuration nodes have been removed or changed. It is absolutely **recommended to start with a new configuration** and port your old settings manually.
@@ -16,10 +16,13 @@ Several configuration nodes have been removed or changed. It is absolutely **rec
 | `settings.loadChunks` | `settings.preloadChunks` |
 | `settings.warpEffect` | `settings.showTeleportEffect` |
 | `dynamics.suggestWarps` | _Removed, the function can no longer be disabled._
-| `mysql.host` | _Removed, use `mysql.dsn` instead._
-| `mysql.port` | _Removed, use `mysql.dsn` instead._
-| `mysql.database` | _Removed, use `mysql.dsn` instead._
+| `mysql.enabled` |  _Removed, use `storage.url` to control the used database instead._
+| `mysql.host` | _Removed, use `storage.url` instead._
+| `mysql.port` | _Removed, use `storage.url` instead._
+| `mysql.database` | _Removed, use `storage.schema` instead._
 | `mysql.table` | _Removed._
+| `mysql.username` | _Removed, use `storage.user` instead._
+| `mysql.password` | _Removed, use `storage.password` instead._
 | `warpSafety.enabled` | `teleportSafety.enabled`
 | `warpSafety.searchRadius` | `teleportSafety.teleportRadius`
 | `warpSafety.teleportHorses` | `settings.teleportHorses`
