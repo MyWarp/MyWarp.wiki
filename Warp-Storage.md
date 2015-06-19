@@ -4,7 +4,7 @@ MyWarp stores warps in an relational database. By default MySQL, H2 and SQLite 3
 
 MyWarp uses a highly normalized database layout to eliminate record duplicates. It is managed using FlyWay. When first using MyWarp, the schema (if supported) and MyWarp's table structure will be automatically created. If an update requires changes within the table structure, these changes will be automatically made when installing the update.
 
-Unfortunately this behavior requires, that **no manual changes** are made at MyWarp's table structure. On shared databases it is recommended to use **a dedicated schema for MyWarp**, and for MyWarp only.
+Unfortunately this behaviour requires that **no manual changes** are made at MyWarp's table structure. On shared databases it is recommended to use **a dedicated schema for MyWarp**, and for MyWarp only.
 
 ## Configuration
 
@@ -19,7 +19,7 @@ The database can be altered in the configuration-file. By default a H2 database 
 | `storage.url` | The JDBC connection URL of the database to use (see below). |
 | `storage.schema` | The schema to be used within the database (ignored of the database does not support schemas). |
 | `storage.user` | The user used to authenticate with the database (ignored of the database does not support authentication). |
-| `storage.password` | The password used to authenticate with the database (ignored of the database does not support authetification). |
+| `storage.password` | The password used to authenticate with the database (ignored of the database does not support authentication). |
 
 Once all information have been entered, (re)start the server. MyWarp will try to connect with the database using the provided configuration. If the connection fails or MyWarp is unable to correctly initialize its table structure, an error message is displayed and MyWarp will be disabled.
 
