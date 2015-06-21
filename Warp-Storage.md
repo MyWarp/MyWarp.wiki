@@ -24,7 +24,7 @@ The database can be altered in the configuration-file. By default a H2 database 
 Once all information have been entered, (re)start the server. MyWarp will try to connect with the database using the provided configuration. If the connection fails or MyWarp is unable to correctly initialize its table structure, an error message is displayed and MyWarp will be disabled.
 
 #### JDBC Connection URLs
-The JDBC connection URL connects the Java Virtual Machine with the database management system. This section should give a quick overview over the different URLs required for supported databases. Please refer to the official documentations fore more information on the required format, additional connection properties etc.:
+The JDBC connection URL connects the Java Virtual Machine with the database management system. This section should give a quick overview over the different URLs required for supported databases. Please refer to the official documentations for more information on the required format, additional connection properties etc.:
 
 | Database | Official Documentation | URL Example | Notes |
 | ---- | ---- | ---- | ---- |
