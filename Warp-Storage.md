@@ -1,6 +1,6 @@
-MyWarp stores warps in an relational database. By default MySQL, MariaDB, H2 and SQLite 3.8.7.2 (or newer) are supported.
+MyWarp stores warps in a relational database. By default MySQL, MariaDB, H2 and SQLite 3.8.7.2 (or newer) are supported.
 
-## Perquisites
+## Prerequisites
 
 MyWarp uses a highly normalized database layout to eliminate record duplicates. It is managed using FlyWay. When first using MyWarp, the schema (if supported) and MyWarp's table structure will be automatically created. If an update requires changes within the table structure, these changes will be automatically made when installing the update.
 
