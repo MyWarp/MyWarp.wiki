@@ -26,12 +26,12 @@ Once all information have been entered, (re)start the server. MyWarp will try to
 #### JDBC Connection URLs
 The JDBC connection URL connects the Java Virtual Machine with the database management system. This section should give a quick overview over the different URLs required for supported databases. Please refer to the official documentations for more information on the required format, additional connection properties etc.:
 
-| Database | Official Documentation | URL Example | Notes |
-| ---- | ---- | ---- | ---- |
-| MySQL | [available here](https://dev.mysql.com/doc/connector-j/en/connector-j-reference-configuration-properties.html) | `jdbc:mysql://localhost/` | Use the `storage.schema` configuration instead of adding the schema to the URL. |
-| MariaDB | [available here](https://mariadb.com/kb/en/mariadb/about-mariadb-connector-j/#using-the-driver) | `jdbc:mariadb://localhost/` | Use the `storage.schema` configuration instead of adding the schema to the URL.<br/>By default, Bukkit does not bundle a driver for MariaDB and the MySQL configuration should be used. |
-| SQLite | [available here](https://github.com/xerial/sqlite-jdbc#how-to-specify-database-files) | `jdbc:sqlite:path/to/file.sqlite` | As noted above, SQLite on Bukkit is not usable as warp storage unless the bundled driver is manually updated. |
-| H2 | [available here](http://www.h2database.com/html/features.html#database_url) | `jdbc:h2:path/to/file` | The file extension is added automatically in embedded mode. Use the `storage.schema` configuration instead of adding the schema to the URL. |
+| Database | URL Example | Notes |
+| ---- | ---- | ---- |
+| [MySQL](https://dev.mysql.com/doc/connector-j/en/connector-j-reference-configuration-properties.html) | `jdbc:mysql://localhost/` | Use the `storage.schema` configuration instead of adding the schema to the URL. |
+| [MariaDB](https://mariadb.com/kb/en/mariadb/about-mariadb-connector-j/#using-the-driver) | `jdbc:mariadb://localhost/` | Use the `storage.schema` configuration instead of adding the schema to the URL.<br/>By default, Bukkit does not bundle a driver for MariaDB and the MySQL configuration should be used. |
+| [SQLite](https://github.com/xerial/sqlite-jdbc#how-to-specify-database-files) | `jdbc:sqlite:path/to/file.sqlite` | As noted above, SQLite on Bukkit is not usable as warp storage unless the bundled driver is manually updated. |
+| [H2](http://www.h2database.com/html/features.html#database_url) | `jdbc:h2:path/to/file` | The file extension is added automatically in embedded mode. Use the `storage.schema` configuration instead of adding the schema to the URL.<br/>If you need to edit the database manually, H2 bundles a [fully-featured GUI editor](http://www.h2database.com/html/quickstart.html#h2_console). |
 
 ## Migrating
 If you want to change from one database system to another and wish to keep existing warps, MyWarp can do the migration for you. Just configure the new database as described above and use the following command:
