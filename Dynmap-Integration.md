@@ -10,7 +10,7 @@ The Dynmap integration needs to enabled in the configuration file:
 | ---- | ---- |
 | `dynmap.enabled` | Controls whether the Dynmap integration is enabled. |
 | `dynmap.layer.displayName` | The name of the layer as displayed by Dynmap. |
-| `dynmap.layer.hideByDefault` | If set, the layer is hidden by default. |
+| `dynmap.layer.hiddenByDefault` | If set, the layer is hidden by default. |
 | `dynmap.layer.priority` | The priority of the layer. |
 | `dynmap.marker.showLabel` | If set, the label for each marker is visible by default and not only on mouse-over. |
 | `dynmap.marker.iconID` | The internal identifier of the marker icon. The default (`mywarp_warp-32`) is automatically created by MyWarp. |
