@@ -10,7 +10,7 @@ Unfortunately this behaviour requires that **no manual changes** are made at MyW
 
 ### Bukkit
 
->**Note:** CraftBukkit and Spigot bundle SQLite 3.7.2 witch was release in 2010. Unfortunately this version lacks support for transactions and **cannot be used** by MyWarp. If you want to use an embedded database, consider H2.
+>**Note:** Until versions for Minecraft 1.11, CraftBukkit and Spigot bundled SQLite 3.7.2 witch was release in 2010. Unfortunately this version lacks support for transactions and **cannot be used** by MyWarp. If are running CraftBukkit and Spigot with versions older than 1.11 and want to use an embedded database, consider H2.
 
 The database can be altered in the configuration-file. By default a H2 database within MyWarp's plugin folder is used.
 
