@@ -29,7 +29,7 @@ In a system controlled by its users, it is important that administrators can int
 | `mywarp.override.use` | All warps can be used, regardless if public or private.  |
 | `mywarp.override.view` | All warps can be viewed, regardless if public or private. |
 
-Additionally, MyWarp provides a lot of ways to limit or regulate usage of warps. For example, it can be connected with an external economy to charge for some functions, warp creation limits can be set up or cooldown and warmups can forbid a to frequent usage of warps - check the [home](Home) page for more information.
+Additionally, MyWarp provides a lot of ways to limit or regulate usage of warps. For example, it can be connected with an external economy to charge for some functions, warp creation limits can be set up or cooldown and warmups can forbid a to frequent usage of warps - check the [overview](Home) for more information.
 
 ## Name Changes
 Since February 2015, Minecraft allows registered players to change their name. Since version 3, MyWarp fully supports name changes by storing only the universal unique identifier of a player. In actions where the name is actually involved, MyWarp resolves this UUID on a best afford basis: If a player with the UUID is online or present in the cache, his name is displayed. If no such player could be found, the UUID is displayed.
