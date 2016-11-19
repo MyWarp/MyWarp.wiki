@@ -4,10 +4,14 @@ This article summarizes the different configuration options in the configuration
 
 | Configuration Node | Effect |
 | ---- | ---- |
-| `settings.controlWorldAccess` | See world access. |
-| `settings.preloadChunks` | If set, MyWarp will try to force load unloaded chunks before teleporting a player there. This can help if the player is stuck in the air after beeing teleported. | |
+| `settings.controlWorldAccess` | See [[world access control|World-Access-Control]]. |
 | `settings.teleportHorses` | If set, tamed horses ridden be players will be teleported, when warps are used. |
 | `settings.showTeleportEffect` | If set, players who use warps disappear in a poof of smoke. |
+| `settings.informPlayersOnInvitation ` | If set, players are informed if they are invited to or uninvited from a warp. |
+| `storage.url` | See [[warp storage|Warp-Storage]]. |
+| `storage.schema` |  |
+| `storage.user` |  |
+| `storage.password` |  |
 | `localization.defaultLocale` | The default locale. It acts as fallback if per player localizations are not used or a player does not have a valid locale. |
 | `localization.perPlayer` |  If set, the localization will be requested using the locale of each individual player. |
 | `teleportSafety.enabled` | See [[teleport safety|Teleport-Safety]]. |
