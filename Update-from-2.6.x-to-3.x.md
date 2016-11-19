@@ -13,7 +13,7 @@ Several configuration nodes have been removed or changed. It is absolutely **rec
 
 | Old (2.6) Configuration Node | New (3.0) Configuration Node |
 | ---- | ---- |
-| `settings.loadChunks` | `settings.preloadChunks` |
+| `settings.loadChunks` | _Removed, the function can no longer be disabled._ |
 | `settings.warpEffect` | `settings.showTeleportEffect` |
 | `dynamics.suggestWarps` | _Removed, the function can no longer be disabled._
 | `mysql.enabled` |  _Removed, use `storage.url` to control the used database instead._
