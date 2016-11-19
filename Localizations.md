@@ -1,6 +1,6 @@
 MyWarp is fully localized. Every message a user will ever see can be altered and either translated into the user's language, or rewritten to fit your server's theme (think of RPGs...) more closely.
 
-By default, MyWarp bundles an English and a German localization. More localizations can be manually added or, even better, contributed at the [official localization page](https://crowdin.com/project/mywarp) provided by crowdin.
+By default, MyWarp bundles multiple user contributed localizations. More localizations can be manually added or, even better, contributed at the [official localization page](https://crowdin.com/project/mywarp) provided by crowdin.
 
 ## Configuration
 
