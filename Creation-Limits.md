@@ -60,7 +60,7 @@ limits:
 
 To have one of the configured limits, a user must have the corresponding `mywarp.limit.[LIMITNAME]` permission. So, for example, to have the limit defined under `moderator` above, a user must have the `mywarp.limit.moderator` permission.
 
-> **Attention:** Permissions are case-sensitive.
+> **Attention:** Permissions are case sensitive.
 
 Limit permissions are resolved in [lexicographical order](http://en.m.wikipedia.org/wiki/Lexicographical_order). If a user happens to have permission for two limits, the lexicographical first applies. This means that you **cannot name** the limits like you want to, but must name them in a way that takes the lexicographical ordering into account.
 
