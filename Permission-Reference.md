@@ -56,11 +56,11 @@ Out of the box MyWarp supports:
 `mywarp.cmd.*` - all of the above.
 
 ## Warp Sign Permissions
-`mywarp.sign.create.self`  
-`mywarp.sign.create`  
-`mywarp.sign.use`
+`mywarp.warp.sign.create.self`  
+`mywarp.warp.sign.create`  
+`mywarp.warp.sign.use`
 
-`mywarp.sign.*` - all of the above.
+`mywarp.warp.sign.*` - all of the above.
 
 ## World Access Permissions
 `mywarp.world-access.[WORLDNAME]`
