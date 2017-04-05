@@ -27,7 +27,7 @@ Unless explicitly noted, the information cover the latest stable version. Some f
 * [[Dynmap Integration|Dynmap-Integration]]
 
 ## Links:
-* [Official Website](https://thee.github.io/MyWarp/)
+* [Official Website](https://mywarp.github.io/)
 * [Localization](https://crowdin.com/project/mywarp)
-* [Issue Tracker](https://github.com/TheE/MyWarp/issues)
+* [Issue Tracker](https://github.com/MyWarp/MyWarp/issues)
 * [Continues Integration](https://thee140.ci.cloudbees.com/)
