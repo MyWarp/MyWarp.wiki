@@ -5,6 +5,7 @@ This article summarizes the different configuration options in the configuration
 | Configuration Node | Effect |
 | ---- | ---- |
 | `settings.controlWorldAccess` | See [[world access control|World-Access-Control]]. |
+| `settings.caseSensitiveWarpNames ` | If set, the creation of warps with a name that differs only in its capitalization from an already existing warp is allowed. |
 | `settings.teleportHorses` | If set, tamed horses ridden be players will be teleported, when warps are used. |
 | `settings.showTeleportEffect` | If set, players who use warps disappear in a poof of smoke. |
 | `settings.informPlayersOnInvitation ` | If set, players are informed if they are invited to or uninvited from a warp. |
@@ -29,6 +30,7 @@ This article summarizes the different configuration options in the configuration
 | `economy.enabled` | See [[economy and fees|Economy-and-Fees]].
 | `economy.informAfterTransaction` | |
 | `economy.defaultFee` | |
+| `slf4j` | Configuration for slf4bukkit, a library that handles MyWarps logging capabilities. Here you can configure what type of messages are logged to the console and how these messages look like. Please refer to the [documentation of slf4bukkit](http://rjenkinsjr.github.io/slf4bukkit/) for more information. |
 
 ## Default Configuration
 
