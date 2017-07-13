@@ -17,7 +17,7 @@ Localizations can be configured in the configuration file:
 MyWarp bundles several user contributed localizations. If you want to translate MyWarp into your language, or correct a mistake in an existing translation, please contribute the change at the [official crowdin page](https://crowdin.com/project/mywarp) so others can benefit too. New translations are always greatly appreciated.
 
 ### Adding new translations
-To add new translations, a set of nested folders needs to be created inside of MyWarp's plugin folder so that the following path exists: `mywarp-plugin-folder/lang/me/taylorkelly/mywarp/lang/`. New translations can be added to the inner `lang` folder.
+To add new translations, a set of nested folders needs to be created inside of MyWarp's plugin folder so that the following path exists: `mywarp-plugin-folder/lang/io/github/mywarp/mywarp/lang/`. New translations can be added to the inner `lang` folder.
 
 Translations are correctly named [properties](https://en.wikipedia.org/wiki/.properties) files, **encoded with UTF-8**. The easiest way to manually start with a new translation is to copy the English files bundled by MyWarp, and translate the content. To do so, copy all files ending with `_en` from [here](https://github.com/TheE/MyWarp/tree/master/mywarp-core/src/main/resources/me/taylorkelly/mywarp/lang) and [here](https://github.com/TheE/MyWarp/tree/master/mywarp-bukkit/src/main/resources/me/taylorkelly/mywarp/lang) into the inner `lang` folder. Translate the content (using placeholders as described below), than replace the `_en` with the actual locale of your files. For example, if the `Commands_en.properties` was translated to Italian, it needs to be renamed to `Commands_it.properties`.
 
