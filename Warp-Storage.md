@@ -38,20 +38,32 @@ If you want to change from one database system to another and wish to keep exist
 
 |Command|Permission|
 |----|----|
-| `/warp import current <url> [schema] [username] [password]` | `mywarp.cmd.import` |
+| `/warp import current <configuration>` | `mywarp.cmd.import` |
 
 > **Note:** `schema`, `user` and `password` are only required if the database management system supports them.
 
 The command will connect to the given database (which should be the old one) using the given configuration and try to import all warps into the currently configured database. Already existing warps will be skipped.
 
 ### Migrating from versions prior to 3.0
-To migrate from versions prior to 3.0 use the commands below. Please note that currently there is **no way to downgrade** to older versions from 3.0.
+To migrate from versions prior to 3.0 use the command below. Please note that currently there is **no way to downgrade** to older versions from 3.0.
 
 |Command|Permission|
 |----|----|
-|`/warp import pre3-sqlite <path/to/sqlite/db>` | `mywarp.cmd.import` |
-|`/warp import pre3-mysql <url> <schema> <username> <password> <tableName>` | `mywarp.cmd.import` |
+|`/warp import legacy [-t:table-to-import] <configuration>` | `mywarp.cmd.import` |
 
-> **Note:** The path is parsed relatively to MyWarp's data-folder.
+> **Note:** If you omit `-t` the import will default to `warpTable` which was the default table name in MyWarp 2.
 
 This migration will import all compatible warps into the new database while converting all player names to UUIDs. Names that do not have a matching UUID will be skipped, as will warps that lie on a world that is not present on the server when importing. All skips are logged to the console.
+
+### Database configurations
+
+#### Bukkit
+On Bukkit, the configuration requires the following format:
+
+    jdbc:<engine>://[<username>[:<password>]@]<host>[//<database>]
+
+> **Note:** `schema`, `user` and `password` are only required if the database management system supports them.
+
+For example, to import from an H2 database in MyWarp's plugin folder you would need to use:
+
+    jdbc:h2://my_user:my_password@./plugins/MyWarp/warps//mywarp
