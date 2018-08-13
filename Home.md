@@ -30,4 +30,3 @@ Unless explicitly noted, the information cover the latest stable version. Some f
 * [Official Website](https://mywarp.github.io/)
 * [Localization](https://crowdin.com/project/mywarp)
 * [Issue Tracker](https://github.com/MyWarp/MyWarp/issues)
-* [Continues Integration](https://thee140.ci.cloudbees.com/)
