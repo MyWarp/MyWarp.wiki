@@ -20,6 +20,7 @@ The database can be altered in the configuration-file. By default a H2 database 
 | `storage.schema` | The schema to be used within the database (ignored of the database does not support schemas). |
 | `storage.user` | The user used to authenticate with the database (ignored of the database does not support authentication). |
 | `storage.password` | The password used to authenticate with the database (ignored of the database does not support authentication). |
+| `storage.properties` | Additional properties passed to the database. See [below](#storageproperties).  |
 
 Once all information have been entered, (re)start the server. MyWarp will try to connect with the database using the provided configuration. If the connection fails or MyWarp is unable to correctly initialize its table structure, an error message is displayed and MyWarp will be disabled.
 
@@ -32,6 +33,17 @@ The JDBC connection URL connects the Java Virtual Machine with the database mana
 | [MariaDB](https://mariadb.com/kb/en/mariadb/about-mariadb-connector-j/#using-the-driver) | `jdbc:mariadb://localhost/` | Use the `storage.schema` configuration instead of adding the schema to the URL.<br/>By default, Bukkit does not bundle a driver for MariaDB and the MySQL configuration should be used. |
 | [SQLite](https://github.com/xerial/sqlite-jdbc#how-to-specify-database-files) | `jdbc:sqlite:path/to/file.sqlite` | As noted above, SQLite on Bukkit is not usable as warp storage unless the bundled driver is manually updated. |
 | [H2](http://www.h2database.com/html/features.html#database_url) | `jdbc:h2:path/to/file` | The file extension is added automatically in embedded mode. Use the `storage.schema` configuration instead of adding the schema to the URL.<br/>If you need to edit the database manually, H2 bundles a [fully-featured GUI editor](http://www.h2database.com/html/quickstart.html#h2_console). |
+
+#### `storage.properties`
+
+In some rare cases you may want to specify additional properties for the database connection. This can be done by using the `storage.properties` option by specify the required option as key-value pairs like so:
+```YAML
+storage:
+  properties:
+    autoReconnect=true
+    useSSL: false
+```
+Note that MyWarp will not validate this options at all, but pass them directly to the database. As such, available properties depend on the used database.
 
 ## Migrating
 If you want to change from one database system to another and wish to keep existing warps, MyWarp can do the migration for you. Just configure the new database as described above and use the following command:
