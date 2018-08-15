@@ -40,7 +40,7 @@ In some rare cases you may want to specify additional properties for the databas
 ```YAML
 storage:
   properties:
-    autoReconnect=true
+    autoReconnect: true
     useSSL: false
 ```
 Note that MyWarp will not validate this options at all, but pass them directly to the database. As such, available properties depend on the used database.
