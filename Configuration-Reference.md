@@ -30,7 +30,7 @@ This article summarizes the different configuration options in the configuration
 | `economy.enabled` | See [economy and fees](https://github.com/MyWarp/MyWarp/wiki/Economy-and-Fees).
 | `economy.informAfterTransaction` | |
 | `economy.defaultFee` | |
-| `slf4j` | Configuration for slf4bukkit, a library that handles MyWarps logging capabilities. Here you can configure what type of messages are logged to the console and how these messages look like. Please refer to the [documentation of slf4bukkit](http://rjenkinsjr.github.io/slf4bukkit/) for more information. |
+| `slf4j` | Configuration for slf4bukkit, a library that handles MyWarps logging capabilities. Here you can configure what type of messages are logged to the console and how these messages look. Please refer to the [documentation of slf4bukkit](http://rjenkinsjr.github.io/slf4bukkit/) for more information. |
 
 ## Default Configuration
 
