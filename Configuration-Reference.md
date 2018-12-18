@@ -36,6 +36,6 @@ This article summarizes the different configuration options in the configuration
 
 ### Bukkit
 
-On Bukkit, the configuration uses the [YAML](https://en.wikipedia.org/wiki/YAML) format. If you encounter any errors, please check the syntax of your configuration with a [YAML validator](http://instantyaml.appspot.com/).
+On Bukkit, the configuration uses the [YAML](https://en.wikipedia.org/wiki/YAML) format. If you encounter any errors, please check the syntax of your configuration with a [YAML validator](http://www.yamllint.com).
 
 The default configuration can be found [here](https://github.com/TheE/MyWarp/blob/master/mywarp-bukkit/src/main/resources/config.yml).
