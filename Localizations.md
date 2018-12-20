@@ -63,9 +63,7 @@ Welcome messages have a special set of variables that can be used in the default
 
 |variable|description|
 |----|----|
-|`%creator%`|The creator of the warp.
 |`%loc%`|The location of the warp (e.g. `(20, 64, -512)`).
 |`%player%`|The name of the player who visits the warp.
 |`%visits%`|The current number of visits.
 |`%warp%`|The name of the warp.
-|`%world%`|The name of the world the warp is located in.
