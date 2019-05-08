@@ -78,4 +78,4 @@ On Bukkit, the configuration requires the following format:
 
 For example, to import from an H2 database in MyWarp's plugin folder you would need to use:
 
-    jdbc:h2://my_user:my_password@./plugins/MyWarp/warps//mywarp
+    jdbc:h2://my_user:my_password@/full/path/to/your/server/plugins/MyWarp/warps//mywarp
