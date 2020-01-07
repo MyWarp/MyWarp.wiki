@@ -9,7 +9,7 @@ Before updating, make backups of your old database and the configuration file.
 MyWarp 3 comes with a completely redesigned database layout. Old warps are **not** converted automatically, but can be imported with a command. Please see the corresponding [[section|Warp-Storage#migrating-from-versions-prior-to-30]] in the data-connections article.
 
 ### Configuration:
-Several configuration nodes have been removed or changed. It is absolutely **recommended to start with a new configuration** and port your old settings manually.
+Several configuration nodes have been removed or changed. It is strongly **recommended to start with a new configuration** and port your old settings manually.
 
 | Old (2.6) Configuration Node | New (3.0) Configuration Node |
 | ---- | ---- |
@@ -103,7 +103,7 @@ Below you can find a table of old and new permissions.
 | `mywarp.group.[GROUPNAME]` | `group.[GROUPNAME]` |
 
 ### Notable changes for users:
-* The `/warp search <query>` command was removed in favor of `/warp list -n <query>`.
+* The `/warp search <query>` command was removed in favour of `/warp list -n <query>`.
 * Warps with names that contain spaces must now be enclosed by quotes or double quotes when used in commands, e.g. `/warp info "spaces are awesome"`.
 * It is recommended to use the `/to <name>` command to use warps. The old `/warp <name>` command is still supported, though.
 * Internally MyWarp only stores unique IDs to fully support name changes. Whenever a name is needed, the stored unique ID is resolved: If a cached name is found, it is used or displayed. If none is found, the warp is either ignored or the unique ID is displayed instead.
