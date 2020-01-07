@@ -4,8 +4,8 @@ Cooldowns and warmups can be used to make players wait before or after using war
 
 Timers define how long a warmup or cooldown runs. They are defined in seconds.
 
-* **Warp cooldowns** put a cooldown on a user **after** warps are used. During the cooldown, warps cannot be used again.
-* **Warp warmups** put a warmup on a user **before** a warp is used. When a player issues the `/to` command, she has to wait for the warmup to end before being teleported.
+* A `warp cooldown` puts a cooldown on a user **after** a warp are used. During the cooldown, no warp can be used.
+* A `warp warmup` puts a warmup on a user **before** a warp is used. When a player issues the `/to` command, she has to wait for the warmup to end before being teleported.
 
 ## Configuration
 
