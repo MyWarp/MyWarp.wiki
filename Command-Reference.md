@@ -33,7 +33,7 @@ MyWarp has two top-level commands, `to` and `warp`. For `warp`, there are two se
 | Command | Permission | Effect |
 |----|----|----|
 | `/warp assets [player]`<br/>`/warp limits [player]` | `mywarp.cmd.assets.self` (for the user)<br/> `mywarp.cmd.assets` (for all players) | Lists all warps owned by the user or the given player. Each warp is shown under the limit it is counted under. |
-| `/warp list [-c creator] [-n name] [-r radius] [-w world] [#]` | `mywarp.cmd.list` | Lists all usable warps matching all of the given criteria. Use [-c] to only display warps with a creator whose name matches the given one. Use [-n] to only display warps whose name matches the given one.Use [-r] to only display warps located within that radius from your current position.Use [-w] to only display warps located on a world whose name matches the given one. |
+| `/warp list [-c creator] [-n name] [-o ordering] [-r radius] [-w world] [#]` | `mywarp.cmd.list` | Lists all usable warps matching all of the given criteria. Use [-c] to only display warps with a creator whose name matches the given one. Use [-n] to only display warps whose name matches the given one. Use [-o] to change the ordering of results (see [here](https://github.com/MyWarp/MyWarp/wiki/Configuration-Reference#general-settings)). Use [-r] to only display warps located within that radius from your current position. Use [-w] to only display warps located on a world whose name matches the given one. |
 | `/warp info <name>`<br/>`/warp stats <name>` | `mywarp.cmd.info` | Displays all accessible information about the warp of the given name. |
 
 ## Social Commands
