@@ -1,4 +1,4 @@
-MyWarp allows to limit the amount of warps players can create. You can limit how many warps in total, how many private, how many public or how many warps on certain worlds a player can create.
+Creation limits can be used to put flexible constraints on the number of warps players can create. You can limit how many warps a player can create: in total, privately, publicly or on certain worlds.
 
 ## Understanding Limits
 
