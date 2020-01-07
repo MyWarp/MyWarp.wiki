@@ -20,7 +20,7 @@ Unless otherwise noted, articles always cover the **last released version**.
 * [[Warp Signs|Warp-Signs]]
 * [[Warp Storage|Warp-Storage]]
 
-## Limit How Players Can Use Warps:
+## Constrain Players:
 * [[Creation Limits|Creation-Limits]]
 * [[Economy and Fees|Economy-and-Fees]]
 * [[Warmups and Cooldowns|Warmups-and-Cooldowns]]
