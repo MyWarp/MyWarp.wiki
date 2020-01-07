@@ -1,18 +1,19 @@
-This list contains all Permissions that are used by MyWarp.
+Here you can find all of MyWarp's permissions.
 
-By default, users will have no permissions. OPs have all permissions, except those of specific limits, fees and timers since they already have the corresponding disobey permissions.
+By default, users will have no permissions. OPs have all permissions, except those of specific limits, fees and timers since they already have the permissions to disobey these entirely.
 
 ## Group Support
 
 ### On Bukkit
-Since Bukkit's official permission API does not support getting a player's group, MyWarp provides hooks into various permission plugins to resolve groups.
+Since Bukkit's official permission API does not support getting a player's group, MyWarp hooks into various permission plugins to resolve groups.
 
-Out of the box MyWarp supports:
+Out of the box, MyWarp supports:
 * [Vault](http://dev.bukkit.org/server-mods/vault/),
 * [bPermissions](http://dev.bukkit.org/server-mods/bpermissions/),
 * [Group Manager](http://wiki.ess3.net/wiki/Group_Manager),
 * [PermissionsEx](http://dev.bukkit.org/bukkit-plugins/permissionsex/),
-* Any plugin that manages Bukkit's SuperPerms by checking if a player has the `group.[GROUPNAME]` permission. So if a non-supported permission plugin is used and Vault is not an option, manually assign this permission to every group.
+
+As a fallback, MyWarp check's if a player has the `group.[GROUPNAME]` permission. So if a non-supported permission plugin is used and you cannot use Vault, manually assign this permission to every group and MyWarp will work fine.
 
 ## Command Permissions
 
@@ -52,7 +53,6 @@ Out of the box MyWarp supports:
 `mywarp.cmd.reload`  
 `mywarp.cmd.import`  
 
-
 `mywarp.cmd.*` - all of the above.
 
 ## Warp Sign Permissions
@@ -89,7 +89,7 @@ Out of the box MyWarp supports:
 `mywarp.timer.disobey.warmup-abort.damage`  
 `mywarp.timer.disobey.warmup-abort.move`
 
-`mywarp.timer.disobey.warmup-abort.*` - both of the above
+`mywarp.timer.disobey.warmup-abort.*` - all of the above
 
 ## Override Permissions
 `mywarp.override.use`  
