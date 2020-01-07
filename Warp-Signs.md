@@ -15,9 +15,11 @@ To use the newly created warp sign, players can right-click on the sign. If the 
 To connect a warp sign to a button, a lever or a pressure plate, first create a warp sign as described above. Then, place a button, lever or pressure plate in the correct position relative to the sign:
 
 **Buttons or levers** need to be placed on the back of the block with the sign, so that both are facing each other:
+
 [[images/warp-signs_lever.png]]
 
 **Pressure plates** need to be placed on top of the block under which the sign is placed. The facing does not matter:
+
 [[images/warp-signs_pressureplate.png]]
 
 ## Warmups and Cooldowns
