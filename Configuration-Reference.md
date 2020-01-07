@@ -1,4 +1,4 @@
-This article summarizes the different configuration options in the configuration file.
+Here you can find all of MyWarp's configuration options, as well as the default configuration file.
 
 ## General Settings
 
