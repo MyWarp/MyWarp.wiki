@@ -1,30 +1,30 @@
 [[images/logo_vertical.png]]
 
-Welcome to the MyWarp Wiki. It acts as primary documentation for end-users.
+Welcome to the MyWarp Wiki. Here you can find all information on using, configuring and administrating MyWarp.
 
-Unless explicitly noted, the information cover the latest stable version. Some functions are not available on all supported platforms, some are configured differently. If that is the case, it is _explicitly_ noted in the article.
+Unless otherwise noted, articles always cover the **last released version**.
 
 ## Getting started:
 * [[Introduction|Introduction]]
-* [[Configuration Reference|Configuration-Reference]]
-* [[Command Reference|Command-Reference]]
-* [[Permission Reference|Permission-Reference]]
+* [[Dynamics|Dynamics]]
 * [[Update from 2.6.x to 3.x|Update-from-2.6.x-to-3.x]]
 
-## Intermediate:
-* [[Warp Storage|Warp-Storage]]
-* [[Dynamics|Dynamics]]
-* [[Localizations|Localizations]]
+## Reference Lists:
+* [[Command Reference|Command-Reference]]
+* [[Configuration Reference|Configuration-Reference]]
+* [[Permission Reference|Permission-Reference]]
 
-## Specific Functions:
+## Advanced Configuration:
+* [[Dynmap Integration|Dynmap-Integration]]
+* [[Localizations|Localizations]]
 * [[Warp Signs|Warp-Signs]]
+* [[Warp Storage|Warp-Storage]]
+
+## Limit How Players Can Use Warps:
 * [[Creation Limits|Creation-Limits]]
 * [[Economy and Fees|Economy-and-Fees]]
 * [[Warmups and Cooldowns|Warmups-and-Cooldowns]]
 * [[World Access Control|World-Access-Control]]
-
-### Platform Specific Functions:
-* [[Dynmap Integration|Dynmap-Integration]]
 
 ## Links:
 * [Official Website](https://mywarp.github.io/)
