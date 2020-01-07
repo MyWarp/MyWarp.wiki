@@ -1,4 +1,4 @@
-This article lists all of MyWarp's commands, together with their respective arguments and permissions.
+Here you can find all of MyWarp's commands, together with their respective arguments and permissions.
 
 Note that all commands have an in-game help that explains usage and syntax. To call it, use the respective command followed by `-?` (e.g. for `/warp create`, type `/warp create -?`).
 
