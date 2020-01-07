@@ -13,7 +13,7 @@ Out of the box, MyWarp supports:
 * [Group Manager](http://wiki.ess3.net/wiki/Group_Manager),
 * [PermissionsEx](http://dev.bukkit.org/bukkit-plugins/permissionsex/),
 
-As a fallback, MyWarp check's if a player has the `group.[GROUPNAME]` permission. So if a non-supported permission plugin is used and you cannot use Vault, manually assign this permission to every group and MyWarp will work fine.
+As a fallback, MyWarp checks if a player has the `group.[GROUPNAME]` permission. If you use a not supported permissions plugin, and you do not want to use Vault, manually assign this permission to every group.
 
 ## Command Permissions
 
