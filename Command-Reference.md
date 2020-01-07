@@ -1,16 +1,19 @@
-This article provides a list of all commands used by MyWarp together with their permissions, divided by their function.
+This article lists all of MyWarp's commands, together with their respective arguments and permissions.
 
-All commands have an ingame help that explains usage and syntax. It can be called by using the command followed by a `-?` (e.g. to see the help of `/warp create`, the user can type in `/warp create -?`).
-
->**Note:** All commands that use warps take into account if the user have the rights to view, modify or use the warp, depending on desired action. Warp names are automatically completed and popular matches are suggested as described [[here|Dynamics]].
+Note that all commands have an in-game help that explains usage and syntax. To call it, use the respective command followed by `-?` (e.g. for `/warp create`, type `/warp create -?`).
 
 ## Aliases
-MyWarp has two top-level commands, `to` and `warp`. For `warp`, there are two separated aliases that can be used instead: `mywarp` and `mw`. In the following, only `warp`is mentioned for simplicity.
+MyWarp has two top-level commands, `to` and `warp`. For `warp`, there are two separated aliases that can be used instead: `mywarp` and `mw`. In the following, only `warp` is mentioned for simplicity.
 
 ## Syntax and Parsing
-* Arguments enclosed by relational operators (e.g. `<name>`) are required, arguments enclosed by brackets (e.g. `[player]`) are optional.
-* An argument consist of one word - if multiple words are needed, the argument must be enclosed in quotes or double-quotes (e.g. `"spaces are awesome"`).
-*  Some commands use flags, a minus followed by a certain character, to provide additional, non required information or to modify the behaviour of the command. Some flags also take arguments. A flag-argument must always be entered right after the flag (e.g. `-w awesome-world`).
+
+**Required Arguments:** Arguments enclosed by relational operators (e.g. `<name>`) are required, arguments enclosed by brackets (e.g. `[player]`) are optional.
+
+**Spaces:** An argument consist of one word - if multiple words are needed, the argument must be enclosed in quotes or double-quotes (e.g. `"spaces are awesome"`).
+
+**Flags:** Some commands use flags, a minus followed by a certain character, to provide additional, non required information or to modify the behaviour of the command. Some flags also take arguments. A flag-argument must always be entered right after the flag (e.g. `-w awesome-world`).
+
+**Dynamics:** Commands that use warps take into account user's rights to view, modify or use the warp, depending on the desired action. Names are automatically completed and possible matches are suggested as described [[here|Dynamics]].
 
 ## Usage Commands
 | Command | Permission | Effect |
@@ -53,5 +56,5 @@ MyWarp has two top-level commands, `to` and `warp`. For `warp`, there are two se
 |----|----|----|
 | `/warp player <player> <name>` | `mywarp.cmd.player` | Teleports the player of the given name to the warp of the given name. This command works on all warps the user may use, regardless if the teleported player may use them too. |
 | `/warp reload` | `mywarp.cmd.reload` | Reloads the configuration from disk and all warps from the configured database. |
-| `/warp import current <configuration>` | `mywarp.cmd.import` | Imports warp from an up-to-date database into the current database. The database must be accessible from the given URL. If the database supports schemas, the schema that contains the warps must be given. If the database requires authetification, user and password must be given. |
+| `/warp import current <configuration>` | `mywarp.cmd.import` | Imports warp from an up-to-date database into the current database. The database must be accessible from the given URL. If the database supports schemas, the schema that contains the warps must be given. If the database requires authentication, user and password must be given. |
 | `/warp import [-t:table-to-import] legacy <configuration>` | `mywarp.cmd.import` | Imports warp from a legacy database (pre 3.0) into the current database. The importation tries to read the old data from the given table and convert it (UUIDs). |
