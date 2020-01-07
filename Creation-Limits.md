@@ -1,17 +1,17 @@
-MyWarp allows you to limit the amount of warps users can make. You can limit how many warps in total, how many private, how many public and how many warps on certain worlds a user can create.
+MyWarp allows to limit the amount of warps players can create. You can limit how many warps in total, how many private, how many public or how many warps on certain worlds a player can create.
 
-## Limit
+## Understanding Limits
 
-Each limit consists of four distinct values:
+Each limit consists of four values:
 
-* The **total limit** controls how many Warps in total a user can create. This simply counts all Warps by a user, regardless if they are private or public.
-* The **private limit** controls how many private Warps a user can create.
+* The **total limit** controls how many warps in total a user can create, regardless if they are private or public.
+* The **private limit** controls how many private warps a user can create.
 * The **public limit** controls how many public warps a user can create.
 * A list of **affected worlds** specifies which worlds are affected by this limit. All warps on the given worlds are counted for this limit, warps on other worlds not.
 
 ## Configuration
 
-### General setup
+### General Setup
 
 Limits need to enabled in the configuration file:
 
@@ -21,9 +21,9 @@ Limits need to enabled in the configuration file:
 
 ### Bukkit
 
-On Bukkit limits are defined in the configuration file and than set via permission. There is a **default limit** that applies for anybody who does not have a more specific limit. Since it acts as a fallback, it is always global.
+On Bukkit limits are defined in the configuration file and then set via permissions. There is a **default limit** that applies for anybody who does not have a more specific limit. Since it acts as a fallback, it is always global.
 
-An example with three configured limits would look like this:
+Here is an example with three configured limits:
 
 ````YAML
 limits:
@@ -58,11 +58,11 @@ limits:
 
 > **Attention:** World names are case sensitive.
 
-To have one of the configured limits, a user must have the corresponding `mywarp.limit.[LIMITNAME]` permission. So, for example, to have the limit defined under `moderator` above, a user must have the `mywarp.limit.moderator` permission.
+To assign a configured limits to a player, she must have the corresponding `mywarp.limit.[LIMITNAME]` permission. For example, to assign the limit `moderator`, the player must have the `mywarp.limit.moderator` permission.
 
 > **Attention:** Permissions are case sensitive.
 
-Limit permissions are resolved in [lexicographical order](http://en.m.wikipedia.org/wiki/Lexicographical_order). If a user happens to have permission for two limits, the lexicographical first applies. This means that you **cannot name** the limits like you want to, but must name them in a way that takes the lexicographical ordering into account.
+Limit permissions are resolved in [lexicographical order](http://en.m.wikipedia.org/wiki/Lexicographical_order) (alphabetical order). If a player happens to have permission for two limits, the lexicographical first applies. This means that you **cannot name** the limits like you want to, but must name them in a way that takes the lexicographical ordering into account.
 
 ## Disobey permissions
 
@@ -70,8 +70,8 @@ Limits can be disobeyed via permissions:
 
 | Permission | Effect |
 | ----- | ----- |
-|`mywarp.limit.disobey.[WORLDNAME].total` | The total limit does not apply on this world. |
-|`mywarp.limit.disobey.[WORLDNAME].private` | The private limit does not apply on this world. |
-|`mywarp.limit.disobey.[WORLDNAME].public` | The public limit does not apply on this world. |
-|`mywarp.limit.disobey.[WORLDNAME].*` | No limit applies on this world. |
-|`mywarp.limit.disobey.*` | No limit apply anywhere. |
+|`mywarp.limit.disobey.[WORLDNAME].total` | Disobeys the total limit on this world. |
+|`mywarp.limit.disobey.[WORLDNAME].private` | Disobeys the private limit on this world. |
+|`mywarp.limit.disobey.[WORLDNAME].public` | Disobeys the public limit on this world. |
+|`mywarp.limit.disobey.[WORLDNAME].*` | Disobeys all limits of this world. |
+|`mywarp.limit.disobey.*` | Disobeys all limits on all worlds. |
