@@ -1,23 +1,23 @@
 [[Home|Home]]
 
-### Getting started:
+## Getting started:
 * [[Introduction|Introduction]]
-* [[Configuration Reference|Configuration-Reference]]
-* [[Command Reference|Command-Reference]]
-* [[Permission Reference|Permission-Reference]]
+* [[Dynamics|Dynamics]]
 * [[Update from 2.6.x to 3.x|Update-from-2.6.x-to-3.x]]
 
-#### Intermediate:
-* [[Warp Storage|Warp-Storage]]
-* [[Dynamics|Dynamics]]
-* [[Localizations|Localizations]]
+## Reference Lists:
+* [[Command Reference|Command-Reference]]
+* [[Configuration Reference|Configuration-Reference]]
+* [[Permission Reference|Permission-Reference]]
 
-#### Specific Functions:
+## Advanced Configuration:
+* [[Dynmap Integration|Dynmap-Integration]]
+* [[Localizations|Localizations]]
 * [[Warp Signs|Warp-Signs]]
+* [[Warp Storage|Warp-Storage]]
+
+## Limit How Players Can Use Warps:
 * [[Creation Limits|Creation-Limits]]
 * [[Economy and Fees|Economy-and-Fees]]
 * [[Warmups and Cooldowns|Warmups-and-Cooldowns]]
 * [[World Access Control|World-Access-Control]]
-
-#### Platform Specific:
-* [[Dynmap Integration|Dynmap-Integration]]
