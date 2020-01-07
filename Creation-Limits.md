@@ -4,9 +4,9 @@ Creation limits can be used to put flexible constraints on the number of warps p
 
 Each limit consists of four values:
 
-* The **total limit** controls how many warps in total a user can create, regardless if they are private or public.
-* The **private limit** controls how many private warps a user can create.
-* The **public limit** controls how many public warps a user can create.
+* The `total limit` controls how many warps in total a user can create, regardless if they are private or public.
+* The `private limit` controls how many private warps a user can create.
+* The `public limit` controls how many public warps a user can create.
 * A list of **affected worlds** specifies which worlds are affected by this limit. All warps on the given worlds are counted for this limit, warps on other worlds not.
 
 ## Configuration
