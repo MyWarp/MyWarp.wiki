@@ -22,6 +22,10 @@ To connect a warp sign to a button, a lever or a pressure plate, first create a 
 
 [[images/warp-signs_pressureplate.png]]
 
+> **Note:** Using pressure plates may result in (minor) problems when teleporting to a warp located in an __unloaded chunk__, such as wrong facing after teleport ([#223](https://github.com/MyWarp/MyWarp/issues/223)) or command blocks connected to the pressure plate not triggering ([#232](https://github.com/MyWarp/MyWarp/issues/232)).
+>
+> If you use Spigot, you can prevent such problems by increasing `settings.moved-too-quickly-multiplier` in [`spigot.yml`](https://www.spigotmc.org/wiki/spigot-configuration/).
+
 ## Warmups and Cooldowns
 
 Warmups and cooldowns can optionally be used for warp signs, too. See the corresponding [article](Warmups-and-Cooldowns).
