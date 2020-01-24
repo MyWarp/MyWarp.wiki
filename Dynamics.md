@@ -7,12 +7,12 @@ Sometimes warp names can be long and hard to remember. To help with this, MyWarp
 The following table shows a list of warps and whether two players, `tkelly` and `joe` can access them.
 
 | Warp           | Accessible by tkelly? | Accessible by joe? |
-|----------------|-----------------------|--------------------|
-| Mob Spawner    | ✅                     | ✅                  |
-| sheep-farm     | ✅                     | ✅                  |
-| farm           | ❌                     | ✅                  |
-| tkelly's house | ✅                     | ❌                  |
-| joe's house    | ❌                     | ✅                  |
+|----------------|:---------------------:|:------------------:|
+| Mob Spawner    | ✅                    | ✅                |
+| sheep-farm     | ✅                    | ✅                |
+| farm           | ❌                    | ✅                |
+| tkelly's house | ✅                    | ❌                |
+| joe's house    | ❌                    | ✅                |
 
 Autocompletion  will send both players to the appropriate locations:
 * No matter who uses `/to spawn`, they will be sent to `Mob Spawner`.
