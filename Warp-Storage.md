@@ -28,7 +28,7 @@ The JDBC connection URL connects the Java Virtual Machine to the database. This 
 | Database | URL Example | Notes |
 | ---- | ---- | ---- |
 | [MySQL](https://dev.mysql.com/doc/connector-j/en/connector-j-reference-configuration-properties.html) | `jdbc:mysql://localhost/` | Use the `storage.schema` configuration instead of adding the schema to the URL. |
-| [MariaDB](https://mariadb.com/kb/en/mariadb/about-mariadb-connector-j/#using-the-driver) | `jdbc:mariadb://localhost/` | Use the `storage.schema` configuration instead of adding the schema to the URL.<br/>By default, Bukkit does not bundle a driver for MariaDB and the MySQL configuration should be used. |
+| [MariaDB](https://mariadb.com/kb/en/mariadb/about-mariadb-connector-j/#using-the-driver) | `jdbc:mariadb://localhost/` | Use the `storage.schema` configuration instead of adding the schema to the URL.<br/>++Spigot does not bundle a driver for MariaDB use the MySQL configuration instead.** |
 | [SQLite](https://github.com/xerial/sqlite-jdbc#how-to-specify-database-files) | `jdbc:sqlite:path/to/file.sqlite` | SQLite does not support schemas. |
 | [H2](http://www.h2database.com/html/features.html#database_url) | `jdbc:h2:path/to/file` | The file extension is added automatically in embedded mode. Use the `storage.schema` configuration instead of adding the schema to the URL.<br/>If you need to edit the database manually, H2 bundles a [fully-featured GUI editor](http://www.h2database.com/html/quickstart.html#h2_console). |
 
