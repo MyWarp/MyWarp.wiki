@@ -24,7 +24,7 @@ Using these functions, you can easily combine a standard 'static' approach to wa
 
 For warps to become a global and dynamic network, players must be able to easily discover warps of interest. To help with that, MyWarp's `list` command allows listing all warps a player has access to. Results can be filtered by name, creator, world, location, but also by popularity.
 
-Ass with all commands, **only the warps the user can use**, are displayed. Users never see warps they cannot access. Intelligent [auto-completion of warp names and popularity based suggestion](Dynamics) make it incredibly easy to use existing or discover new warps.
+As with all commands, **only the warps the user can use** are displayed. Users never see warps they cannot access. Intelligent [auto-completion of warp names and popularity based suggestion](Dynamics) make it incredibly easy to use existing or discover new warps.
 
 Still, there is one downside: each warp's name **must be unique**.
 
