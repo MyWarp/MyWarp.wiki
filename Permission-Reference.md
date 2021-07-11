@@ -15,25 +15,25 @@ Out of the box, MyWarp supports:
 
 As a fallback, MyWarp checks if a player has the `group.[GROUPNAME]` permission. If you use a not supported permissions plugin, and you do not want to use Vault, manually assign this permission to every group.
 
-## Command Permissions
+## Permissions for Commands
 
-### Usage Commands
+### For Usage Commands
 `mywarp.cmd.to`  
 
-### Management Commands
+### For Management Commands
 `mywarp.cmd.create-public`  
 `mywarp.cmd.create-private`  
 `mywarp.cmd.delete`  
 `mywarp.cmd.update`  
 `mywarp.cmd.welcome`
 
-### Informative Commands
+### For Informative Commands
 `mywarp.cmd.assets.self`  
 `mywarp.cmd.assets`  
 `mywarp.cmd.list`  
 `mywarp.cmd.info`  
 
-### Social Commands
+### For Social Commands
 `mywarp.cmd.give`  
 `mywarp.cmd.give.direct`  
 `mywarp.cmd.give.force`  
@@ -44,11 +44,11 @@ As a fallback, MyWarp checks if a player has the `group.[GROUPNAME]` permission.
 `mywarp.cmd.public`  
 `mywarp.cmd.private`  
 
-### Utility Commands
+### For Utility Commands
 `mywarp.cmd.help `  
 `mywarp.cmd.point`  
 
-### Administrative Commands
+### For Administrative Commands
 `mywarp.cmd.player`  
 `mywarp.cmd.reload`  
 `mywarp.cmd.import`  
