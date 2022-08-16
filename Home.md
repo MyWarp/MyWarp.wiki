@@ -2,9 +2,10 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/MyWarp/MyWarp/images/logo_darkmode.png">
   <img alt="MyWarp" src="https://raw.githubusercontent.com/wiki/MyWarp/MyWarp/images/logo_default.png">
 </picture>
+
 Welcome to the MyWarp Wiki. Here you can find all information on using, configuring and administrating MyWarp.
 
-Unless otherwise noted, articles always cover the **last released version**.
+**Unless otherwise noted, articles always cover the last released version.**
 
 ## Getting started:
 * [[Introduction|Introduction]]
